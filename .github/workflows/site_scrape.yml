@@ -30,3 +30,16 @@ jobs:
           name: agencies-${{ matrix.cc }}
           path: data/emails/agencies_${{ matrix.cc }}.csv
           if-no-files-found: ignore
+      - name: Telegram bildirimi
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          if [ ! -f inputs/sites/${{ matrix.cc }}.csv ]; then exit 0; fi
+          if [ -f data/emails/agencies_${{ matrix.cc }}.csv ]; then
+            N=$(tail -n +2 data/emails/agencies_${{ matrix.cc }}.csv | wc -l | tr -d ' ')
+            bash notify.sh "✅ ${{ matrix.cc }} site taraması tamam: $N e-posta"
+          else
+            bash notify.sh "❌ ${{ matrix.cc }} koşusu başarısız. Kontrol et: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
