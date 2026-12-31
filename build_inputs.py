@@ -15,7 +15,7 @@ DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
 GITHUB = DATA_ROOT / "github"
 CLUTCH = DATA_ROOT / "clutch"
 DAN = DATA_ROOT / "dan"
-OUT = DATA_ROOT / "inputs" / "sites"
+OUT = BASE / "inputs" / "sites"
 OUT.mkdir(parents=True, exist_ok=True)
 
 HEADER = ["name", "website", "country", "type", "source_url"]
@@ -29,6 +29,18 @@ def clean_website(raw):
 
 def main():
     seen = set()
+    # Daha önce taranmış siteleri atla (hem .done_domains hem çıktı CS'leri)
+    emails_dir = DATA_ROOT / "emails"
+    done_domains = emails_dir / ".done_domains"
+    if done_domains.exists():
+        seen.update(done_domains.read_text().split())
+    for fp in sorted(emails_dir.glob("agencies_*.csv")):
+        with open(fp, newline="") as f:
+            for r in csv.DictReader(f):
+                w = clean_website(r.get("website", ""))
+                if w:
+                    seen.add(w)
+
     per_cc = {}
     for fp in sorted(GITHUB.glob("orgs_*.csv")):
         cc = fp.stem.rsplit("_", 1)[-1]

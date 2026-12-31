@@ -1,0 +1,391 @@
+name,website,country,type,source_url
+RISC-V,riscv.org,Switzerland,software_house,https://github.com/riscv
+ETHZ ASL,asl.ethz.ch,Switzerland,software_house,https://github.com/ethz-asl
+Computer Vision and Geometry Lab,cvg.ethz.ch,Switzerland,software_house,https://github.com/cvg
+SAFARI Research Group at ETH Zurich and Carnegie Mellon University,safari-research.org,Switzerland,software_house,https://github.com/CMU-SAFARI
+ANYbotics,anybotics.com,Switzerland,software_house,https://github.com/ANYbotics
+Safe Exam Browser,safeexambrowser.org,Switzerland,software_house,https://github.com/SafeExamBrowser
+Pixhawk,pixhawk.org,Switzerland,software_house,https://github.com/pixhawk
+Photogrammetry and Remote Sensing Lab,prs.igp.ethz.ch,Switzerland,software_house,https://github.com/prs-eth
+"FPGA @ Systems Group, ETH Zurich",systems.ethz.ch,Switzerland,software_house,https://github.com/fpgasystems
+ChilliCream,chillicream.com,Switzerland,software_house,https://github.com/ChilliCream
+ETH - Agile & Dexterous Robotics Lab,adrl.ethz.ch,Switzerland,software_house,https://github.com/ethz-adrl
+MeteoSwiss,meteoswiss.ch,Switzerland,software_house,https://github.com/MeteoSwiss
+scip ag,scip.ch,Switzerland,software_house,https://github.com/scipag
+Weather and Climate Risks Group,climada.ethz.ch,Switzerland,software_house,https://github.com/CLIMADA-project
+AIT ,ait.ethz.ch,Switzerland,software_house,https://github.com/eth-ait
+RinteRface,rinterface.com,Switzerland,software_house,https://github.com/RinteRface
+Biomedical Informatics at ETH Zurich,bmi.inf.ethz.ch,Switzerland,software_house,https://github.com/ratschlab
+Computational Psychiatry Course,translationalneuromodeling.org,Switzerland,software_house,https://github.com/computational-psychiatry-course
+Viper Project,viper.ethz.ch,Switzerland,software_house,https://github.com/viperproject
+cynkra,cynkra.com,Switzerland,software_house,https://github.com/cynkra
+DLSC Software & Consulting GmbH,dlsc.com,Switzerland,software_house,https://github.com/dlsc-software-consulting-gmbh
+rinikerlab,riniker.ethz.ch,Switzerland,software_house,https://github.com/rinikerlab
+ThingPulse,thingpulse.com,Switzerland,software_house,https://github.com/ThingPulse
+Block Research Group,block.arch.ethz.ch,Switzerland,software_house,https://github.com/BlockResearchGroup
+ZurichNLP,cl.uzh.ch,Switzerland,software_house,https://github.com/ZurichNLP
+"Power Electronic Systems Laboratory, ETH Zurich",pes.ee.ethz.ch,Switzerland,software_house,https://github.com/ethz-pes
+ARIS,aris-space.ch,Switzerland,software_house,https://github.com/aris-space
+scine,scine.ethz.ch,Switzerland,software_house,https://github.com/qcscine
+SRF Data,srf.ch,Switzerland,software_house,https://github.com/srfdata
+"Sensors Group, Inst. of Neuroinformatics, UZH-ETH Zurich",sensors.ini.ch,Switzerland,software_house,https://github.com/SensorsINI
+Laboratory of Microbial Systems and Bioinformatics,msb.ethz.ch,Switzerland,software_house,https://github.com/bokulich-lab
+Swiss Seismological Service (SED),seismo.ethz.ch,Switzerland,software_house,https://github.com/swiss-seismological-service
+Integrated Information Processing (IIP) Group at ETH Zurich,iip.ethz.ch,Switzerland,software_house,https://github.com/IIP-Group
+ChainSecurity,chainsecurity.com,Switzerland,software_house,https://github.com/ChainSecurity
+Center for Climate Systems Modeling,c2sm.ethz.ch,Switzerland,software_house,https://github.com/C2SM
+Zurich Instruments,zhinst.com,Switzerland,software_house,https://github.com/zhinst
+SynSense,synsense.ai,Switzerland,software_house,https://github.com/synsense
+Linuxfabrik,linuxfabrik.ch,Switzerland,software_house,https://github.com/Linuxfabrik
+ecoinvent,ecoinvent.org,Switzerland,software_house,https://github.com/ecoinvent
+Mobility Information Engineering Lab at ETH Zürich,mie-lab.ethz.ch,Switzerland,software_house,https://github.com/mie-lab
+Digital Building Technologies,dbt.arch.ethz.ch,Switzerland,software_house,https://github.com/dbt-ethz
+Embotech AG,embotech.com,Switzerland,software_house,https://github.com/embotech
+"Boeva Lab, ETH Zurich",boevalab.com,Switzerland,software_house,https://github.com/BoevaLab
+women++,womenplusplus.ch,Switzerland,software_house,https://github.com/WomenPlusPlus
+Multi-Scale Robotics Laboratory (ETH Zurich),msrl.ethz.ch,Switzerland,software_house,https://github.com/ethz-msrl
+Yokoy Group AG,yokoy.ai,Switzerland,software_house,https://github.com/expense-robot
+RumbleDB,rumbledb.org,Switzerland,software_house,https://github.com/RumbleDB
+NEXUS Personalized Health,nexus.ethz.ch,Switzerland,software_house,https://github.com/ETH-NEXUS
+Nelmio,nelm.io,Switzerland,software_house,https://github.com/nelmio
+uzh,uzh.ch,Switzerland,software_house,https://github.com/uzh
+z creative labs,zcreativelabs.com,Switzerland,software_house,https://github.com/zcreativelabs
+BinaryEdge,binaryedge.io,Switzerland,software_house,https://github.com/binaryedge
+IT'IS Foundation,itis.swiss,Switzerland,software_house,https://github.com/ITISFoundation
+Ricardo,swissmarketplace.group,Switzerland,software_house,https://github.com/ricardo-ch
+ETH Animal Genomics group,ag.ethz.ch,Switzerland,software_house,https://github.com/AnimalGenomicsETH
+BLP Digital AG,blp.digital,Switzerland,software_house,https://github.com/BLPDigital
+AirConsole by N-Dream AG,airconsole.com,Switzerland,software_house,https://github.com/AirConsole
+Social Income,socialincome.org,Switzerland,software_house,https://github.com/socialincome-san
+Geothermal Energy and Geofluids Group @ ETH Zürich,geg.ethz.ch,Switzerland,software_house,https://github.com/GEG-ETHZ
+Specialist Unit for Open Government Data Canton of Zurich,zh.ch,Switzerland,software_house,https://github.com/openZH
+Sevensense Robotics,sevensense.ai,Switzerland,software_house,https://github.com/sevensense-robotics
+Beekeeper,beekeeper.io,Switzerland,software_house,https://github.com/beekpr
+Pdftools,pdf-tools.com,Switzerland,software_house,https://github.com/pdf-tools
+Archilyse AG,archilyse.com,Switzerland,software_house,https://github.com/Archilyse
+Cevi Schweiz,cevi.ch,Switzerland,software_house,https://github.com/cevi
+MarbleHE - Making FHE more accessible,pps-lab.github.io,Switzerland,software_house,https://github.com/MarbleHE
+zynamics,zynamics.com,Switzerland,software_house,https://github.com/zynamics
+ETH Data Analytics Lab,da.inf.ethz.ch,Switzerland,software_house,https://github.com/dalab
+Inventage AG,inventage.com,Switzerland,software_house,https://github.com/inventage
+Krauthammer Lab,krauthammerlab.ch,Switzerland,software_house,https://github.com/uzh-dqbm-cmi
+Nevis Security,nevis.net,Switzerland,software_house,https://github.com/nevissecurity
+Open Data Zurich,stadt-zuerich.ch,Switzerland,software_house,https://github.com/opendatazurich
+Swiss Art Research Net,sari.uzh.ch,Switzerland,software_house,https://github.com/swiss-art-research-net
+Mirai Solutions GmbH,mirai-solutions.ch,Switzerland,software_house,https://github.com/miraisolutions
+ETH Zurich – Chair of Information Management,im.ethz.ch,Switzerland,software_house,https://github.com/im-ethz
+cloudscale.ch AG,cloudscale.ch,Switzerland,software_house,https://github.com/cloudscale-ch
+Squirro,squirro.com,Switzerland,software_house,https://github.com/squirro
+Helmchen Lab,hifo.uzh.ch,Switzerland,software_house,https://github.com/HelmchenLabSoftware
+South Pole,southpole.com,Switzerland,software_house,https://github.com/southpolecarbon
+ETHZ IBK SMM,chatzi.ibk.ethz.ch,Switzerland,software_house,https://github.com/ETH-IBK-SMECH
+Ledgy,ledgy.com,Switzerland,software_house,https://github.com/Ledgy
+ZRLIO,groups.google.com,Switzerland,software_house,https://github.com/zrlio
+bitmark ,docs.bitmark.cloud,Switzerland,software_house,https://github.com/bitmark-standard
+Datatrans AG,datatrans.ch,Switzerland,software_house,https://github.com/datatrans
+hydrosolutions GmbH,hydrosolutions.ch,Switzerland,software_house,https://github.com/hydrosolutions
+The Things Network Zurich,thethingsnetwork.org,Switzerland,software_house,https://github.com/ttn-zh
+"COSS, ETH Zurich",coss.ethz.ch,Switzerland,software_house,https://github.com/ethz-coss
+"The Institute for Dynamic Systems and Control, ETH Zurich",idsc.ethz.ch,Switzerland,software_house,https://github.com/IDSCETHZurich
+dreipol,dreipol.ch,Switzerland,software_house,https://github.com/dreipol
+Proton Mail,proton.me,Switzerland,software_house,https://github.com/ProtonMail
+European Organization for Nuclear Research,home.cern,Switzerland,software_house,https://github.com/CERN
+ROOT,root.cern,Switzerland,software_house,https://github.com/root-project
+Infomaniak,infomaniak.com,Switzerland,software_house,https://github.com/Infomaniak
+World Health Organization,who.int,Switzerland,software_house,https://github.com/WorldHealthOrganization
+The Blue Brain Project,portal.bluebrain.epfl.ch,Switzerland,software_house,https://github.com/BlueBrain
+The Organization for Ethical Source,ethicalsource.dev,Switzerland,software_house,https://github.com/EthicalSource
+CERN Open Data,opendata.cern.ch,Switzerland,software_house,https://github.com/cernopendata
+Mathis Group @ EPFL,cnai.epfl.ch,Switzerland,software_house,https://github.com/amathislab
+HURIDOCS,huridocs.org,Switzerland,software_house,https://github.com/huridocs
+Indico,getindico.io,Switzerland,software_house,https://github.com/indico
+IATA - AIR Tech Zone,airtechzone.iata.org,Switzerland,software_house,https://github.com/airtechzone
+IMPACT Initiatives,impact-initiatives.org,Switzerland,software_house,https://github.com/impact-initiatives
+GO,go.ifrc.org,Switzerland,software_house,https://github.com/IFRCGo
+République et canton de Genève,republique-et-canton-de-geneve.github.io,Switzerland,software_house,https://github.com/republique-et-canton-de-geneve
+REANA,reanahub.io,Switzerland,software_house,https://github.com/reanahub
+United Nations High Commissioner for Refugees (UNHCR),unhcr.org,Switzerland,software_house,https://github.com/unhcr
+Base Secrète,basesecrete.com,Switzerland,software_house,https://github.com/BaseSecrete
+Jahia Forge - Code Repository,jahia.com,Switzerland,software_house,https://github.com/Jahia
+World Economic Forum,weforum.org,Switzerland,software_house,https://github.com/WEForum
+CERN-CERT,cern.ch,Switzerland,software_house,https://github.com/CERN-CERT
+digitalepidemiologylab,digitalepidemiologylab.org,Switzerland,software_house,https://github.com/digitalepidemiologylab
+CMTA,cmta.ch,Switzerland,software_house,https://github.com/CMTA
+Octree - digital commons,octree.ch,Switzerland,software_house,https://github.com/octree-gva
+CERN EAM,eam-opensource.web.cern.ch,Switzerland,software_house,https://github.com/cern-eam
+FCBG,fcbg.ch,Switzerland,software_house,https://github.com/fcbg-platforms
+Geneva International Centre for Humanitarian Demining,imsma.gichd.org,Switzerland,software_house,https://github.com/GICHD
+ShipSoft,ship.web.cern.ch,Switzerland,software_house,https://github.com/ShipSoft
+DVB Project,dvb.org,Switzerland,software_house,https://github.com/DVBProject
+CERN FTS,fts.cern.ch,Switzerland,software_house,https://github.com/cern-fts
+Cryptnox,cryptnox.com,Switzerland,software_house,https://github.com/cryptnox
+FIATA,fiata.com,Switzerland,software_house,https://github.com/FIATA
+Capgemini-Knowledge Expert,k-expert.com,Switzerland,software_house,https://github.com/Capgemini-KnowledgeExpert-Migrated
+UNEP/GRID-Geneva,unepgrid.ch,Switzerland,software_house,https://github.com/unep-grid
+Antistatique,antistatique.net,Switzerland,software_house,https://github.com/antistatique
+DIS - University of Geneva,unige.ch,Switzerland,software_house,https://github.com/dis-unige
+Alpian,alpian.com,Switzerland,software_house,https://github.com/alpianch
+Brainhack Geneva,brainhack.ch,Switzerland,software_house,https://github.com/brainhack-ch
+Mozilla Study Group: CERN Chapter,cernstudygroup.github.io,Switzerland,software_house,https://github.com/CERNStudyGroup
+ITU-R Study Group 3 Radiowave Propagation,itu.int,Switzerland,software_house,https://github.com/ITU-R-Study-Group-3
+SoKube,sokube.io,Switzerland,software_house,https://github.com/sokube
+OsiriX Foundation,osirixfoundation.com,Switzerland,software_house,https://github.com/OsiriX-Foundation
+neXtProt,nextprot.org,Switzerland,software_house,https://github.com/calipho-sib
+International Labour Organization,ilo.org,Switzerland,software_house,https://github.com/international-labour-organization
+réalise,realise.ch,Switzerland,software_house,https://github.com/Realise-Formation-Digital
+Hidora,hidora.io,Switzerland,software_house,https://github.com/HidoraSwiss
+ICRC GISupport,gisupporticrc.github.io,Switzerland,software_house,https://github.com/GISupportICRC
+Black HOST Ltd.,black.host,Switzerland,software_house,https://github.com/Black-HOST
+CERN Digital Memory,archiver-project.eu,Switzerland,software_house,https://github.com/cerndigitalmemory
+The Global Fund,theglobalfund.org,Switzerland,software_house,https://github.com/TheGlobalFund
+Patatrack,patatrack.web.cern.ch,Switzerland,software_house,https://github.com/cms-patatrack
+CernVM,cernvm.cern.ch,Switzerland,software_house,https://github.com/cernvm
+e-Xpert Solutions,e-xpertsolutions.com,Switzerland,software_house,https://github.com/e-XpertSolutions
+Novel-T,novel-t.ch,Switzerland,software_house,https://github.com/novelt
+Wide,wideagency.ch,Switzerland,software_house,https://github.com/wide
+NMReDATA Initiative,nmredata.org,Switzerland,software_house,https://github.com/NMReDATAInitiative
+Functional Brain Mapping Laboratory ,campusbiotech.ch,Switzerland,software_house,https://github.com/Functional-Brain-Mapping-Laboratory
+ACAPS,acaps.org,Switzerland,software_house,https://github.com/ACAPSproject
+Nuvla,sixsq.com,Switzerland,software_house,https://github.com/nuvla
+EUDAQ,eudaq.github.com,Switzerland,software_house,https://github.com/eudaq
+Centre Universitaire d'Informatique - Université de Genève,cui.unige.ch,Switzerland,software_house,https://github.com/cui-unige
+GenevaJUG,genevajug.ch,Switzerland,software_house,https://github.com/GenevaJUG
+codespeaks,codespeaks.com,Switzerland,software_house,https://github.com/codespeaks
+InteractiveXRDFit,doi.org,Switzerland,software_house,https://github.com/TrisconeGroup
+Play Don't Tell,playdonttell.games,Switzerland,software_house,https://github.com/PlayDontTell
+Willowpedia,willow.cals.cornell.edu,Switzerland,software_house,https://github.com/Willowpedia
+S I L E X,silex-partners.com,Switzerland,software_house,https://github.com/silexteq
+everware,everware.xyz,Switzerland,software_house,https://github.com/everware
+Citizen Cyberscience Center,citizencyberscience.org,Switzerland,software_house,https://github.com/AfricaMap
+"Post Tenebras Lab (PTL), the Geneva's hackerspace",posttenebraslab.ch,Switzerland,software_house,https://github.com/PostTenebrasLab
+Gmelius,gmelius.com,Switzerland,software_house,https://github.com/gmelius
+Labnic,neurocenter-unige.ch,Switzerland,software_house,https://github.com/GitLabnic
+Medicines for Malaria Venture,mmv.org,Switzerland,software_house,https://github.com/MedicinesForMalariaVenture
+Redsen Switzerland,redsen.ch,Switzerland,software_house,https://github.com/RedsenCH
+Resolve,resolve.ch,Switzerland,software_house,https://github.com/e-Potek
+THE Port - Hackathon at CERN,theport.ch,Switzerland,software_house,https://github.com/THEPortatCERN
+Cobweb Development Sarl,cobweb.ch,Switzerland,software_house,https://github.com/cobwebch
+OVOMIND,ovomind.com,Switzerland,software_house,https://github.com/OVOMIND
+Hyperweek,hyperweek.net,Switzerland,software_house,https://github.com/hyperweek
+Geneva-Tsinghua SDG Solution Space,sdgsolutionspace.org,Switzerland,software_house,https://github.com/sdgsolutionspace
+nammu.ch,nammu.ch,Switzerland,software_house,https://github.com/nammu
+Official.fm,official.fm,Switzerland,software_house,https://github.com/officialfm
+Joint United Nations Programme on HIV and AIDS (UNAIDS),unaids.org,Switzerland,software_house,https://github.com/UNAIDS
+Center for Future Publishing,centerforfuturepublishing.org,Switzerland,software_house,https://github.com/CenterforFuturePublishing
+Computational Biology Group (CBG),bsse.ethz.ch,Switzerland,software_house,https://github.com/cbg-ethz
+Adobe Research & Development,adobe.com,Switzerland,software_house,https://github.com/adobe-rnd
+neherlab,neherlab.org,Switzerland,software_house,https://github.com/neherlab
+Swiss TPH,swisstph.ch,Switzerland,software_house,https://github.com/SwissTPH
+Friedrich Miescher Institute for Biomedical Research,fmi.ch,Switzerland,software_house,https://github.com/fmi-basel
+Revitron,revitron.readthedocs.io,Switzerland,software_house,https://github.com/revitron
+BaselHack (baselhack.ch),baselhack.ch,Switzerland,software_house,https://github.com/BaselHack
+Magnolia CMS,magnolia-cms.com,Switzerland,software_house,https://github.com/magnolia-cms
+Baloise Group,baloise.com,Switzerland,software_house,https://github.com/baloise
+Artificial Intelligence Group - University of Basel,ai.dmi.unibas.ch,Switzerland,software_house,https://github.com/aibasel
+Kordamp,kordamp.org,Switzerland,software_house,https://github.com/kordamp
+Decodoku,decodoku.com,Switzerland,software_house,https://github.com/decodoku
+cyon AG,cyon.ch,Switzerland,software_house,https://github.com/cyon
+van Nimwegen Lab,biozentrum.unibas.ch,Switzerland,software_house,https://github.com/nimwegenLab
+Hodcroft Lab (EVE),eve-lab.org,Switzerland,software_house,https://github.com/hodcroftlab
+Roche Security,roche.com,Switzerland,software_house,https://github.com/rochesecurity
+Avolta,avoltaworld.com,Switzerland,software_house,https://github.com/Dufry
+IMCF,imcf.one,Switzerland,software_house,https://github.com/imcf
+Basler Verkehrs-Betriebe,bvb.ch,Switzerland,software_house,https://github.com/BVB-Basel
+"Digital Humanities Lab, University of Basel",dhlab.unibas.ch,Switzerland,software_house,https://github.com/dhlab-basel
+YOO AG,yoo.digital,Switzerland,software_house,https://github.com/yoo-digital
+BMDA - University of Basel,bmda.dmi.unibas.ch,Switzerland,software_house,https://github.com/bmda-unibas
+Artidis AG,artidis.com,Switzerland,software_house,https://github.com/artidis
+Institute of Molecular and Clinical Ophthalmology Basel,iob.ch,Switzerland,software_house,https://github.com/IOB-Basel
+HPC Group University of Basel,hpc.dmi.unibas.ch,Switzerland,software_house,https://github.com/unibas-dmi-hpc
+MIAC AG Research,miac.swiss,Switzerland,software_house,https://github.com/miac-research
+DBIS Research Group,dbis.dmi.unibas.ch,Switzerland,software_house,https://github.com/dbisUnibas
+codebar Solutions AG,codebar.ch,Switzerland,software_house,https://github.com/codebar-ag
+Open Data Basel-Stadt,data.bs.ch,Switzerland,software_house,https://github.com/opendatabs
+Computer Networks Group,cn.cs.unibas.ch,Switzerland,software_house,https://github.com/cn-uofbasel
+sciCORE,scicore.unibas.ch,Switzerland,software_house,https://github.com/scicore-unibas-ch
+PIA,participatory-archives.ch,Switzerland,software_house,https://github.com/Participatory-Image-Archives
+Staatsarchiv Basel-Stadt,bs.ch,Switzerland,software_house,https://github.com/Staatsarchiv-Basel-Stadt
+Center for Innovative Finance,cif.unibas.ch,Switzerland,software_house,https://github.com/cifunibas
+basil.js,basiljs.ch,Switzerland,software_house,https://github.com/basiljs
+Optravis LLC,optravis.com,Switzerland,software_house,https://github.com/Optravis-LLC
+"Anton Webern Gesamtausgabe, University of Basel",anton-webern.ch,Switzerland,software_house,https://github.com/webern-unibas-ch
+meteoblue,meteoblue.com,Switzerland,software_house,https://github.com/meteoblue
+Zephir Software Design AG,zephir.ch,Switzerland,software_house,https://github.com/zephir
+ORCA Services AG,orca-services.ch,Switzerland,software_house,https://github.com/orca-services
+WONDROUS – Digital Experience Company,wearewondrous.com,Switzerland,software_house,https://github.com/wearewondrous
+Spar mit! Reisen,spar-mit.com,Switzerland,software_house,https://github.com/spar-mit-reisen
+"Departement of Clinical Research, University Hospital Basel",dkfbasel.ch,Switzerland,software_house,https://github.com/dkfbasel
+E2E BRIDGE,e2ebridge.com,Switzerland,software_house,https://github.com/e2ebridge
+Statistisches Amt Basel-Stadt,statistik.bs.ch,Switzerland,software_house,https://github.com/StataBS
+Open-Insurance,open-insurance.org,Switzerland,software_house,https://github.com/open-insurance
+youEngineering AG,youengineering.ch,Switzerland,software_house,https://github.com/youengineering-public
+4eyes GmbH,4eyes.ch,Switzerland,software_house,https://github.com/4eyes
+project linked.swissbib.ch,linked.swissbib.ch,Switzerland,software_house,https://github.com/linked-swissbib
+tweaklab.org,tweaklab.org,Switzerland,software_house,https://github.com/TweaklabOrg
+codegestalt,codegestalt.com,Switzerland,software_house,https://github.com/codegestalt
+Fr. Sauter AG - Head Quarters,sauter-controls.com,Switzerland,software_house,https://github.com/sauter-hq
+Stadtluft,stadtluft.ch,Switzerland,software_house,https://github.com/stadtluft
+adesso Schweiz AG,adesso.ch,Switzerland,software_house,https://github.com/adessoSchweizAG
+therbootcamp,rbootcamp.com,Switzerland,software_house,https://github.com/therbootcamp
+Loydl Unternehmensberatung,loydl.ch,Switzerland,software_house,https://github.com/Loydl
+Scheer PAS,scheer-pas.com,Switzerland,software_house,https://github.com/scheer-pas
+swissbib - information services for Swiss libraries and archives,swissbib.ch,Switzerland,software_house,https://github.com/swissbib
+PMI-Basel,duw.unibas.ch,Switzerland,software_house,https://github.com/PMI-Basel
+Center for Philanthropy Studies (CEPS),ceps.unibas.ch,Switzerland,software_house,https://github.com/center-for-philanthropy-studies
+SBEMimage,sbemimage.readthedocs.io,Switzerland,software_house,https://github.com/SBEMimage
+Aperture Laboratories,aperturelabs.ch,Switzerland,software_house,https://github.com/aperturelabs
+letsboot.com,letsboot.com,Switzerland,software_house,https://github.com/letsboot
+Pax IT,pax.ch,Switzerland,software_house,https://github.com/paxch
+COPA,copa.now.sh,Switzerland,software_house,https://github.com/copa-ch
+innobit ag,innobit.ch,Switzerland,software_house,https://github.com/innobit
+Semafor Informatik & Energie AG,semafor.ch,Switzerland,software_house,https://github.com/SEMAFORInformatik
+Sherlock GmbH,sherlock.gmbh,Switzerland,software_house,https://github.com/Sherlock-GmbH
+DBM Microscopy Core Facility,biomedizin.unibas.ch,Switzerland,software_house,https://github.com/DBM-MCF
+AppVision GmbH,appvision.ch,Switzerland,software_house,https://github.com/appvision-gmbh
+b-nova TechHub,b-nova.com,Switzerland,software_house,https://github.com/b-nova-techhub
+IOTA+,iota-plus.com,Switzerland,software_house,https://github.com/IOTAplus
+Simulate Earth,simulateearth.com,Switzerland,software_house,https://github.com/Simulateearth
+Economic Psychology Basel,psychologie.unibas.ch,Switzerland,software_house,https://github.com/Economic-Psychology-Basel
+Mind Studios,mindstudios.ch,Switzerland,software_house,https://github.com/mindstudiosbasel
+it-raum,it-raum.ch,Switzerland,software_house,https://github.com/it-raum
+GreenBanana GmbH,greenbanana.ch,Switzerland,software_house,https://github.com/greenbananaCH
+Cambridge Technology Partners,ctp-consulting.com,Switzerland,software_house,https://github.com/ctpconsulting
+Rotblau-App,rotblau.app,Switzerland,software_house,https://github.com/rotblau
+Wemida Software Solutions,wemida.com,Switzerland,software_house,https://github.com/wemida
+Quantum Ethics,quantum-ethics.org,Switzerland,software_house,https://github.com/quantum-ethics
+"The ""Helvetian Ruby User Group""",ruvetia.org,Switzerland,software_house,https://github.com/ruvetia
+Offiziersgesellschaft beider Basel,ogbb.ch,Switzerland,software_house,https://github.com/ogbb
+studio algorhythmics,algorhythmics.com,Switzerland,software_house,https://github.com/studioalgorhythmics
+Valencia Kommunikation,valencia.ch,Switzerland,software_house,https://github.com/cabservicesag
+Saffron,saffron.so,Switzerland,software_house,https://github.com/saffronsoftware
+Pfadi Region Basel,pfadi-region-basel.ch,Switzerland,software_house,https://github.com/PfadiRegionBasel
+Unicity AOS,unicity.ai,Switzerland,software_house,https://github.com/unicity-aos
+Any Association,any.org,Switzerland,software_house,https://github.com/anyproto
+ProtonVPN,protonvpn.com,Switzerland,software_house,https://github.com/ProtonVPN
+STMicroelectronics,st.com,Switzerland,software_house,https://github.com/STMicroelectronics
+Odoo Community Association,odoo-community.org,Switzerland,software_house,https://github.com/OCA
+Solana Foundation,solana.org,Switzerland,software_house,https://github.com/solana-foundation
+Haqq Network,haqq.network,Switzerland,software_house,https://github.com/haqq-network
+Kiwix,kiwix.org,Switzerland,software_house,https://github.com/kiwix
+DFINITY,dfinity.org,Switzerland,software_house,https://github.com/dfinity
+Sonar,sonarsource.com,Switzerland,software_house,https://github.com/SonarSource
+Swiss Government,bk.admin.ch,Switzerland,software_house,https://github.com/swiss
+Session Technology Foundation (STF),session.foundation,Switzerland,software_house,https://github.com/session-foundation
+Open Home Foundation,openhomefoundation.org,Switzerland,software_house,https://github.com/OpenHomeFoundation
+Status,status.app,Switzerland,software_house,https://github.com/status-im
+Swisstronik,swisstronik.com,Switzerland,software_house,https://github.com/SigmaGmbH
+TON Community,ton.org,Switzerland,software_house,https://github.com/ton-community
+Swiss AI,swiss-ai.org,Switzerland,software_house,https://github.com/swiss-ai
+Cardano Foundation,cardanofoundation.org,Switzerland,software_house,https://github.com/cardano-foundation
+The Scala Programming Language,scala-lang.org,Switzerland,software_house,https://github.com/scala
+octra labs,octra.org,Switzerland,software_house,https://github.com/octra-labs
+IBM Deep Search,ds4sd.github.io,Switzerland,software_house,https://github.com/DS4SD
+Curve,curve.finance,Switzerland,software_house,https://github.com/curvefi
+Wire Swiss GmbH,wire.com,Switzerland,software_house,https://github.com/wireapp
+Plex,plex.tv,Switzerland,software_house,https://github.com/plexinc
+Threema AG,threema.ch,Switzerland,software_house,https://github.com/threema-ch
+Tonwhales,tonwhales.com,Switzerland,software_house,https://github.com/tonwhales
+Numtide,numtide.com,Switzerland,software_house,https://github.com/numtide
+Drumee,drumee.com,Switzerland,software_house,https://github.com/drumee
+Tangem,tangem.com,Switzerland,software_house,https://github.com/tangem
+SIB Swiss Institute of Bioinformatics,sib.swiss,Switzerland,software_house,https://github.com/sib-swiss
+swiyu - the Swiss Trust Infrastructure ecosystem,swiyu.admin.ch,Switzerland,software_house,https://github.com/swiyu-admin-ch
+EPFL Machine Learning and Optimization Laboratory,mlo.epfl.ch,Switzerland,software_house,https://github.com/epfml
+Quad9 DNS,quad9.net,Switzerland,software_house,https://github.com/Quad9DNS
+Zenodo,zenodo.org,Switzerland,software_house,https://github.com/zenodo
+Minima Global ,minima.global,Switzerland,software_house,https://github.com/minima-global
+Lumo by Proton,lumo.proton.me,Switzerland,software_house,https://github.com/ProtonLumo
+SingularityNET,singularitynet.io,Switzerland,software_house,https://github.com/singnet
+Cyberbotics Ltd.,cyberbotics.com,Switzerland,software_house,https://github.com/cyberbotics
+ETH VIS Group,vis.xyz,Switzerland,software_house,https://github.com/SysCV
+Juneo Supernet,juneo.com,Switzerland,software_house,https://github.com/Juneo-io
+openZIM,openzim.org,Switzerland,software_house,https://github.com/openzim
+"SRI Lab, ETH Zurich",sri.inf.ethz.ch,Switzerland,software_house,https://github.com/eth-sri
+Sensirion AG,sensirion.com,Switzerland,software_house,https://github.com/Sensirion
+Roche/Genentech - Insights Engineering,code4life.roche.com,Switzerland,software_house,https://github.com/insightsengineering
+AirGap,airgap.it,Switzerland,software_house,https://github.com/airgap-it
+Swiss E-ID Ecosystem,bj.admin.ch,Switzerland,software_house,https://github.com/e-id-admin
+Arcium,arcium.com,Switzerland,software_house,https://github.com/arcium-hq
+SoftwareOne-C&AS ,softwareone.com,Switzerland,software_house,https://github.com/software-one
+Auterion,auterion.com,Switzerland,software_house,https://github.com/Auterion
+Casper Association ,casper.network,Switzerland,software_house,https://github.com/casper-network
+Mitsuba Physically Based Renderer,mitsuba-renderer.org,Switzerland,software_house,https://github.com/mitsuba-renderer
+KYVE,kyve.network,Switzerland,software_house,https://github.com/KYVENetwork
+Verity,veritylabs.dev,Switzerland,software_house,https://github.com/lfglabs-dev
+Computational and Applied Mathematics Laboratory @ ETH Zurich,camlab.ethz.ch,Switzerland,software_house,https://github.com/camlab-ethz
+Meeds DAO,meeds.io,Switzerland,software_house,https://github.com/Meeds-io
+django CMS Association,django-cms.org,Switzerland,software_house,https://github.com/django-cms
+BitBox,bitbox.swiss,Switzerland,software_house,https://github.com/BitBoxSwiss
+SELISE Digital Platforms,selisegroup.com,Switzerland,software_house,https://github.com/SELISEdigitalplatforms
+Aleph Zero Foundation,alephzero.org,Switzerland,software_house,https://github.com/aleph-zero-foundation
+Idiap Research Institute,idiap.ch,Switzerland,software_house,https://github.com/idiap
+VITA lab at EPFL,epfl.ch,Switzerland,software_house,https://github.com/vita-epfl
+Gelato,gelato.cloud,Switzerland,software_house,https://github.com/gelatodigital
+Unit8 SA,unit8.com,Switzerland,software_house,https://github.com/unit8co
+FinalSpark,finalspark.com,Switzerland,software_house,https://github.com/FinalSpark-np
+Coppelia Robotics AG,coppeliarobotics.com,Switzerland,software_house,https://github.com/CoppeliaRobotics
+Container Registry,container-registry.com,Switzerland,software_house,https://github.com/container-registry
+datarhei,datarhei.com,Switzerland,software_house,https://github.com/datarhei
+Prem,prem.io,Switzerland,software_house,https://github.com/premAI-io
+MapTiler,maptiler.com,Switzerland,software_house,https://github.com/maptiler
+Digitec Galaxus AG,galaxus.ch,Switzerland,software_house,https://github.com/DigitecGalaxus
+HexHive,hexhive.epfl.ch,Switzerland,software_house,https://github.com/HexHive
+Compass Security,compass-security.com,Switzerland,software_house,https://github.com/CompassSecurity
+Swiss Federal Railways (SBB),sbb.ch,Switzerland,software_house,https://github.com/SchweizerischeBundesbahnen
+"LASA Laboratory, EPFL",lasa.epfl.ch,Switzerland,software_house,https://github.com/epfl-lasa
+Lightly,lightly.ai,Switzerland,software_house,https://github.com/lightly-ai
+OpenSky Network,opensky-network.org,Switzerland,software_house,https://github.com/openskynetwork
+OKP4 – Open Knowledge Protocol For,okp4.network,Switzerland,software_house,https://github.com/okp4
+Hestia Control Panel,hestiacp.com,Switzerland,software_house,https://github.com/hestiacp
+Shirakumo,shirakumo.org,Switzerland,software_house,https://github.com/Shirakumo
+u-blox,u-blox.com,Switzerland,software_house,https://github.com/u-blox
+Roq Trading Solutions,roq-trading.com,Switzerland,software_house,https://github.com/roq-trading
+SPY Lab,spylab.ai,Switzerland,software_house,https://github.com/ethz-spylab
+Swisscom,swisscom.com,Switzerland,software_house,https://github.com/swisscom
+INTMAX,intmax.io,Switzerland,software_house,https://github.com/InternetMaximalism
+Plesk,plesk.com,Switzerland,software_house,https://github.com/plesk
+CVLAB @ EPFL,cvlab.epfl.ch,Switzerland,software_house,https://github.com/cvlab-epfl
+Architecture and Building Systems,systems.arch.ethz.ch,Switzerland,software_house,https://github.com/architecture-building-systems
+EPFL Xplore,epflxplore.github.io,Switzerland,software_house,https://github.com/EPFLXplore
+Joe Security,joesecurity.org,Switzerland,software_house,https://github.com/joesecurity
+Swiss National Supercomputing Center (CSCS),cscs.ch,Switzerland,software_house,https://github.com/eth-cscs
+European Broadcasting Union,tech.ebu.ch,Switzerland,software_house,https://github.com/ebu
+Programming Methods Laboratory EPFL,lamp.epfl.ch,Switzerland,software_house,https://github.com/lampepfl
+frangoteam,frangoteam.org,Switzerland,software_house,https://github.com/frangoteam
+xlwings,xlwings.org,Switzerland,software_house,https://github.com/xlwings
+"Soft Robotics Lab, ETH Zürich",srl.ethz.ch,Switzerland,software_house,https://github.com/srl-ethz
+Lakera,lakera.ai,Switzerland,software_house,https://github.com/lakeraai
+CoinSpace,coin.space,Switzerland,software_house,https://github.com/CoinSpace
+Bancor,bancor.network,Switzerland,software_house,https://github.com/bancorprotocol
+ergo.services,ergo.services,Switzerland,software_house,https://github.com/ergo-services
+Laboratory of Intelligent Systems @ EPFL,lis.epfl.ch,Switzerland,software_house,https://github.com/lis-epfl
+RGL: Realistic Graphics Lab,rgl.epfl.ch,Switzerland,software_house,https://github.com/rgl-epfl
+iterate GmbH,iterate.ch,Switzerland,software_house,https://github.com/iterate-ch
+Nexthink,nexthink.com,Switzerland,software_house,https://github.com/nexthink
+Embedded Systems Lab (ESL) - EPFL,esl.epfl.ch,Switzerland,software_house,https://github.com/esl-epfl
+Toradex,toradex.com,Switzerland,software_house,https://github.com/toradex
+MuleSoft AI Chain (MAC) Project,mac-project.ai,Switzerland,software_house,https://github.com/MuleSoft-AI-Chain-Project
+SSP Data,sspdata.ch,Switzerland,software_house,https://github.com/ssp-data
+pCloud Open Source,pcloud.com,Switzerland,software_house,https://github.com/pCloud
+LibrePCB,librepcb.org,Switzerland,software_house,https://github.com/LibrePCB
+LocalStack Samples,localstack.cloud,Switzerland,software_house,https://github.com/localstack-samples
+Valory,valory.xyz,Switzerland,software_house,https://github.com/valory-xyz
+Activity Launcher,activitylauncher.net,Switzerland,software_house,https://github.com/ActivityLauncher
+Swiss Data Science Center,datascience.ch,Switzerland,software_house,https://github.com/SwissDataScienceCenter
+Streamr,streamr.network,Switzerland,software_house,https://github.com/streamr-dev
+BlueGlass | Team Farner,blueglass.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/blueglass-team-farner/
+Bitforge,bitforge.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/bitforge/
+om3 Marketing,om3.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/om3-marketing/
+Okitah,okitah.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/okitah/
+eigengrau,eigengrau.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/eigengrau/
+Lagom+,lagomplus.com,Switzerland,agency,https://digitalagencynetwork.com/agency/lagom/
+Pyango,pyango.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/pyango/
+Digicy,digicy.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/digicy/
+Salz &amp; Water,salzandwater.com,Switzerland,agency,https://digitalagencynetwork.com/agency/salz-water/
+R17 Ventures,r17ventures.com,Switzerland,agency,https://digitalagencynetwork.com/agency/r17-ventures/
+pjxl.ch,pjxl.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/pjxl-ch/
+SCALEZ,scalez.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/scalez/
+flin,flin.agency,Switzerland,agency,https://digitalagencynetwork.com/agency/flin/
+Dream Production,dreamproduction.com,Switzerland,agency,https://digitalagencynetwork.com/agency/dream-production/
+Violetta Digital Craft,violetta.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/violetta-digital-craft/
+Highway 61,highway-61.ch,Switzerland,agency,https://digitalagencynetwork.com/agency/highway-61/
