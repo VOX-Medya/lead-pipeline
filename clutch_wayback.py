@@ -45,6 +45,30 @@ SLUGS = {
 
 DEFAULT_CATEGORIES = ["web-development", "custom-software-development", "web-design"]
 
+PROXY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "proxy.env")
+
+
+def load_proxy():
+    """proxy.env'den proxy URL'si çözer.
+
+    Kabul edilen formatlar:
+      http://user:pass@host:port   (tam URL)
+      host:port:user:pass          (Webshare liste formatı)
+    """
+    if not os.path.exists(PROXY_FILE):
+        return None
+    raw = open(PROXY_FILE).read().strip()
+    if not raw:
+        return None
+    if raw.startswith("http"):
+        return raw
+    parts = raw.split(":")
+    if len(parts) == 4:
+        host, port, user, pw = parts
+        return f"http://{user}:{pw}@{host}:{port}"
+    print(f"warning: proxy.env formatı anlaşılamadı: {raw[:30]}...", file=sys.stderr)
+    return None
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 }
@@ -76,13 +100,14 @@ def mark_done(slug):
         f.write(slug + "\n")
 
 
-def get_with_retry(url, sleep_s=10):
+def get_with_retry(url, sleep_s=10, proxies=None):
     """GET with politeness sleep and exponential backoff on 429.
     Returns (status, text) or (None, None) on network error."""
     time.sleep(sleep_s)
     for attempt in range(4):
         try:
-            resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+            resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT,
+                                proxies=proxies)
         except Exception as e:
             print(f"warning: request failed for {url}: {e}", file=sys.stderr)
             return None, None
@@ -165,6 +190,10 @@ def main():
 
     os.makedirs(DATA_DIR, exist_ok=True)
     done = load_done()
+    proxy_url = load_proxy()
+    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+    if proxies:
+        print(f"proxy kullanılıyor: {proxy_url.split('@')[-1]}", flush=True)
 
     total_rows = 0
     total_skipped = 0
@@ -190,7 +219,7 @@ def main():
                 else:
                     url = f"https://web.archive.org/web/2024/https://clutch.co/{slug}/{cat}?page={page_number}"
                 try:
-                    status, text = get_with_retry(url)
+                    status, text = get_with_retry(url, proxies=proxies)
                 except Exception as e:
                     print(f"warning: page fetch failed for {url}: {e}", file=sys.stderr)
                     status, text = None, None
@@ -219,7 +248,7 @@ def main():
             cat = per_category.get(slug_prof, categories[0] if categories else "")
             url = f"https://web.archive.org/web/2024/https://clutch.co/profile/{slug_prof}"
             try:
-                status, text = get_with_retry(url)
+                status, text = get_with_retry(url, proxies=proxies)
             except Exception as e:
                 print(f"warning: profile fetch failed for {url}: {e}", file=sys.stderr)
                 status, text = None, None
