@@ -12,6 +12,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 GITHUB = BASE / "data" / "github"
 CLUTCH = BASE / "data" / "clutch"
+DAN = BASE / "data" / "dan"
 OUT = BASE / "inputs" / "sites"
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -40,6 +41,18 @@ def main():
                     r.get("source", ""),
                 ])
     for fp in sorted(CLUTCH.glob("clutch_agencies_*.csv")):
+        cc = fp.stem.rsplit("_", 1)[-1]
+        with open(fp, newline="") as f:
+            for r in csv.DictReader(f):
+                w = clean_website(r.get("website", ""))
+                if not w or w in seen:
+                    continue
+                seen.add(w)
+                per_cc.setdefault(cc, []).append([
+                    r.get("name", ""), w, r.get("country", ""), "agency",
+                    r.get("source_url", ""),
+                ])
+    for fp in sorted(DAN.glob("dan_agencies_*.csv")):
         cc = fp.stem.rsplit("_", 1)[-1]
         with open(fp, newline="") as f:
             for r in csv.DictReader(f):
