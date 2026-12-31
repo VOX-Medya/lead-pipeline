@@ -76,6 +76,27 @@ COUNTRIES = {
     "PE": ["Peru", ["Lima"]],
     "UY": ["Uruguay", ["Montevideo"]],
     "CR": ["Costa Rica", ["San Jose"]],
+    # --- Asya (Çin anakarası hariç) ---
+    "IN": ["India", ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai",
+                     "Pune", "Kolkata", "Ahmedabad"]],
+    "SG": ["Singapore", ["Singapore"]],
+    "HK": ["Hong Kong", ["Hong Kong"]],
+    "AE": ["United Arab Emirates", ["Dubai", "Abu Dhabi"]],
+    "IL": ["Israel", ["Tel Aviv", "Jerusalem", "Haifa"]],
+    "PK": ["Pakistan", ["Lahore", "Karachi", "Islamabad"]],
+    "PH": ["Philippines", ["Manila", "Cebu", "Davao City"]],
+    "VN": ["Vietnam", ["Ho Chi Minh City", "Hanoi", "Da Nang"]],
+    "ID": ["Indonesia", ["Jakarta", "Bandung", "Yogyakarta"]],
+    "MY": ["Malaysia", ["Kuala Lumpur", "Penang"]],
+    "TH": ["Thailand", ["Bangkok", "Chiang Mai"]],
+    "JP": ["Japan", ["Tokyo", "Osaka", "Kyoto", "Fukuoka"]],
+    "KR": ["South Korea", ["Seoul", "Busan", "Incheon"]],
+    "TW": ["Taiwan", ["Taipei", "Taichung", "Hsinchu"]],
+    "BD": ["Bangladesh", ["Dhaka", "Chittagong"]],
+    "SA": ["Saudi Arabia", ["Riyadh", "Jeddah"]],
+    "QA": ["Qatar", ["Doha"]],
+    "KW": ["Kuwait", ["Kuwait City"]],
+    "LK": ["Sri Lanka", ["Colombo"]],
 }
 
 # Dalga 3: ek şehirler

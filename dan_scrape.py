@@ -99,6 +99,15 @@ LOCATIONS = {
     "ottawa": ("Ottawa", "CA", "Canada"),
     "halifax": ("Halifax", "CA", "Canada"),
     "canada": ("", "CA", "Canada"),
+    # --- Asya ---
+    "bangkok": ("Bangkok", "TH", "Thailand"),
+    "dubai": ("Dubai", "AE", "United Arab Emirates"),
+    "hong-kong": ("Hong Kong", "HK", "Hong Kong"),
+    "singapore": ("Singapore", "SG", "Singapore"),
+    "tokyo": ("Tokyo", "JP", "Japan"),
+    "mumbai": ("Mumbai", "IN", "India"),
+    "new-delhi": ("New Delhi", "IN", "India"),
+    "shanghai": ("Shanghai", "CN", "China"),
 }
 
 PROFILE_RE = re.compile(r'https://digitalagencynetwork\.com/agency/([a-z0-9-]+)/')

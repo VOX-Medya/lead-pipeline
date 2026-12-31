@@ -76,6 +76,27 @@ CITIES = {
     "PE": ["Lima"],
     "UY": ["Montevideo"],
     "CR": ["San Jose"],
+    # --- Asya (Çin anakarası hariç) ---
+    "IN": ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai", "Pune",
+           "Kolkata", "Ahmedabad"],
+    "SG": ["Singapore"],
+    "HK": ["Hong Kong"],
+    "AE": ["Dubai", "Abu Dhabi"],
+    "IL": ["Tel Aviv", "Jerusalem", "Haifa"],
+    "PK": ["Lahore", "Karachi", "Islamabad"],
+    "PH": ["Manila", "Cebu", "Davao City"],
+    "VN": ["Ho Chi Minh City", "Hanoi", "Da Nang"],
+    "ID": ["Jakarta", "Bandung", "Yogyakarta"],
+    "MY": ["Kuala Lumpur", "Penang"],
+    "TH": ["Bangkok", "Chiang Mai"],
+    "JP": ["Tokyo", "Osaka", "Kyoto", "Fukuoka"],
+    "KR": ["Seoul", "Busan", "Incheon"],
+    "TW": ["Taipei", "Taichung", "Hsinchu"],
+    "BD": ["Dhaka", "Chittagong"],
+    "SA": ["Riyadh", "Jeddah"],
+    "QA": ["Doha"],
+    "KW": ["Kuwait City"],
+    "LK": ["Colombo"],
 }
 
 COUNTRIES = {
@@ -89,6 +110,12 @@ COUNTRIES = {
     "UA": "Ukraine", "US": "United States", "CA": "Canada", "BR": "Brazil",
     "MX": "Mexico", "AR": "Argentina", "CL": "Chile", "CO": "Colombia",
     "PE": "Peru", "UY": "Uruguay", "CR": "Costa Rica",
+    "IN": "India", "SG": "Singapore", "HK": "Hong Kong",
+    "AE": "United Arab Emirates", "IL": "Israel", "PK": "Pakistan",
+    "PH": "Philippines", "VN": "Vietnam", "ID": "Indonesia",
+    "MY": "Malaysia", "TH": "Thailand", "JP": "Japan", "KR": "South Korea",
+    "TW": "Taiwan", "BD": "Bangladesh", "SA": "Saudi Arabia", "QA": "Qatar",
+    "KW": "Kuwait", "LK": "Sri Lanka",
 }
 
 # Dalga 3: ek şehirler (ilk listedeki şehirlere eklenir)
