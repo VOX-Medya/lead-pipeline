@@ -142,10 +142,13 @@ NEW_CITIES = {
     "PE": ["Arequipa", "Trujillo", "Cusco"],
 }
 
-MIN_INTERVAL = 2.2  # saniye; search API limiti 30 istek/dk
+MIN_INTERVAL_SEARCH = 2.2  # saniye; search API limiti 30 istek/dk
+MIN_INTERVAL_CORE = 0.8    # saniye; core API limiti 5000 istek/saat
 _last_req = 0.0
 
 CSV_HEADER = ["email", "name", "login", "city", "country", "source"]
+PROF_HEADER = ["login", "name", "bio", "company", "blog", "followers",
+               "city", "country", "source"]
 
 
 def gh_token() -> str:
@@ -159,9 +162,11 @@ def gh_token() -> str:
 
 
 def api_get(session, url, params=None, retries=4):
-    """Hız sınırına takılmadan tek GET; 403/429'da reset'i bekler."""
+    """Hız sınırına takılmadan tek GET; 403/429'da reset'i bekler.
+    Search uçları sıkı (30/dk), core uçları gevşek (5000/saat) aralıkla gider."""
     global _last_req
-    wait = _last_req + MIN_INTERVAL - time.time()
+    interval = MIN_INTERVAL_SEARCH if "/search/" in url else MIN_INTERVAL_CORE
+    wait = _last_req + interval - time.time()
     if wait > 0:
         time.sleep(wait)
     r = None
@@ -208,6 +213,24 @@ def search_users(session, city, limit, max_followers=None):
         users.extend(items)
         page += 1
     return users[:limit]
+
+
+def profile_info(session, login):
+    """Kullanıcının GitHub profilinden kişiselleştirme verileri."""
+    data = api_get(session, f"{API}/users/{login}")
+    if not data:
+        return None
+    blog = (data.get("blog") or "").strip()
+    if blog and not blog.startswith("http"):
+        blog = "https://" + blog
+    return {
+        "login": login,
+        "name": (data.get("name") or "").strip(),
+        "bio": " ".join((data.get("bio") or "").split())[:200],
+        "company": (data.get("company") or "").strip()[:80],
+        "blog": blog,
+        "followers": data.get("followers", 0),
+    }
 
 
 def emails_from_user(session, login):
@@ -291,13 +314,29 @@ def main():
               flush=True)
 
         out_path = DATA / f"freelancers_{cc}.csv"
+        prof_path = DATA / f"profiles_{cc}.csv"
         write_header = not out_path.exists() or out_path.stat().st_size == 0
+        prof_wh = not prof_path.exists() or prof_path.stat().st_size == 0
         for i, u in enumerate(new, 1):
             try:
                 emails = emails_from_user(session, u["login"])
             except Exception as e:
                 print(f"  kullanıcı hatası {u['login']}: {e}", flush=True)
                 emails = []
+            try:
+                prof = profile_info(session, u["login"])
+            except Exception as e:
+                print(f"  profil hatası {u['login']}: {e}", flush=True)
+                prof = None
+            if prof:
+                with open(prof_path, "a", newline="") as f:
+                    w = csv.writer(f)
+                    if prof_wh:
+                        w.writerow(PROF_HEADER)
+                        prof_wh = False
+                    w.writerow([prof["login"], prof["name"], prof["bio"],
+                                prof["company"], prof["blog"], prof["followers"],
+                                city, COUNTRIES[cc], u["html_url"]])
             with open(out_path, "a", newline="") as f:
                 w = csv.writer(f)
                 if write_header:

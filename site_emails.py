@@ -35,6 +35,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 HEADERS = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+PHONE_RE = re.compile(r"\+?[\d][\d ()\-./]{6,17}[\d]")
 FREE_MAIL = ("gmail.com", "outlook.com", "yahoo.com", "hotmail.com", "icloud.com",
              "proton.me", "protonmail.com", "mail.com", "gmx.de", "gmx.net",
              "gmx.com", "web.de", "aol.com", "yandex.com", "live.com", "msn.com")
@@ -120,12 +121,26 @@ def fetch_url(session, url):
     return None
 
 
+def extract_phones(html_text):
+    """HTML'den telefon numarası kalıpları çıkarır (gürültüyü filtreler)."""
+    text = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", html_text,
+                  flags=re.S | re.I)
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    text = html.unescape(text)
+    found = set()
+    for m in PHONE_RE.finditer(text):
+        digits = re.sub(r"\D", "", m.group(0))
+        if 8 <= len(digits) <= 15 and digits[0] != "0" * 4:
+            found.add(m.group(0).strip().strip(".-"))
+    return sorted(found)[:2]
+
+
 def process_agency(session, row):
     """Tek ajans: siteleri tara, e-posta bul, doğrula."""
     domain = clean_website(row["website"])
     if not domain or "." not in domain:
         return None
-    emails, seen_content = set(), set()
+    emails, phones, seen_content = set(), set(), set()
     for url in page_paths(domain):
         try:
             content = fetch_url(session, url)
@@ -137,6 +152,7 @@ def process_agency(session, row):
             continue
         seen_content.add(content)
         emails.update(extract_emails(content))
+        phones.update(extract_phones(content))
         if len(emails) >= 6:  # yeterli, dur
             break
     if not emails:
@@ -162,7 +178,8 @@ def process_agency(session, row):
     return {"email": verified[0], "emails": verified,
             "name": row.get("name", ""), "website": domain,
             "country": row.get("country", ""), "type": row.get("type", "agency"),
-            "source_url": row.get("source_url", "")}
+            "source_url": row.get("source_url", ""),
+            "phones": "|".join(phones)}
 
 
 def main():
@@ -241,7 +258,7 @@ def main():
                     w = csv.writer(f)
                     if write_header:
                         w.writerow(["email", "emails", "name", "website",
-                                    "country", "type", "source_url"])
+                                    "country", "type", "source_url", "phones"])
                     for e in res["emails"]:
                         if e in seen_emails:
                             continue
@@ -249,7 +266,7 @@ def main():
                         found_total += 1
                         w.writerow([e, "|".join(res["emails"]), res["name"],
                                     domain, res["country"], res["type"],
-                                    res["source_url"]])
+                                    res["source_url"], res.get("phones", "")])
             if i % 25 == 0:
                 print(f"  {i}/{len(rows)} işlendi, e-posta: {found_total}",
                       flush=True)

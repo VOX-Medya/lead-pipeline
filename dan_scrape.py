@@ -108,6 +108,7 @@ OG_TITLE_RE = re.compile(r'<meta property="og:title" content="([^"]*)"')
 BUTTON_RE = re.compile(
     r'<a href="(https?://[^"]+)"[^>]*class="[^"]*thb-post-agency-top-visit-agency',
     re.I)
+EMP_RE = re.compile(r'([0-9]+-[0-9]+|[0-9]+\+)\s+Employees?')
 
 
 def get(url):
@@ -188,7 +189,9 @@ def main():
         print(f"[{cc}] {city or slug}: {len(profiles)} profil bulundu", flush=True)
 
         out_path = DATA / f"dan_agencies_{cc}.csv"
+        emp_path = DATA / f"dan_employees_{cc}.csv"
         write_header = not out_path.exists() or out_path.stat().st_size == 0
+        emp_wh = not emp_path.exists() or emp_path.stat().st_size == 0
         for slug_p in profiles:
             if slug_p in done:
                 continue
@@ -198,6 +201,14 @@ def main():
                 mark_done(done_path, slug_p)
                 done.add(slug_p)
                 continue
+            em = EMP_RE.search(html)
+            if em:
+                with open(emp_path, "a", newline="") as f:
+                    w = csv.writer(f)
+                    if emp_wh:
+                        w.writerow(["source_url", "employees"])
+                        emp_wh = False
+                    w.writerow([purl, em.group(1)])
             m = OG_TITLE_RE.search(html)
             name = m.group(1).strip() if m else slug_p.replace("-", " ").title()
             site = ""
