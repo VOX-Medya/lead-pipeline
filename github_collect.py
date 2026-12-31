@@ -89,6 +89,57 @@ COUNTRIES = {
     "PE": "Peru", "UY": "Uruguay", "CR": "Costa Rica",
 }
 
+# Dalga 3: ek şehirler (ilk listedeki şehirlere eklenir)
+NEW_CITIES = {
+    "DE": ["Stuttgart", "Dusseldorf", "Leipzig", "Dresden", "Nuremberg",
+           "Hannover", "Bonn", "Karlsruhe", "Mannheim"],
+    "GB": ["Leeds", "Glasgow", "Liverpool", "Cambridge", "Oxford", "Cardiff",
+           "Belfast", "Newcastle", "Sheffield", "Brighton"],
+    "FR": ["Marseille", "Nice", "Nantes", "Strasbourg", "Montpellier",
+           "Rennes", "Grenoble", "Toulon", "Dijon"],
+    "NL": ["The Hague", "Groningen", "Leiden", "Delft", "Tilburg", "Nijmegen"],
+    "ES": ["Zaragoza", "Bilbao", "Alicante", "Murcia", "Granada", "Palma",
+           "Vigo", "Gijon"],
+    "IT": ["Venice", "Verona", "Padua", "Genoa", "Bari", "Catania", "Palermo",
+           "Trieste", "Parma", "Modena"],
+    "SE": ["Uppsala", "Linkoping", "Vasteras", "Orebro"],
+    "CH": ["Lausanne", "Bern", "Lugano", "Lucerne"],
+    "AT": ["Salzburg", "Innsbruck", "Klagenfurt"],
+    "PL": ["Lodz", "Lublin", "Katowice", "Bydgoszcz", "Szczecin", "Bialystok"],
+    "PT": ["Coimbra", "Aveiro", "Funchal", "Faro"],
+    "IE": ["Limerick", "Waterford"],
+    "DK": ["Odense", "Aalborg"],
+    "FI": ["Turku", "Oulu", "Jyvaskyla"],
+    "NO": ["Trondheim", "Stavanger", "Tromso"],
+    "BE": ["Liege", "Charleroi", "Leuven", "Namur"],
+    "CZ": ["Ostrava", "Olomouc", "Plzen"],
+    "RO": ["Iasi", "Brasov", "Sibiu", "Oradea", "Constanta"],
+    "GR": ["Patras", "Heraklion", "Larissa"],
+    "HU": ["Debrecen", "Szeged"],
+    "LT": ["Kaunas", "Klaipeda"],
+    "EE": ["Tartu"],
+    "LV": ["Daugavpils"],
+    "SK": ["Kosice", "Nitra"],
+    "HR": ["Split", "Rijeka", "Osijek"],
+    "RS": ["Novi Sad", "Nis", "Kragujevac"],
+    "BG": ["Plovdiv", "Varna", "Burgas"],
+    "UA": ["Odesa", "Dnipro", "Vinnytsia", "Zaporizhzhia", "Mykolaiv"],
+    "US": ["Phoenix", "San Antonio", "San Jose", "Jacksonville", "Columbus",
+           "Charlotte", "Indianapolis", "Washington", "Nashville", "Detroit",
+           "Minneapolis", "St. Louis", "Tampa", "Pittsburgh", "Sacramento",
+           "Baltimore", "Cleveland", "Kansas City", "Las Vegas", "Cincinnati",
+           "Raleigh", "Milwaukee", "Orlando", "Madison", "Honolulu"],
+    "CA": ["Winnipeg", "Edmonton", "Hamilton", "Kitchener", "Victoria",
+           "Saskatoon", "London Ontario", "Mississauga"],
+    "BR": ["Brasilia", "Fortaleza", "Salvador", "Manaus", "Goiania",
+           "Campinas", "Vitoria", "Natal", "Joao Pessoa", "Belem"],
+    "MX": ["Puebla", "Queretaro", "Merida", "Tijuana", "Leon"],
+    "AR": ["Mendoza", "La Plata", "Mar del Plata", "Salta"],
+    "CL": ["Concepcion", "Antofagasta", "Temuco"],
+    "CO": ["Barranquilla", "Cartagena", "Bucaramanga", "Pereira"],
+    "PE": ["Arequipa", "Trujillo", "Cusco"],
+}
+
 MIN_INTERVAL = 2.2  # saniye; search API limiti 30 istek/dk
 _last_req = 0.0
 
@@ -219,7 +270,8 @@ def main():
         if not targets:
             sys.exit(f"Şehir listede yok: {args.city}")
     else:
-        targets = [(cc, city) for cc, cities in CITIES.items() for city in cities]
+        targets = [(cc, city) for cc, cities in CITIES.items()
+                   for city in cities + NEW_CITIES.get(cc, [])]
 
     total_found = 0
     for cc, city in targets:
