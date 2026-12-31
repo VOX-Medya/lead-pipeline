@@ -13,6 +13,7 @@ Kullanım:
 import argparse
 import csv
 import html
+import os
 import re
 import subprocess
 import threading
@@ -22,9 +23,11 @@ from pathlib import Path
 import requests
 
 BASE = Path(__file__).resolve().parent
-CLUTCH_DIR = BASE / "data" / "clutch"
-ORGS_DIR = BASE / "data" / "github"
-OUT_DIR = BASE / "data" / "emails"
+DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
+CLUTCH_DIR = DATA_ROOT / "clutch"
+ORGS_DIR = DATA_ROOT / "github"
+DAN_DIR = DATA_ROOT / "dan"
+OUT_DIR = DATA_ROOT / "emails"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -184,9 +187,10 @@ def main():
     else:
         input_files = sorted(CLUTCH_DIR.glob("clutch_agencies_*.csv"))
         input_files += sorted(ORGS_DIR.glob("orgs_*.csv"))
+        input_files += sorted(DAN_DIR.glob("dan_agencies_*.csv"))
         cc_fixed = None
         if not input_files:
-            print("Girdi yok: önce clutch_wayback.py veya github_orgs.py çalıştırın.")
+            print("Girdi yok: önce clutch_wayback.py, github_orgs.py veya dan_scrape.py çalıştırın.")
             return
 
     done_path = OUT_DIR / ".done_domains"

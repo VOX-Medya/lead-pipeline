@@ -11,6 +11,7 @@ Kullanım:
 """
 import argparse
 import csv
+import os
 import subprocess
 import sys
 import time
@@ -19,7 +20,8 @@ from pathlib import Path
 import requests
 
 BASE = Path(__file__).resolve().parent
-DATA = BASE / "data" / "github"
+DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
+DATA = DATA_ROOT / "github"
 DATA.mkdir(parents=True, exist_ok=True)
 
 API = "https://api.github.com"
@@ -147,9 +149,12 @@ CSV_HEADER = ["email", "name", "login", "city", "country", "source"]
 
 
 def gh_token() -> str:
+    env = os.environ.get("GH_PAT")
+    if env:
+        return env.strip()
     tok = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True)
     if tok.returncode != 0 or not tok.stdout.strip():
-        sys.exit("gh CLI giriş yapmamış: `gh auth login` gerekli.")
+        sys.exit("GH_PAT ortam değişkeni veya `gh auth login` gerekli.")
     return tok.stdout.strip()
 
 
@@ -253,6 +258,8 @@ def main():
     ap.add_argument("--limit", type=int, default=400, help="Şehir başına kullanıcı")
     ap.add_argument("--max-followers", type=int, default=1000,
                     help="Bu takipçi sayısının üstündekileri atla (freelance odak)")
+    ap.add_argument("--max-cities", type=int, default=0,
+                    help="Bu koşuda en fazla N şehir işle (0 = sınırsız; bulut modu)")
     args = ap.parse_args()
 
     token = gh_token()
@@ -272,6 +279,8 @@ def main():
     else:
         targets = [(cc, city) for cc, cities in CITIES.items()
                    for city in cities + NEW_CITIES.get(cc, [])]
+    if args.max_cities:
+        targets = targets[: args.max_cities]
 
     total_found = 0
     for cc, city in targets:

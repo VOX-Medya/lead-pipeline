@@ -1,0 +1,55 @@
+name: Cloud Collect
+
+on:
+  schedule:
+    # 6 saatte bir (GitHub cron UTC'dedir)
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: cloud-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      # Kasa repo: listeler buraya yazılır (private, herkese kapalı)
+      - uses: actions/checkout@v4
+        with:
+          repository: mehmetaksoydev/lead-pipeline-vault
+          token: ${{ secrets.DATA_REPO_TOKEN }}
+          path: vault
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+
+      - name: Topla
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          LEAD_DATA_DIR: vault/data
+        run: |
+          python github_collect.py --limit 200 --max-cities 40 || true
+          python github_orgs.py --limit 100 --max-cities 60 || true
+          python dan_scrape.py --max-locations 15 || true
+          python build_inputs.py || true
+          python site_emails.py --workers 8 --max-agencies 2000 || true
+          python merge.py || true
+
+      - name: Kasaya yaz
+        run: |
+          cd vault
+          git config user.name "lead-pipeline-bot"
+          git config user.email "lead-pipeline-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "değişiklik yok"
+          else
+            git commit -m "collect $(date -u +%F-%H%M)" -q
+            git push
+          fi

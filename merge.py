@@ -13,12 +13,14 @@ Girdiler:
 Ayrıca data/final/_summary.csv: ülke başına satır sayısı.
 """
 import csv
+import os
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-GITHUB = BASE / "data" / "github"
-EMAILS = BASE / "data" / "emails"
-FINAL = BASE / "data" / "final"
+DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
+GITHUB = DATA_ROOT / "github"
+EMAILS = DATA_ROOT / "emails"
+FINAL = DATA_ROOT / "final"
 FINAL.mkdir(parents=True, exist_ok=True)
 
 HEADER = ["email", "name", "type", "city", "country", "website", "source"]

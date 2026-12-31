@@ -7,13 +7,15 @@ inputs/sites/{CC}.csv yazar: name,website,country,type,source_url.
 E-posta sütunu bilinçli olarak ÇIKARILMAZ değil, hiç kopyalanmaz.
 """
 import csv
+import os
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-GITHUB = BASE / "data" / "github"
-CLUTCH = BASE / "data" / "clutch"
-DAN = BASE / "data" / "dan"
-OUT = BASE / "inputs" / "sites"
+DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
+GITHUB = DATA_ROOT / "github"
+CLUTCH = DATA_ROOT / "clutch"
+DAN = DATA_ROOT / "dan"
+OUT = DATA_ROOT / "inputs" / "sites"
 OUT.mkdir(parents=True, exist_ok=True)
 
 HEADER = ["name", "website", "country", "type", "source_url"]

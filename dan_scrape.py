@@ -11,6 +11,7 @@ Kullanım:
 """
 import argparse
 import csv
+import os
 import re
 import sys
 import time
@@ -20,7 +21,8 @@ from pathlib import Path
 import requests
 
 BASE = Path(__file__).resolve().parent
-DATA = BASE / "data" / "dan"
+DATA_ROOT = Path(os.environ.get("LEAD_DATA_DIR") or (BASE / "data"))
+DATA = DATA_ROOT / "dan"
 DATA.mkdir(parents=True, exist_ok=True)
 
 HEADERS = {
@@ -132,12 +134,16 @@ def main():
                     help="Virgülle ayrılmış slug listesi (varsayılan: tümü)")
     ap.add_argument("--max-profiles", type=int, default=0,
                     help="Konum başına profil sınırı (0 = sınırsız)")
+    ap.add_argument("--max-locations", type=int, default=0,
+                    help="Bu koşuda en fazla N konum işle (0 = sınırsız; bulut modu)")
     args = ap.parse_args()
 
     if args.locations:
         slugs = [s.strip() for s in args.locations.split(",") if s.strip()]
     else:
         slugs = list(LOCATIONS.keys())
+    if args.max_locations:
+        slugs = slugs[: args.max_locations]
 
     done_path = DATA / ".done_profiles"
     done = set(done_path.read_text().split()) if done_path.exists() else set()
