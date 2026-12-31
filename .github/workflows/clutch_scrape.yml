@@ -1,0 +1,33 @@
+name: Clutch Wayback Scrape
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [europe-1, europe-2, america-1, america-2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Scrape
+        run: |
+          case "${{ matrix.group }}" in
+            europe-1) COUNTRIES="de,gb,fr,nl,es,it,se,ch,at,pl" ;;
+            europe-2) COUNTRIES="pt,ie,dk,fi,no,be,cz,ro,gr" ;;
+            america-1) COUNTRIES="us,ca" ;;
+            america-2) COUNTRIES="br,mx,ar,cl,co,pe,uy,cr" ;;
+          esac
+          python clutch_wayback.py --countries "$COUNTRIES" --limit-profiles 60
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clutch-${{ matrix.group }}
+          path: data/clutch/clutch_agencies_*.csv
+          if-no-files-found: ignore

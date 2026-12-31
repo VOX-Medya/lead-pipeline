@@ -1,0 +1,32 @@
+name: Site Email Scrape
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [DE, GB, FR, NL, ES, IT, SE, CH, AT, PL, PT, IE, DK, FI, NO, BE,
+             CZ, RO, GR, HU, LT, EE, LV, SI, SK, HR, RS, BG, UA, US, CA, BR,
+             MX, AR, CL, CO, PE, UY, CR]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Scrape
+        run: |
+          python site_emails.py \
+            --csv inputs/sites/${{ matrix.cc }}.csv \
+            --out data/emails/agencies_${{ matrix.cc }}.csv \
+            --workers 6
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agencies-${{ matrix.cc }}
+          path: data/emails/agencies_${{ matrix.cc }}.csv
+          if-no-files-found: ignore

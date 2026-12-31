@@ -1,0 +1,265 @@
+#!/usr/bin/env python3
+"""
+GitHub freelance developer email collector (Avrupa + Amerika, Türkiye hariç).
+E-postalar, kullanıcıların herkese açık push etkinliklerindeki commit yazar
+e-postalarından alınır. Kaldığı yerden devam eder (--done dosyası).
+
+Kullanım:
+  python3 github_collect.py --city Berlin --limit 30     # hızlı test
+  python3 github_collect.py --limit 400                   # tüm şehirler
+  python3 github_collect.py --city London --limit 1000    # tek şehir
+"""
+import argparse
+import csv
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+BASE = Path(__file__).resolve().parent
+DATA = BASE / "data" / "github"
+DATA.mkdir(parents=True, exist_ok=True)
+
+API = "https://api.github.com"
+HEADERS = {
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+}
+
+CITIES = {
+    # --- Avrupa ---
+    "DE": ["Berlin", "Munich", "Hamburg", "Frankfurt", "Cologne"],
+    "GB": ["London", "Manchester", "Birmingham", "Edinburgh", "Bristol"],
+    "FR": ["Paris", "Lyon", "Toulouse", "Bordeaux", "Lille"],
+    "NL": ["Amsterdam", "Rotterdam", "Utrecht", "Eindhoven"],
+    "ES": ["Madrid", "Barcelona", "Valencia", "Seville", "Malaga"],
+    "IT": ["Milan", "Rome", "Turin", "Bologna", "Naples"],
+    "SE": ["Stockholm", "Gothenburg", "Malmo"],
+    "CH": ["Zurich", "Geneva", "Basel"],
+    "AT": ["Vienna", "Graz", "Linz"],
+    "PL": ["Warsaw", "Krakow", "Wroclaw", "Gdansk", "Poznan"],
+    "PT": ["Lisbon", "Porto", "Braga"],
+    "IE": ["Dublin", "Cork", "Galway"],
+    "DK": ["Copenhagen", "Aarhus"],
+    "FI": ["Helsinki", "Tampere"],
+    "NO": ["Oslo", "Bergen"],
+    "BE": ["Brussels", "Antwerp", "Ghent"],
+    "CZ": ["Prague", "Brno"],
+    "RO": ["Bucharest", "Cluj-Napoca", "Timisoara"],
+    "GR": ["Athens", "Thessaloniki"],
+    "HU": ["Budapest"],
+    "LT": ["Vilnius"],
+    "EE": ["Tallinn"],
+    "LV": ["Riga"],
+    "SI": ["Ljubljana"],
+    "SK": ["Bratislava"],
+    "HR": ["Zagreb"],
+    "RS": ["Belgrade"],
+    "BG": ["Sofia"],
+    "UA": ["Kyiv", "Lviv", "Kharkiv"],
+    # --- Kuzey Amerika ---
+    "US": ["New York", "San Francisco", "Los Angeles", "Seattle", "Austin",
+           "Boston", "Chicago", "Denver", "Miami", "Portland", "San Diego",
+           "Atlanta", "Dallas", "Philadelphia", "Salt Lake City"],
+    "CA": ["Toronto", "Vancouver", "Montreal", "Calgary", "Ottawa", "Quebec City"],
+    # --- Latin Amerika ---
+    "BR": ["Sao Paulo", "Rio de Janeiro", "Belo Horizonte", "Curitiba",
+           "Porto Alegre", "Florianopolis", "Recife"],
+    "MX": ["Mexico City", "Guadalajara", "Monterrey"],
+    "AR": ["Buenos Aires", "Cordoba", "Rosario"],
+    "CL": ["Santiago", "Valparaiso"],
+    "CO": ["Bogota", "Medellin", "Cali"],
+    "PE": ["Lima"],
+    "UY": ["Montevideo"],
+    "CR": ["San Jose"],
+}
+
+COUNTRIES = {
+    "DE": "Germany", "GB": "United Kingdom", "FR": "France", "NL": "Netherlands",
+    "ES": "Spain", "IT": "Italy", "SE": "Sweden", "CH": "Switzerland",
+    "AT": "Austria", "PL": "Poland", "PT": "Portugal", "IE": "Ireland",
+    "DK": "Denmark", "FI": "Finland", "NO": "Norway", "BE": "Belgium",
+    "CZ": "Czechia", "RO": "Romania", "GR": "Greece", "HU": "Hungary",
+    "LT": "Lithuania", "EE": "Estonia", "LV": "Latvia", "SI": "Slovenia",
+    "SK": "Slovakia", "HR": "Croatia", "RS": "Serbia", "BG": "Bulgaria",
+    "UA": "Ukraine", "US": "United States", "CA": "Canada", "BR": "Brazil",
+    "MX": "Mexico", "AR": "Argentina", "CL": "Chile", "CO": "Colombia",
+    "PE": "Peru", "UY": "Uruguay", "CR": "Costa Rica",
+}
+
+MIN_INTERVAL = 2.2  # saniye; search API limiti 30 istek/dk
+_last_req = 0.0
+
+CSV_HEADER = ["email", "name", "login", "city", "country", "source"]
+
+
+def gh_token() -> str:
+    tok = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True)
+    if tok.returncode != 0 or not tok.stdout.strip():
+        sys.exit("gh CLI giriş yapmamış: `gh auth login` gerekli.")
+    return tok.stdout.strip()
+
+
+def api_get(session, url, params=None, retries=4):
+    """Hız sınırına takılmadan tek GET; 403/429'da reset'i bekler."""
+    global _last_req
+    wait = _last_req + MIN_INTERVAL - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    r = None
+    for attempt in range(retries):
+        _last_req = time.time()
+        try:
+            r = session.get(url, params=params, timeout=45)
+        except requests.RequestException as e:
+            sleep = 15 * (2 ** attempt)
+            print(f"  bağlantı hatası ({e.__class__.__name__}), {sleep}s bekleniyor...",
+                  flush=True)
+            time.sleep(sleep)
+            continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (403, 429):
+            reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
+            sleep = max(reset - time.time() + 2, 30)
+            print(f"  rate-limit, {sleep:.0f}s bekleniyor...", flush=True)
+            time.sleep(sleep)
+            continue
+        if r.status_code == 422:
+            return None
+        time.sleep(2 ** attempt)
+    print(f"  HATA {r.status_code if r is not None else 'bağlantı'}: {url}", flush=True)
+    return None
+
+
+def search_users(session, city, limit, max_followers=None):
+    """Şehre göre kullanıcıları takipçi sırasına göre arar."""
+    q = f'location:"{city}" type:user' if " " in city else f"location:{city} type:user"
+    if max_followers:
+        q += f" followers:1..{max_followers}"
+    users, page = [], 1
+    while len(users) < limit and page <= 34:
+        params = {"q": q, "per_page": 100, "page": page,
+                  "sort": "followers", "order": "desc"}
+        data = api_get(session, f"{API}/search/users", params)
+        if data is None:
+            break
+        items = data.get("items", [])
+        if not items:
+            break
+        users.extend(items)
+        page += 1
+    return users[:limit]
+
+
+def emails_from_user(session, login):
+    """Kullanıcının commit geçmişinden e-postalarını çıkarır (search/commits).
+
+    Commit araması `author:LOGIN` ile yapılır; sonuçlar, commit'in gerçekten
+    bu kullanıcıya ait olduğundan emin olmak için login ile doğrulanır.
+    """
+    params = {"q": f"author:{login}", "per_page": 100}
+    data = api_get(session, f"{API}/search/commits", params)
+    if not data:
+        return []
+    out, seen = [], set()
+    for item in data.get("items", []) or []:
+        author_u = (item.get("author") or {}).get("login", "")
+        committer_u = (item.get("committer") or {}).get("login", "")
+        if login.lower() not in (author_u.lower(), committer_u.lower()):
+            continue
+        a = (item.get("commit") or {}).get("author") or {}
+        email = (a.get("email") or "").strip().lower()
+        name = (a.get("name") or "").strip()
+        if (email and "@" in email and " " not in email
+                and "." in email.split("@")[-1]
+                and "noreply.github.com" not in email and email not in seen):
+            seen.add(email)
+            out.append((email, name))
+            if len(out) >= 2:  # kullanıcı başına en fazla 2 farklı e-posta
+                break
+    return out
+
+
+def load_existing_emails():
+    seen = set()
+    for path in DATA.glob("freelancers_*.csv"):
+        try:
+            with open(path, newline="") as f:
+                for row in csv.DictReader(f):
+                    if row.get("email"):
+                        seen.add(row["email"].strip().lower())
+        except Exception:
+            pass
+    return seen
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--city", help="Sadece tek şehir işle")
+    ap.add_argument("--limit", type=int, default=400, help="Şehir başına kullanıcı")
+    ap.add_argument("--max-followers", type=int, default=1000,
+                    help="Bu takipçi sayısının üstündekileri atla (freelance odak)")
+    args = ap.parse_args()
+
+    token = gh_token()
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    session.headers["Authorization"] = f"Bearer {token}"
+
+    done_path = DATA / ".done_logins"
+    done = set(done_path.read_text().split()) if done_path.exists() else set()
+    seen_emails = load_existing_emails()
+
+    if args.city:
+        targets = [(cc, args.city) for cc, cities in CITIES.items()
+                   if args.city in cities]
+        if not targets:
+            sys.exit(f"Şehir listede yok: {args.city}")
+    else:
+        targets = [(cc, city) for cc, cities in CITIES.items() for city in cities]
+
+    total_found = 0
+    for cc, city in targets:
+        print(f"[{cc}] {city}: kullanıcılar aranıyor (limit {args.limit})...", flush=True)
+        users = search_users(session, city, args.limit, args.max_followers)
+        new = [u for u in users if u["login"] not in done]
+        print(f"[{cc}] {city}: {len(users)} kullanıcı bulundu, işlenecek {len(new)}",
+              flush=True)
+
+        out_path = DATA / f"freelancers_{cc}.csv"
+        write_header = not out_path.exists() or out_path.stat().st_size == 0
+        for i, u in enumerate(new, 1):
+            try:
+                emails = emails_from_user(session, u["login"])
+            except Exception as e:
+                print(f"  kullanıcı hatası {u['login']}: {e}", flush=True)
+                emails = []
+            with open(out_path, "a", newline="") as f:
+                w = csv.writer(f)
+                if write_header:
+                    w.writerow(CSV_HEADER)
+                    write_header = False
+                for email, name in emails:
+                    if email in seen_emails:
+                        continue
+                    seen_emails.add(email)
+                    total_found += 1
+                    w.writerow([email, name, u["login"], city,
+                                COUNTRIES[cc], u["html_url"]])
+            with open(done_path, "a") as f:
+                f.write(u["login"] + "\n")
+            done.add(u["login"])
+            if i % 20 == 0:
+                print(f"  {i}/{len(new)} işlendi, toplam e-posta: {total_found}",
+                      flush=True)
+        print(f"[{cc}] {city} bitti. Toplam benzersiz e-posta: {total_found}",
+              flush=True)
+
+    print(f"BİTTİ. Toplam benzersiz e-posta: {total_found}")
+
+
+if __name__ == "__main__":
+    main()
