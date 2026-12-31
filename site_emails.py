@@ -177,7 +177,8 @@ def process_agency(session, row):
         return None
     return {"email": verified[0], "emails": verified,
             "name": row.get("name", ""), "website": domain,
-            "country": row.get("country", ""), "type": row.get("type", "agency"),
+            "country": row.get("country", ""), "city": row.get("city", ""),
+            "type": row.get("type", "agency"),
             "source_url": row.get("source_url", ""),
             "phones": "|".join(phones)}
 
@@ -257,7 +258,7 @@ def main():
                 with open(out, "a", newline="") as f:
                     w = csv.writer(f)
                     if write_header:
-                        w.writerow(["email", "emails", "name", "website",
+                        w.writerow(["email", "emails", "name", "website", "city",
                                     "country", "type", "source_url", "phones"])
                     for e in res["emails"]:
                         if e in seen_emails:
@@ -265,8 +266,9 @@ def main():
                         seen_emails.add(e)
                         found_total += 1
                         w.writerow([e, "|".join(res["emails"]), res["name"],
-                                    domain, res["country"], res["type"],
-                                    res["source_url"], res.get("phones", "")])
+                                    domain, res.get("city", ""), res["country"],
+                                    res["type"], res["source_url"],
+                                    res.get("phones", "")])
             if i % 25 == 0:
                 print(f"  {i}/{len(rows)} işlendi, e-posta: {found_total}",
                       flush=True)

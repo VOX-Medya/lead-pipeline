@@ -77,8 +77,6 @@ COUNTRIES = {
     "UY": ["Uruguay", ["Montevideo"]],
     "CR": ["Costa Rica", ["San Jose"]],
     # --- Asya (Çin anakarası hariç) ---
-    "IN": ["India", ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai",
-                     "Pune", "Kolkata", "Ahmedabad"]],
     "SG": ["Singapore", ["Singapore"]],
     "HK": ["Hong Kong", ["Hong Kong"]],
     "AE": ["United Arab Emirates", ["Dubai", "Abu Dhabi"]],
@@ -97,6 +95,11 @@ COUNTRIES = {
     "QA": ["Qatar", ["Doha"]],
     "KW": ["Kuwait", ["Kuwait City"]],
     "LK": ["Sri Lanka", ["Colombo"]],
+    # --- HİNDİSTAN (son dalga) ---
+    "IN": ["India", ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai",
+                     "Pune", "Kolkata", "Ahmedabad", "Jaipur", "Lucknow",
+                     "Kochi", "Indore", "Coimbatore", "Chandigarh", "Gurgaon",
+                     "Noida", "Surat", "Nagpur"]],
 }
 
 # Dalga 3: ek şehirler
@@ -229,6 +232,7 @@ def org_details(session, login):
         "login": login,
         "email": email,
         "website": blog,
+        "location": (data.get("location") or "").strip()[:120],
         "source": f"https://github.com/{login}",
     }
 
@@ -276,7 +280,9 @@ def main():
         print(f"[{cc}] {loc}: {len(orgs)} org bulundu, işlenecek {len(new)}", flush=True)
 
         out_path = DATA / f"orgs_{cc}.csv"
+        orgloc_path = DATA / f"org_locations_{cc}.csv"
         write_header = not out_path.exists() or out_path.stat().st_size == 0
+        orgloc_wh = not orgloc_path.exists() or orgloc_path.stat().st_size == 0
         for i, o in enumerate(new, 1):
             try:
                 d = org_details(session, o["login"])
@@ -292,6 +298,13 @@ def main():
                     w.writerow([d["name"], d["login"], d["email"], d["website"],
                                 COUNTRIES[cc][0], "software_house", d["source"]])
                     total_rows += 1
+                if d.get("location"):
+                    with open(orgloc_path, "a", newline="") as f:
+                        w = csv.writer(f)
+                        if orgloc_wh:
+                            w.writerow(["login", "location"])
+                            orgloc_wh = False
+                        w.writerow([d["login"], d["location"]])
             with open(done_path, "a") as f:
                 f.write(o["login"] + "\n")
             done.add(o["login"])

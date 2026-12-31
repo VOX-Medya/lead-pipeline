@@ -12,7 +12,7 @@ BASE = Path(__file__).resolve().parent
 ROOT = BASE / "data" / "emails"
 NEW = BASE / "data" / "emails_new"
 
-HEADER = ["email", "emails", "name", "website", "country", "type",
+HEADER = ["email", "emails", "name", "website", "city", "country", "type",
           "source_url", "phones"]
 
 

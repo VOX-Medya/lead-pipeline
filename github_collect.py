@@ -77,8 +77,6 @@ CITIES = {
     "UY": ["Montevideo"],
     "CR": ["San Jose"],
     # --- Asya (Çin anakarası hariç) ---
-    "IN": ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai", "Pune",
-           "Kolkata", "Ahmedabad"],
     "SG": ["Singapore"],
     "HK": ["Hong Kong"],
     "AE": ["Dubai", "Abu Dhabi"],
@@ -97,6 +95,10 @@ CITIES = {
     "QA": ["Doha"],
     "KW": ["Kuwait City"],
     "LK": ["Colombo"],
+    # --- HİNDİSTAN (son dalga) ---
+    "IN": ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai", "Pune",
+           "Kolkata", "Ahmedabad", "Jaipur", "Lucknow", "Kochi", "Indore",
+           "Coimbatore", "Chandigarh", "Gurgaon", "Noida", "Surat", "Nagpur"],
 }
 
 COUNTRIES = {
@@ -257,6 +259,7 @@ def profile_info(session, login):
         "company": (data.get("company") or "").strip()[:80],
         "blog": blog,
         "followers": data.get("followers", 0),
+        "raw_location": (data.get("location") or "").strip()[:120],
     }
 
 
@@ -310,6 +313,8 @@ def main():
                     help="Bu takipçi sayısının üstündekileri atla (freelance odak)")
     ap.add_argument("--max-cities", type=int, default=0,
                     help="Bu koşuda en fazla N şehir işle (0 = sınırsız; bulut modu)")
+    ap.add_argument("--country-limit", type=int, default=400,
+                    help="Ülke adı sorgusu başına kullanıcı")
     args = ap.parse_args()
 
     token = gh_token()
@@ -322,28 +327,34 @@ def main():
     seen_emails = load_existing_emails()
 
     if args.city:
-        targets = [(cc, args.city) for cc, cities in CITIES.items()
+        targets = [(cc, args.city, False) for cc, cities in CITIES.items()
                    if args.city in cities]
         if not targets:
             sys.exit(f"Şehir listede yok: {args.city}")
     else:
-        targets = [(cc, city) for cc, cities in CITIES.items()
+        targets = [(cc, city, False) for cc, cities in CITIES.items()
                    for city in cities + NEW_CITIES.get(cc, [])]
+        # Ülke adı sorguları (şehir belirtmeyen profiller) — tüm şehirlerden sonra
+        targets += [(cc, COUNTRIES[cc], True) for cc in CITIES]
     if args.max_cities:
         targets = targets[: args.max_cities]
 
     total_found = 0
-    for cc, city in targets:
-        print(f"[{cc}] {city}: kullanıcılar aranıyor (limit {args.limit})...", flush=True)
-        users = search_users(session, city, args.limit, args.max_followers)
+    for cc, loc, is_country in targets:
+        lim = args.country_limit if is_country else args.limit
+        city_field = "" if is_country else loc
+        print(f"[{cc}] {loc}: kullanıcılar aranıyor (limit {lim})...", flush=True)
+        users = search_users(session, loc, lim, args.max_followers)
         new = [u for u in users if u["login"] not in done]
-        print(f"[{cc}] {city}: {len(users)} kullanıcı bulundu, işlenecek {len(new)}",
+        print(f"[{cc}] {loc}: {len(users)} kullanıcı bulundu, işlenecek {len(new)}",
               flush=True)
 
         out_path = DATA / f"freelancers_{cc}.csv"
         prof_path = DATA / f"profiles_{cc}.csv"
+        loc_path = DATA / f"locations_{cc}.csv"
         write_header = not out_path.exists() or out_path.stat().st_size == 0
         prof_wh = not prof_path.exists() or prof_path.stat().st_size == 0
+        loc_wh = not loc_path.exists() or loc_path.stat().st_size == 0
         for i, u in enumerate(new, 1):
             try:
                 emails = emails_from_user(session, u["login"])
@@ -363,7 +374,14 @@ def main():
                         prof_wh = False
                     w.writerow([prof["login"], prof["name"], prof["bio"],
                                 prof["company"], prof["blog"], prof["followers"],
-                                city, COUNTRIES[cc], u["html_url"]])
+                                city_field, COUNTRIES[cc], u["html_url"]])
+                if prof.get("raw_location"):
+                    with open(loc_path, "a", newline="") as f:
+                        w = csv.writer(f)
+                        if loc_wh:
+                            w.writerow(["login", "location"])
+                            loc_wh = False
+                        w.writerow([u["login"], prof["raw_location"]])
             with open(out_path, "a", newline="") as f:
                 w = csv.writer(f)
                 if write_header:
@@ -374,7 +392,7 @@ def main():
                         continue
                     seen_emails.add(email)
                     total_found += 1
-                    w.writerow([email, name, u["login"], city,
+                    w.writerow([email, name, u["login"], city_field,
                                 COUNTRIES[cc], u["html_url"]])
             with open(done_path, "a") as f:
                 f.write(u["login"] + "\n")
@@ -382,7 +400,7 @@ def main():
             if i % 20 == 0:
                 print(f"  {i}/{len(new)} işlendi, toplam e-posta: {total_found}",
                       flush=True)
-        print(f"[{cc}] {city} bitti. Toplam benzersiz e-posta: {total_found}",
+        print(f"[{cc}] {loc} bitti. Toplam benzersiz e-posta: {total_found}",
               flush=True)
 
     print(f"BİTTİ. Toplam benzersiz e-posta: {total_found}")

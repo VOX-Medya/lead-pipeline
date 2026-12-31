@@ -18,7 +18,7 @@ DAN = DATA_ROOT / "dan"
 OUT = BASE / "inputs" / "sites"
 OUT.mkdir(parents=True, exist_ok=True)
 
-HEADER = ["name", "website", "country", "type", "source_url"]
+HEADER = ["name", "website", "country", "city", "type", "source_url"]
 
 
 def clean_website(raw):
@@ -51,8 +51,8 @@ def main():
                     continue
                 seen.add(w)
                 per_cc.setdefault(cc, []).append([
-                    r.get("name", ""), w, r.get("country", ""), "software_house",
-                    r.get("source", ""),
+                    r.get("name", ""), w, r.get("country", ""), "",
+                    "software_house", r.get("source", ""),
                 ])
     for fp in sorted(CLUTCH.glob("clutch_agencies_*.csv")):
         cc = fp.stem.rsplit("_", 1)[-1]
@@ -63,8 +63,8 @@ def main():
                     continue
                 seen.add(w)
                 per_cc.setdefault(cc, []).append([
-                    r.get("name", ""), w, r.get("country", ""), "agency",
-                    r.get("source_url", ""),
+                    r.get("name", ""), w, r.get("country", ""), "",
+                    "agency", r.get("source_url", ""),
                 ])
     for fp in sorted(DAN.glob("dan_agencies_*.csv")):
         cc = fp.stem.rsplit("_", 1)[-1]
@@ -75,8 +75,8 @@ def main():
                     continue
                 seen.add(w)
                 per_cc.setdefault(cc, []).append([
-                    r.get("name", ""), w, r.get("country", ""), "agency",
-                    r.get("source_url", ""),
+                    r.get("name", ""), w, r.get("country", ""),
+                    r.get("city", ""), "agency", r.get("source_url", ""),
                 ])
     for cc, rows in sorted(per_cc.items()):
         with open(OUT / f"{cc}.csv", "w", newline="") as f:
