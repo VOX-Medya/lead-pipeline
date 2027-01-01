@@ -1,271 +1,165 @@
-name,website,country,type,source_url
-Prusa3D,prusa3d.com,Czechia,software_house,https://github.com/prusa3d
-Trezor,trezor.io,Czechia,software_house,https://github.com/trezor
-Multi-robot Systems (MRS) group at Czech Technical University in Prague,mrs.felk.cvut.cz,Czechia,software_house,https://github.com/ctu-mrs
-SatoshiLabs,satoshilabs.com,Czechia,software_house,https://github.com/satoshilabs
-Stratosphere IPS,stratosphereips.org,Czechia,software_house,https://github.com/stratosphereips
-Urbandroid Team,urbandroid.org,Czechia,software_house,https://github.com/urbandroid-team
-Mews,mews.com,Czechia,software_house,https://github.com/MewsSystems
-Windy,windy.com,Czechia,software_house,https://github.com/windycom
-CESNET,cesnet.cz,Czechia,software_house,https://github.com/CESNET
-Dlubal Software,dlubal.com,Czechia,software_house,https://github.com/dlubal-software
-ÚFAL,ufal.mff.cuni.cz,Czechia,software_house,https://github.com/ufal
-CZ.NIC,nic.cz,Czechia,software_house,https://github.com/CZ-NIC
-Keen Software House,keenswh.com,Czechia,software_house,https://github.com/KeenSoftwareHouse
-Czech Technical University,cvut.cz,Czechia,software_house,https://github.com/cvut
-Vision for Robotics and Autonomous Systems,cyber.felk.cvut.cz,Czechia,software_house,https://github.com/ctu-vras
-Zerops,zerops.io,Czechia,software_house,https://github.com/zeropsio
-GoodData,developer.gooddata.com,Czechia,software_house,https://github.com/gooddata
-Nebula Broadcast,nebulabroadcast.com,Czechia,software_house,https://github.com/nebulabroadcast
-client IO,client.io,Czechia,software_house,https://github.com/clientIO
-"DataSentics, a.s.",datasentics.com,Czechia,software_house,https://github.com/DataSentics
-Apify Projects,apify.com,Czechia,software_house,https://github.com/apify-projects
-FlowCrypt a.s.,flowcrypt.com,Czechia,software_house,https://github.com/FlowCrypt
-HAVIT,havit.eu,Czechia,software_house,https://github.com/havit
-SCS Software,scssoft.com,Czechia,software_house,https://github.com/SCSSoftware
-Unicorn Vysoká škola s.r.o.,unicornuniversity.net,Czechia,software_house,https://github.com/UnicornUniversity
-Gymnázium Arabská,gyarab.cz,Czechia,software_house,https://github.com/gyarab
-Dronetag,dronetag.com,Czechia,software_house,https://github.com/dronetag
-Ackee,ackee.cz,Czechia,software_house,https://github.com/AckeeCZ
-Applifting s.r.o.,applifting.io,Czechia,software_house,https://github.com/Applifting
-Wultra,wultra.com,Czechia,software_house,https://github.com/wultra
-Datamole,datamole.ai,Czechia,software_house,https://github.com/datamole-ai
-"BRAILCOM,o.p.s.",brailcom.org,Czechia,software_house,https://github.com/brailcom
-Step Up Labs,stepuplabs.io,Czechia,software_house,https://github.com/step-up-labs
-swarmpit,swarmpit.io,Czechia,software_house,https://github.com/swarmpit
-"Melown Technologies, SE",melowntech.com,Czechia,software_house,https://github.com/melowntech
-"Department of Informatics and Chemistry, UCT Prague",ich.vscht.cz,Czechia,software_house,https://github.com/lich-uct
-Bordel Hackerspace,bordel.space,Czechia,software_house,https://github.com/Bordel
-ARKANCE CZ (CAD Studio),arkance.world,Czechia,software_house,https://github.com/CADstudioCZ
-CTU-Robotics,cturobotics.fs.cvut.cz,Czechia,software_house,https://github.com/CTU-Robotics
-RIGANTI s.r.o.,riganti.cz,Czechia,software_house,https://github.com/riganti
-"Hlídač Státu, z.ú.",hlidacstatu.cz,Czechia,software_house,https://github.com/HlidacStatu
-Recombee,recombee.com,Czechia,software_house,https://github.com/recombee
-EP Commodities,epcommodities.cz,Czechia,software_house,https://github.com/epcommodities
-Slevomat,slevomat.cz,Czechia,software_house,https://github.com/slevomat
-Matee,matee.cz,Czechia,software_house,https://github.com/MateeDevs
-Sourcefabric,sourcefabric.org,Czechia,software_house,https://github.com/sourcefabric
-Industrial Informatics Research Center,industrialinformatics.cz,Czechia,software_house,https://github.com/CTU-IIG
-3D Print Lab FIT CTU,3dprint.fit.cvut.cz,Czechia,software_house,https://github.com/3DprintFIT
-Duvo.ai,duvo.ai,Czechia,software_house,https://github.com/duvoai
-Zonky,zonky.cz,Czechia,software_house,https://github.com/zonkyio
-Orisai,orisai.dev,Czechia,software_house,https://github.com/orisai
-GLAMI,glami.cz,Czechia,software_house,https://github.com/glami
-Artificial Intelligence Center,aic.fel.cvut.cz,Czechia,software_house,https://github.com/aicenter
-DecisionRules.io,decisionrules.io,Czechia,software_house,https://github.com/decisionrules
-KOALA42,koala42.com,Czechia,software_house,https://github.com/Koala42
-GAMEE,gamee.com,Czechia,software_house,https://github.com/gameeapp
-Československá obchodní banka,csob.cz,Czechia,software_house,https://github.com/csob
-"ITDS Consulting, s.r.o.",itds-consulting.com,Czechia,software_house,https://github.com/itds-consulting
-Siemens Industry Software,siemens.com,Czechia,software_house,https://github.com/Polarion
-Displaay,displaay.net,Czechia,software_house,https://github.com/displaay
-Revolt BI ,revolt.bi,Czechia,software_house,https://github.com/RevoltBI
-eM Client,emclient.com,Czechia,software_house,https://github.com/emclient
-Google Global Dart Hackathon Prague,sites.google.com,Czechia,software_house,https://github.com/DartHackPrague
-2N TELEKOMUNIKACE a.s.,2n.com,Czechia,software_house,https://github.com/2NTelekomunikace
-Golang.cz,golang.cz,Czechia,software_house,https://github.com/golang-cz
-GENERAL BYTES,generalbytes.com,Czechia,software_house,https://github.com/GENERALBYTESCOM
-"Česká spořitelna, a.s.",developers.erstegroup.com,Czechia,software_house,https://github.com/Ceskasporitelna
-Laboratory of Genomics and Bioinformatics,img.cas.cz,Czechia,software_house,https://github.com/bioinfocz
-OpenGeoLabs,opengeolabs.cz,Czechia,software_house,https://github.com/OpenGeoLabs
-Emplifi,emplifi.io,Czechia,software_house,https://github.com/Emplifi
-Knowledge Based Software Systems Group,kbss.felk.cvut.cz,Czechia,software_house,https://github.com/kbss-cvut
-Revolgy,revolgy.com,Czechia,software_house,https://github.com/Revolgy-Business-Solutions
-Etnetera Core a.s.,etnetera.cz,Czechia,software_house,https://github.com/etnetera
-OpenPonk,openponk.github.io,Czechia,software_house,https://github.com/OpenPonk
-WeatherLayers,weatherlayers.com,Czechia,software_house,https://github.com/weatherlayers
-</BRJ> core packages,brj.cz,Czechia,software_house,https://github.com/baraja-core
-FYKOS,fykos.cz,Czechia,software_house,https://github.com/fykosak
-Hackerspace brmlab,brmlab.cz,Czechia,software_house,https://github.com/brmlab
-Meteopress,meteopress.cz,Czechia,software_house,https://github.com/Meteopresscz
-Salsita Software,salsitasoft.com,Czechia,software_house,https://github.com/salsita
-manGoweb s.r.o.,mangoweb.cz,Czechia,software_house,https://github.com/manGoweb
-Czech National Corpus,korpus.cz,Czechia,software_house,https://github.com/czcorpus
-COBRA,cobra.cs.cas.cz,Czechia,software_house,https://github.com/cobragroup
-PRL-PRG,prl-prg.github.io,Czechia,software_house,https://github.com/PRL-PRG
-Auto*Mat,auto-mat.cz,Czechia,software_house,https://github.com/auto-mat
-Vitex Software,vitexsoftware.com,Czechia,software_house,https://github.com/VitexSoftware
-Teya Czech Republic s.r.o.,storyous.com,Czechia,software_house,https://github.com/Storyous
-National Library of Technology,techlib.cz,Czechia,software_house,https://github.com/techlib
-"Asamm Software, s. r. o.",asamm.com,Czechia,software_house,https://github.com/asamm
-MACH SYSTEMS s.r.o.,machsystems.cz,Czechia,software_house,https://github.com/mach-systems
-Bonitoo s.r.o.,bonitoo.io,Czechia,software_house,https://github.com/bonitoo-io
-Vincario,vincario.com,Czechia,software_house,https://github.com/Vincario
-ReCodEx,recodex.mff.cuni.cz,Czechia,software_house,https://github.com/ReCodEx
-LinkedPipes,linkedpipes.com,Czechia,software_house,https://github.com/linkedpipes
-Testomato,testomato.com,Czechia,software_house,https://github.com/testomato
-Computational Robotics Laboratory ,comrob.fel.cvut.cz,Czechia,software_house,https://github.com/comrob
-Tolgee,tolgee.io,Czechia,software_house,https://github.com/tolgee
-Bastl Instruments,bastl-instruments.com,Czechia,software_house,https://github.com/bastl-instruments
-Kiwi.com,kiwi.com,Czechia,software_house,https://github.com/kiwicom
-CRoCS,crocs.fi.muni.cz,Czechia,software_house,https://github.com/crocs-muni
-Kentico,kentico.com,Czechia,software_house,https://github.com/Kentico
-IDEA StatiCa,ideastatica.com,Czechia,software_house,https://github.com/idea-statica
-Base48,base48.cz,Czechia,software_house,https://github.com/base48
-RoboticsBrno (RobotikaBrno),robotikabrno.cz,Czechia,software_house,https://github.com/RoboticsBrno
-CSIRT-MU,csirt.muni.cz,Czechia,software_house,https://github.com/CSIRT-MU
-Notum Technologies,notum.tech,Czechia,software_house,https://github.com/notum-cz
-Korespondenční seminář z informatiky,ksi.fi.muni.cz,Czechia,software_house,https://github.com/fi-ksi
-Futured,futured.app,Czechia,software_house,https://github.com/futuredapp
-ehw@FIT,ehw.fit.vutbr.cz,Czechia,software_house,https://github.com/ehw-fit
-Shovel Installer,shovel.ash258.com,Czechia,software_house,https://github.com/shovel-org
-RECETOX RI (EIRENE-CZ),recetox.muni.cz,Czechia,software_house,https://github.com/RECETOX
-Networks and Distributed Systems,nesfit.github.io,Czechia,software_house,https://github.com/nesfit
-BringAuto,bringauto.com,Czechia,software_house,https://github.com/bringauto
-CERIT Scientific Cloud,cerit-sc.cz,Czechia,software_house,https://github.com/CERIT-SC
-Unipi technology,unipi.technology,Czechia,software_house,https://github.com/UnipiTechnology
-Brain Diseases Analysis Laboratory,bdalab.utko.feec.vutbr.cz,Czechia,software_house,https://github.com/BDALab
-Remaster,remaster.com,Czechia,software_house,https://github.com/remastr
-Studentská unie FIT VUT v Brně,su.fit.vut.cz,Czechia,software_house,https://github.com/su-fit-vut
-Zaitra,zaitra.io,Czechia,software_house,https://github.com/zaitra
-Brightify,brightify.org,Czechia,software_house,https://github.com/Brightify
-Fakta o klimatu,faktaoklimatu.cz,Czechia,software_house,https://github.com/faktaoklimatu
-Vilgain,vilgain.com,Czechia,software_house,https://github.com/vilgain
-WebBoxes S.R.O.,web-boxes.com,Czechia,software_house,https://github.com/webboxes
-PeckaDesign,peckadesign.cz,Czechia,software_house,https://github.com/peckadesign
-"Robo@FIT, Faculty of Information Technology, Brno University of Technology",fit.vutbr.cz,Czechia,software_house,https://github.com/robofit
-Moravian Library in Brno,mzk.cz,Czechia,software_house,https://github.com/moravianlibrary
-Loschmidt Laboratories,loschmidt.chemi.muni.cz,Czechia,software_house,https://github.com/loschmidt
-ParaDiSe,paradise.fi.muni.cz,Czechia,software_house,https://github.com/paradise-fi
-Knowledge Technology Research Group,knot.fit.vutbr.cz,Czechia,software_house,https://github.com/KNOT-FIT-BUT
-Dissident Networks Project,dissinet.cz,Czechia,software_house,https://github.com/DISSINET
-PATRON-IT s.r.o.,patron-it.cz,Czechia,software_house,https://github.com/patron-it
-MIR@MU,mir.fi.muni.cz,Czechia,software_house,https://github.com/MIR-MU
-UlovDomov.cz s.r.o.,ulovdomov.cz,Czechia,software_house,https://github.com/ulovdomov
-Spolek přátel severské zvěře,zverinec.fi.muni.cz,Czechia,software_house,https://github.com/zverinec
-Kontent.ai Learn,kontent.ai,Czechia,software_house,https://github.com/Kontent-ai-Learn
-ximilar,ximilar.com,Czechia,software_house,https://github.com/Ximilar-com
-Brno Ruby User Group,brug.cz,Czechia,software_house,https://github.com/BRUGcz
-Smarteon Systems,smarteon.cz,Czechia,software_house,https://github.com/Smarteon
-Red Hat Quality Engineering BaseOS Security,redhat.com,Czechia,software_house,https://github.com/redhat-qe-security
-Apps Dev Team,appsdevteam.com,Czechia,software_house,https://github.com/AppsDevTeam
-"Institute of Computer Science, Masaryk University",ics.muni.cz,Czechia,software_house,https://github.com/ICS-MU
-"Tectronik, s.r.o.",tectronik.cz,Czechia,software_house,https://github.com/tectronikcz
-PUXdesign,puxdesign.cz,Czechia,software_house,https://github.com/puxdesign
-Bender Robotics,benderrobotics.com,Czechia,software_house,https://github.com/BenderRobotics
-SalesChamp,saleschamp.nl,Czechia,software_house,https://github.com/SalesChamp
-BVV,bvv.cz,Czechia,software_house,https://github.com/TradeFairs
-igloonet,igloonet.cz,Czechia,software_house,https://github.com/igloonet
-Cleverlance Enterprise Solutions a.s.,cleverlance.com,Czechia,software_house,https://github.com/Cleverlance
-currys.co.uk,currys.co.uk,Czechia,software_house,https://github.com/currys-co-uk
-CleverMaps,clevermaps.ai,Czechia,software_house,https://github.com/clevermaps
-Teaching Lab FI MUNI,is.muni.cz,Czechia,software_house,https://github.com/teaching-lab
-Roboauto,roboauto.tech,Czechia,software_house,https://github.com/Roboauto
-Via Aurea,viaaurea.cz,Czechia,software_house,https://github.com/viaaurea
-Hnutí Brontosaurus,brontosaurus.cz,Czechia,software_house,https://github.com/hnuti-brontosaurus
-Artin,artin.cz,Czechia,software_house,https://github.com/artincz
-"Faculty of Arts, Masaryk University",phil.muni.cz,Czechia,software_house,https://github.com/ArtsFacultyMU
-"Seyfor, a.s.",seyfor.com,Czechia,software_house,https://github.com/Solitea
-2KSys s.r.o.,2ksys.cz,Czechia,software_house,https://github.com/2ksys
-Lab of Software Architectures and Information Systems,lasaris.fi.muni.cz,Czechia,software_house,https://github.com/lasaris
-eGen,egen.cz,Czechia,software_house,https://github.com/egendev
-oXyShop,oxyshop.cz,Czechia,software_house,https://github.com/oxyshop
-accelapps,accelapps.cz,Czechia,software_house,https://github.com/accelapps
-Avito s.r.o.,avito.cz,Czechia,software_house,https://github.com/avito
-Masaryk University,muni.cz,Czechia,software_house,https://github.com/municz
-Vega Project,vegaproject.io,Czechia,software_house,https://github.com/vega-project
-Sygic Travel,travel.sygic.com,Czechia,software_house,https://github.com/sygic-travel
-"Pilot, v.o.s.",pilot.cz,Czechia,software_house,https://github.com/pilotcz
-"Instruktoři Brno, z.s.",instruktori.cz,Czechia,software_house,https://github.com/InstruktoriBrno
-KRtkovo.eu,krtkovo.eu,Czechia,software_house,https://github.com/KRtkovo-eu
-Gauss Algorithmic,gaussalgo.com,Czechia,software_house,https://github.com/gaussalgo
-"Lužánky – středisko volného času Brno, příspěvková organizace",luzanky.cz,Czechia,software_house,https://github.com/Luzanky
-Functional Programming Brno,fpbrno.github.io,Czechia,software_house,https://github.com/FPBrno
-CzechGlobe-SmartBioTech,smartbio.tech,Czechia,software_house,https://github.com/SmartBioTech
-Yomio,yomioapps.com,Czechia,software_house,https://github.com/yomio
-Webwings s.r.o.,webwings.cz,Czechia,software_house,https://github.com/webwingscz
-Jetlio,jetlio.com,Czechia,software_house,https://github.com/jetlio
-Black Snail Labs,blacksnaillabs.com,Czechia,software_house,https://github.com/blacksnaillabs
-Brněnská Buržoazie,brnenskaburzoazie.cz,Czechia,software_house,https://github.com/Brnenska-Burzoazie
-Liquid Design s.r.o.,lqd.cz,Czechia,software_house,https://github.com/liquiddesign
-CDV,cdv.cz,Czechia,software_house,https://github.com/cdvcz
-primehammer,primehammer.com,Czechia,software_house,https://github.com/PrimeHammer
-FEO,feo.cz,Czechia,software_house,https://github.com/feo-cz
-VisionsLabs,visionslabs.io,Czechia,software_house,https://github.com/VisionsLabs
-NAVERTICA a.s.,navertica.com,Czechia,software_house,https://github.com/NAVERTICA
-"Contineo, s.r.o.",contineo.cz,Czechia,software_house,https://github.com/contineo
-RedWeb s.r.o.,redweb.cz,Czechia,software_house,https://github.com/RedWeb
-TRIGAN s.r.o.,trigan.cz,Czechia,software_house,https://github.com/TRIGANsro
-"MoroSystems, s.r.o.",morosystems.cz,Czechia,software_house,https://github.com/morosystems
-GRIFART,grifart.com,Czechia,software_house,https://github.com/grifart
-CaspiaTech,caspiatech.cz,Czechia,software_house,https://github.com/caspiatech
-Merkur Corporation,merkurcorporation.github.io,Czechia,software_house,https://github.com/merkurcorporation
-Brno University of Technology,vut.cz,Czechia,software_house,https://github.com/VUTBR
-Standuino,standuino.eu,Czechia,software_house,https://github.com/standuino
-"Střední průmyslová škola a Vyšší odborná škola, Liberec",pslib.cz,Czechia,software_house,https://github.com/pslib-cz
-HARDWARIO,hardwario.com,Czechia,software_house,https://github.com/hardwario
-Gisquick,gisquick.org,Czechia,software_house,https://github.com/gisquick
-Bytestring,bytestring.net,Czechia,software_house,https://github.com/bytestring-net
-Otevřená data MVČR,data.mvcr.gov.cz,Czechia,software_house,https://github.com/opendata-mvcr
-FIT++,klubfitpp.cz,Czechia,software_house,https://github.com/klubFITpp
-Adaptech s.r.o.,adaptech.cz,Czechia,software_house,https://github.com/adaptech-cz
-Aion CS,aion.cz,Czechia,software_house,https://github.com/aioncs
-BOOM Events,boomevents.org,Czechia,software_house,https://github.com/boomeventsorg
-Redbit,redbit.cz,Czechia,software_house,https://github.com/redbitcz
-Continero,continero.com,Czechia,software_house,https://github.com/Continero
-"Technical University of Liberec - Faculty of Mechatronics, Informatics and Interdisciplinary Studies",fm.tul.cz,Czechia,software_house,https://github.com/fm-tul
-Reservine,reservine.io,Czechia,software_house,https://github.com/Reservine
-Blindspot.ai,blindspot.ai,Czechia,software_house,https://github.com/blindspot-ai
-P3 Factor s.r.o.,p3factor.cz,Czechia,software_house,https://github.com/p3factor
-Laserburst,laserburst.dev,Czechia,software_house,https://github.com/laserburst
-Minecord Network,minecord.cz,Czechia,software_house,https://github.com/MinecordNetwork
-Bílé Stopy,bilestopy.com,Czechia,software_house,https://github.com/bilestopy
-czela.net z.s.,czela.net,Czechia,software_house,https://github.com/czela-net
-Leadhub code,leadhub-code.github.io,Czechia,software_house,https://github.com/leadhub-code
-Brokerium,brokerium.kaufen,Czechia,software_house,https://github.com/brokerium
-TrCraft,trcraft.cz,Czechia,software_house,https://github.com/TrCraftCZ
-Bearclave s.r.o.,bearclave.cz,Czechia,software_house,https://github.com/bearclave
-Henderson Tech,byhenderson.com,Czechia,software_house,https://github.com/henderson-tech
-vhlavacek.com,vhlavacek.com,Czechia,software_house,https://github.com/smartechorangecz
-Avizer Z,ceetransport.com,Czechia,software_house,https://github.com/avizerz
-FORQY,forqy.website,Czechia,software_house,https://github.com/forqys
-DevTix,devtix.vilimek.co,Czechia,software_house,https://github.com/devtix
-StereoType B,stereotypeb.org,Czechia,software_house,https://github.com/stereotypeb
-PHPWell,phpwell.cz,Czechia,software_house,https://github.com/PHPWell
-Spaceflow,spaceflow.io,Czechia,software_house,https://github.com/spaceflow-app
-DAMI development s.r.o.,damidev.com,Czechia,software_house,https://github.com/damidevelopment
-Mach Modules,machmodules.com,Czechia,software_house,https://github.com/mach-modules
-bl0k.cz,bl0k.cz,Czechia,software_house,https://github.com/bl0kcz
-Barcamp Kolín,barcampkolin.cz,Czechia,software_house,https://github.com/barcampkolin
-skateworldbetter,swb.dk,Czechia,software_house,https://github.com/Skate-World-Better
-Assisto Consulting Ltd.,assistoconsulting.com,Czechia,software_house,https://github.com/AssistoCon
-Deskohub,deskohub.cz,Czechia,software_house,https://github.com/Deskohub
-Jh8.eu,jh8.eu,Czechia,software_house,https://github.com/Jh8-eu
-Indigo Studio,indigostudio.cz,Czechia,software_house,https://github.com/IndigoStudioCZ
-Web Wombats,webwombats.com,Czechia,software_house,https://github.com/webwombats
-Zlínský barcamp,zlinskybarcamp.cz,Czechia,software_house,https://github.com/zlinskybarcamp
-KVADOS,kvados.cz,Czechia,software_house,https://github.com/kvados
-Techsquat,techsquat.com,Czechia,software_house,https://github.com/Techsquat
-PyData CZ,pydata.cz,Czechia,software_house,https://github.com/PyDataCZ
-TriLAB,trilab3d.com,Czechia,software_house,https://github.com/trilab3d
-BraveShow TV Services,braveshow.com,Czechia,software_house,https://github.com/BraveShow-TV-Services
-Purkyňka Renewal,sspbrno.com,Czechia,software_house,https://github.com/purkynka-renewal
-HAPPY END,happyend.eu,Czechia,software_house,https://github.com/happy-end-group
-Foodd,foodd.app,Czechia,software_house,https://github.com/foodd-app
-BEASTINCT,beastinct.com,Czechia,software_house,https://github.com/BEASTINCT-s-r-o
-Redixis Software,redixis.com,Czechia,software_house,https://github.com/redixis
-Inhoud,beinhoud.com,Czechia,software_house,https://github.com/inhoud
-Coricave,coricave.cz,Czechia,software_house,https://github.com/coricave
-Gleton s.r.o.,gleton.cz,Czechia,software_house,https://github.com/Gleton
-Open Lists,katalog.nks-hub.cz,Czechia,software_house,https://github.com/open-lists
-Asociace UX,asociaceux.cz,Czechia,software_house,https://github.com/asociace-ux
-AslanexingCompany,vsechno-atd.cz,Czechia,software_house,https://github.com/AslanexingCompany
-Binaroid,binaroid.com,Czechia,software_house,https://github.com/Binaroid
-Loukykvět,loukykvet.cz,Czechia,software_house,https://github.com/loukykvet
-abpSoft.eu,abpsoft.eu,Czechia,software_house,https://github.com/abpSoft-eu
-eFox,efox.cloud,Czechia,software_house,https://github.com/eFoxCloud
-Backenders,backenders.eu,Czechia,software_house,https://github.com/BackendersEU
-OctaCore,octacore.xyz,Czechia,software_house,https://github.com/Team-OctaCore
-QuickTechOSS,quicktech.cz,Czechia,software_house,https://github.com/QuickTechOSS
-KickThemBot,kickthembot.com,Czechia,software_house,https://github.com/KickThemBot
-TvůjDezert,tvujdezert.cz,Czechia,software_house,https://github.com/tvujdezert
-Pionýr,pionyr.cz,Czechia,software_house,https://github.com/pionyr
-Riglog,riglog.cz,Czechia,software_house,https://github.com/riglog
-cz.rule.law,rule.law,Czechia,software_house,https://github.com/cz-rule-law
-LCG New Media,en.lcgnewmedia.cz,Czechia,agency,https://digitalagencynetwork.com/agency/lcg-new-media/
-Instinct Agency,instinct.agency,Czechia,agency,https://digitalagencynetwork.com/agency/instinct-agency/
-eVisions Advertising,evisions-advertising.de,Czechia,agency,https://digitalagencynetwork.com/agency/evisions-advertising/
-Craft Lab,craftlabmedia.cz,Czechia,agency,https://digitalagencynetwork.com/agency/craft-lab/
-AZN kru,aznkru.com,Czechia,agency,https://digitalagencynetwork.com/agency/azn-kru/
-Humbleteam,humbleteam.com,Czechia,agency,https://digitalagencynetwork.com/agency/humbleteam/
-Fragile,fragile.cz,Czechia,agency,https://digitalagencynetwork.com/agency/fragile/
+name,website,country,city,type,source_url
+Trezor,trezor.io,Czechia,,software_house,https://github.com/trezor
+Multi-robot Systems (MRS) group at Czech Technical University in Prague,mrs.felk.cvut.cz,Czechia,,software_house,https://github.com/ctu-mrs
+Urbandroid Team,urbandroid.org,Czechia,,software_house,https://github.com/urbandroid-team
+Mews,mews.com,Czechia,,software_house,https://github.com/MewsSystems
+Windy,windy.com,Czechia,,software_house,https://github.com/windycom
+CESNET,cesnet.cz,Czechia,,software_house,https://github.com/CESNET
+Dlubal Software,dlubal.com,Czechia,,software_house,https://github.com/dlubal-software
+Czech Technical University,cvut.cz,Czechia,,software_house,https://github.com/cvut
+Vision for Robotics and Autonomous Systems,cyber.felk.cvut.cz,Czechia,,software_house,https://github.com/ctu-vras
+GoodData,developer.gooddata.com,Czechia,,software_house,https://github.com/gooddata
+Unicorn Vysoká škola s.r.o.,unicornuniversity.net,Czechia,,software_house,https://github.com/UnicornUniversity
+Dronetag,dronetag.com,Czechia,,software_house,https://github.com/dronetag
+Ackee,ackee.cz,Czechia,,software_house,https://github.com/AckeeCZ
+Applifting s.r.o.,applifting.io,Czechia,,software_house,https://github.com/Applifting
+swarmpit,swarmpit.io,Czechia,,software_house,https://github.com/swarmpit
+"Melown Technologies, SE",melowntech.com,Czechia,,software_house,https://github.com/melowntech
+"Department of Informatics and Chemistry, UCT Prague",ich.vscht.cz,Czechia,,software_house,https://github.com/lich-uct
+ARKANCE CZ (CAD Studio),arkance.world,Czechia,,software_house,https://github.com/CADstudioCZ
+RIGANTI s.r.o.,riganti.cz,Czechia,,software_house,https://github.com/riganti
+EP Commodities,epcommodities.cz,Czechia,,software_house,https://github.com/epcommodities
+Slevomat,slevomat.cz,Czechia,,software_house,https://github.com/slevomat
+Sourcefabric,sourcefabric.org,Czechia,,software_house,https://github.com/sourcefabric
+Zonky,zonky.cz,Czechia,,software_house,https://github.com/zonkyio
+Orisai,orisai.dev,Czechia,,software_house,https://github.com/orisai
+GLAMI,glami.cz,Czechia,,software_house,https://github.com/glami
+DecisionRules.io,decisionrules.io,Czechia,,software_house,https://github.com/decisionrules
+GAMEE,gamee.com,Czechia,,software_house,https://github.com/gameeapp
+Československá obchodní banka,csob.cz,Czechia,,software_house,https://github.com/csob
+"ITDS Consulting, s.r.o.",itds-consulting.com,Czechia,,software_house,https://github.com/itds-consulting
+Siemens Industry Software,siemens.com,Czechia,,software_house,https://github.com/Polarion
+Revolt BI ,revolt.bi,Czechia,,software_house,https://github.com/RevoltBI
+eM Client,emclient.com,Czechia,,software_house,https://github.com/emclient
+2N TELEKOMUNIKACE a.s.,2n.com,Czechia,,software_house,https://github.com/2NTelekomunikace
+Golang.cz,golang.cz,Czechia,,software_house,https://github.com/golang-cz
+GENERAL BYTES,generalbytes.com,Czechia,,software_house,https://github.com/GENERALBYTESCOM
+"Česká spořitelna, a.s.",developers.erstegroup.com,Czechia,,software_house,https://github.com/Ceskasporitelna
+Knowledge Based Software Systems Group,kbss.felk.cvut.cz,Czechia,,software_house,https://github.com/kbss-cvut
+Revolgy,revolgy.com,Czechia,,software_house,https://github.com/Revolgy-Business-Solutions
+WeatherLayers,weatherlayers.com,Czechia,,software_house,https://github.com/weatherlayers
+Hackerspace brmlab,brmlab.cz,Czechia,,software_house,https://github.com/brmlab
+Salsita Software,salsitasoft.com,Czechia,,software_house,https://github.com/salsita
+"Asamm Software, s. r. o.",asamm.com,Czechia,,software_house,https://github.com/asamm
+Vincario,vincario.com,Czechia,,software_house,https://github.com/Vincario
+ReCodEx,recodex.mff.cuni.cz,Czechia,,software_house,https://github.com/ReCodEx
+LinkedPipes,linkedpipes.com,Czechia,,software_house,https://github.com/linkedpipes
+Kiwi.com,kiwi.com,Czechia,,software_house,https://github.com/kiwicom
+CRoCS,crocs.fi.muni.cz,Czechia,,software_house,https://github.com/crocs-muni
+Base48,base48.cz,Czechia,,software_house,https://github.com/base48
+RoboticsBrno (RobotikaBrno),robotikabrno.cz,Czechia,,software_house,https://github.com/RoboticsBrno
+Korespondenční seminář z informatiky,ksi.fi.muni.cz,Czechia,,software_house,https://github.com/fi-ksi
+ehw@FIT,ehw.fit.vutbr.cz,Czechia,,software_house,https://github.com/ehw-fit
+Shovel Installer,shovel.ash258.com,Czechia,,software_house,https://github.com/shovel-org
+RECETOX RI (EIRENE-CZ),recetox.muni.cz,Czechia,,software_house,https://github.com/RECETOX
+Networks and Distributed Systems,nesfit.github.io,Czechia,,software_house,https://github.com/nesfit
+BringAuto,bringauto.com,Czechia,,software_house,https://github.com/bringauto
+CERIT Scientific Cloud,cerit-sc.cz,Czechia,,software_house,https://github.com/CERIT-SC
+Unipi technology,unipi.technology,Czechia,,software_house,https://github.com/UnipiTechnology
+Brain Diseases Analysis Laboratory,bdalab.utko.feec.vutbr.cz,Czechia,,software_house,https://github.com/BDALab
+Remaster,remaster.com,Czechia,,software_house,https://github.com/remastr
+Brightify,brightify.org,Czechia,,software_house,https://github.com/Brightify
+Vilgain,vilgain.com,Czechia,,software_house,https://github.com/vilgain
+Loschmidt Laboratories,loschmidt.chemi.muni.cz,Czechia,,software_house,https://github.com/loschmidt
+ParaDiSe,paradise.fi.muni.cz,Czechia,,software_house,https://github.com/paradise-fi
+Knowledge Technology Research Group,knot.fit.vutbr.cz,Czechia,,software_house,https://github.com/KNOT-FIT-BUT
+MIR@MU,mir.fi.muni.cz,Czechia,,software_house,https://github.com/MIR-MU
+UlovDomov.cz s.r.o.,ulovdomov.cz,Czechia,,software_house,https://github.com/ulovdomov
+ximilar,ximilar.com,Czechia,,software_house,https://github.com/Ximilar-com
+Brno Ruby User Group,brug.cz,Czechia,,software_house,https://github.com/BRUGcz
+Red Hat Quality Engineering BaseOS Security,redhat.com,Czechia,,software_house,https://github.com/redhat-qe-security
+"Institute of Computer Science, Masaryk University",ics.muni.cz,Czechia,,software_house,https://github.com/ICS-MU
+PUXdesign,puxdesign.cz,Czechia,,software_house,https://github.com/puxdesign
+BVV,bvv.cz,Czechia,,software_house,https://github.com/TradeFairs
+Cleverlance Enterprise Solutions a.s.,cleverlance.com,Czechia,,software_house,https://github.com/Cleverlance
+currys.co.uk,currys.co.uk,Czechia,,software_house,https://github.com/currys-co-uk
+CleverMaps,clevermaps.ai,Czechia,,software_house,https://github.com/clevermaps
+Teaching Lab FI MUNI,is.muni.cz,Czechia,,software_house,https://github.com/teaching-lab
+"Faculty of Arts, Masaryk University",phil.muni.cz,Czechia,,software_house,https://github.com/ArtsFacultyMU
+Lab of Software Architectures and Information Systems,lasaris.fi.muni.cz,Czechia,,software_house,https://github.com/lasaris
+eGen,egen.cz,Czechia,,software_house,https://github.com/egendev
+accelapps,accelapps.cz,Czechia,,software_house,https://github.com/accelapps
+Vega Project,vegaproject.io,Czechia,,software_house,https://github.com/vega-project
+Sygic Travel,travel.sygic.com,Czechia,,software_house,https://github.com/sygic-travel
+CzechGlobe-SmartBioTech,smartbio.tech,Czechia,,software_house,https://github.com/SmartBioTech
+Yomio,yomioapps.com,Czechia,,software_house,https://github.com/yomio
+Jetlio,jetlio.com,Czechia,,software_house,https://github.com/jetlio
+Black Snail Labs,blacksnaillabs.com,Czechia,,software_house,https://github.com/blacksnaillabs
+Liquid Design s.r.o.,lqd.cz,Czechia,,software_house,https://github.com/liquiddesign
+"Contineo, s.r.o.",contineo.cz,Czechia,,software_house,https://github.com/contineo
+TRIGAN s.r.o.,trigan.cz,Czechia,,software_house,https://github.com/TRIGANsro
+Bytestring,bytestring.net,Czechia,,software_house,https://github.com/bytestring-net
+Otevřená data MVČR,data.mvcr.gov.cz,Czechia,,software_house,https://github.com/opendata-mvcr
+"Technical University of Liberec - Faculty of Mechatronics, Informatics and Interdisciplinary Studies",fm.tul.cz,Czechia,,software_house,https://github.com/fm-tul
+P3 Factor s.r.o.,p3factor.cz,Czechia,,software_house,https://github.com/p3factor
+Minecord Network,minecord.cz,Czechia,,software_house,https://github.com/MinecordNetwork
+Leadhub code,leadhub-code.github.io,Czechia,,software_house,https://github.com/leadhub-code
+Brokerium,brokerium.kaufen,Czechia,,software_house,https://github.com/brokerium
+TrCraft,trcraft.cz,Czechia,,software_house,https://github.com/TrCraftCZ
+Avizer Z,ceetransport.com,Czechia,,software_house,https://github.com/avizerz
+DevTix,devtix.vilimek.co,Czechia,,software_house,https://github.com/devtix
+StereoType B,stereotypeb.org,Czechia,,software_house,https://github.com/stereotypeb
+PHPWell,phpwell.cz,Czechia,,software_house,https://github.com/PHPWell
+Mach Modules,machmodules.com,Czechia,,software_house,https://github.com/mach-modules
+bl0k.cz,bl0k.cz,Czechia,,software_house,https://github.com/bl0kcz
+skateworldbetter,swb.dk,Czechia,,software_house,https://github.com/Skate-World-Better
+Assisto Consulting Ltd.,assistoconsulting.com,Czechia,,software_house,https://github.com/AssistoCon
+Deskohub,deskohub.cz,Czechia,,software_house,https://github.com/Deskohub
+Jh8.eu,jh8.eu,Czechia,,software_house,https://github.com/Jh8-eu
+Web Wombats,webwombats.com,Czechia,,software_house,https://github.com/webwombats
+Zlínský barcamp,zlinskybarcamp.cz,Czechia,,software_house,https://github.com/zlinskybarcamp
+BraveShow TV Services,braveshow.com,Czechia,,software_house,https://github.com/BraveShow-TV-Services
+Purkyňka Renewal,sspbrno.com,Czechia,,software_house,https://github.com/purkynka-renewal
+Foodd,foodd.app,Czechia,,software_house,https://github.com/foodd-app
+BEASTINCT,beastinct.com,Czechia,,software_house,https://github.com/BEASTINCT-s-r-o
+Inhoud,beinhoud.com,Czechia,,software_house,https://github.com/inhoud
+Gleton s.r.o.,gleton.cz,Czechia,,software_house,https://github.com/Gleton
+Binaroid,binaroid.com,Czechia,,software_house,https://github.com/Binaroid
+abpSoft.eu,abpsoft.eu,Czechia,,software_house,https://github.com/abpSoft-eu
+eFox,efox.cloud,Czechia,,software_house,https://github.com/eFoxCloud
+Backenders,backenders.eu,Czechia,,software_house,https://github.com/BackendersEU
+OctaCore,octacore.xyz,Czechia,,software_house,https://github.com/Team-OctaCore
+TvůjDezert,tvujdezert.cz,Czechia,,software_house,https://github.com/tvujdezert
+Pionýr,pionyr.cz,Czechia,,software_house,https://github.com/pionyr
+Riglog,riglog.cz,Czechia,,software_house,https://github.com/riglog
+Keenmate s.r.o.,keenmate.com,Czechia,,software_house,https://github.com/Keenmate
+Footshop Devs,code-at.footshop.com,Czechia,,software_house,https://github.com/ftshp
+Railsformers,railsformers.com,Czechia,,software_house,https://github.com/railsformers
+Thybit,thybit.com,Czechia,,software_house,https://github.com/thybit
+Projektově.CZ s.r.o.,projektove.cz,Czechia,,software_house,https://github.com/projektove
+RELIGIS,religis.cz,Czechia,,software_house,https://github.com/RELIGIS
+4HAIE,4haie.cz,Czechia,,software_house,https://github.com/4HAIE
+Labka.cz Hackerspace Ostrava,labka.cz,Czechia,,software_house,https://github.com/Labka-cz
+GDG Ostrava,gug.cz,Czechia,,software_house,https://github.com/GDGOstrava
+toubab°space,toubab.space,Czechia,,software_house,https://github.com/toubabspace
+CIT VŠB-TU Ostrava,vsb.cz,Czechia,,software_house,https://github.com/CIT-VSB-TUO
+VKH Ostrava,vkhostrava.cz,Czechia,,software_house,https://github.com/vkh-ostrava
+Devly s.r.o.,devly.cz,Czechia,,software_house,https://github.com/bitcontrolcz
+ACRIOS Systems s.r.o.,acrios.com,Czechia,,software_house,https://github.com/ACRIOS-Systems
+Modern Entrepreneur s.r.o.,modernipodnikatel.cz,Czechia,,software_house,https://github.com/modpreneur
+mStakx,mstakx.com,Czechia,,software_house,https://github.com/mStakx
+Sepiri,sepiri.cz,Czechia,,software_house,https://github.com/Sepiri
+codebros,codebros.cz,Czechia,,software_house,https://github.com/codebroscz
+We Are Developers,we-are-developers.cz,Czechia,,software_house,https://github.com/we-are-developers
+Berber s.r.o.,berber.io,Czechia,,software_house,https://github.com/berbersoft
+Crashde.sk,crashde.sk,Czechia,,software_house,https://github.com/crashdesk
+MEDICALIENTO s.r.o.,medicaliento.cz,Czechia,,software_house,https://github.com/MEDICALIENTO-sro
+Digital Wizards Group,dwgroup.cz,Czechia,,software_house,https://github.com/digitalwizards
+Heroes of Abenez,heroesofabenez.gitlab.io,Czechia,,software_house,https://github.com/heroesofabenez
+Nexendrie Project,nexendrie.gitlab.io,Czechia,,software_house,https://github.com/nexendrie
+RFID.IO,rfid.io,Czechia,,software_house,https://github.com/rfidio
+EPLAYER,eplayer.cz,Czechia,,software_house,https://github.com/eplayercz
+VOŠ a SPŠE Olomouc,spseol.cz,Czechia,,software_house,https://github.com/spseol
+Háčkování,inf.upol.cz,Czechia,,software_house,https://github.com/hackovani
+"SnowlyCode, s.r.o.",snowlycode.com,Czechia,,software_house,https://github.com/snowlycode
+Palacký University Olomouc,upol.cz,Czechia,,software_house,https://github.com/Univerzita-Palackeho-v-Olomouci
+madnest,madne.st,Czechia,,software_house,https://github.com/madnest
+Seznamovák UP,seznamovakup.cz,Czechia,,software_house,https://github.com/seznamovak-up
+POSPOL,pospol.upol.cz,Czechia,,software_house,https://github.com/pospol
+VMWeb s.r.o.,vmweb.cz,Czechia,,software_house,https://github.com/vmwebcz
+Zondy.cz,zondy.cz,Czechia,,software_house,https://github.com/zondycz
+beecode,beecode.io,Czechia,,software_house,https://github.com/beecodeio
+Datlink,datlink.cz,Czechia,,software_house,https://github.com/Datlink
+SoftEU s.r.o.,softeu.com,Czechia,,software_house,https://github.com/softeu
+AIMTEChackathon,aimtechackathon.cz,Czechia,,software_house,https://github.com/AIMTEChackathon
+Craft Lab,craftlabmedia.cz,Czechia,Prague,agency,https://digitalagencynetwork.com/agency/craft-lab/

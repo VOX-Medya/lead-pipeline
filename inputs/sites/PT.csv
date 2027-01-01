@@ -1,335 +1,320 @@
-name,website,country,type,source_url
-TRADING ECONOMICS,tradingeconomics.com,Portugal,software_house,https://github.com/tradingeconomics
-DareData,daredata.ai,Portugal,software_house,https://github.com/DareData
-Lisbon Data Science Starters Academy,lisbondatascience.org,Portugal,software_house,https://github.com/LDSSA
-Mintbase,bitte.ai,Portugal,software_house,https://github.com/Mintbase
-<Academia de Código_>,academiadecodigo.org,Portugal,software_house,https://github.com/academia-de-codigo
-Probely (a Snyk Business),probely.com,Portugal,software_house,https://github.com/Probely
-SARDINE Lab (DeepSPIN),sardine-lab.github.io,Portugal,software_house,https://github.com/deep-spin
-Matchain,matchain.io,Portugal,software_house,https://github.com/matchain
-blueCFD®,bluecfd.com,Portugal,software_house,https://github.com/blueCFD
-HackerSchool @ Tecnico Lisboa,hackerschool.dev,Portugal,software_house,https://github.com/HackerSchool
-pluxbiosignals,pluxbiosignals.com,Portugal,software_house,https://github.com/pluxbiosignals
-Arquivo.pt,arquivo.pt,Portugal,software_house,https://github.com/arquivo
-FenixEdu,fenixedu.org,Portugal,software_house,https://github.com/FenixEdu
-U-Shift lab,ushift.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/U-Shift
-MOHID Water Modelling System,mohid.com,Portugal,software_house,https://github.com/Mohid-Water-Modelling-System
-QualWeb ,qualweb.di.fc.ul.pt,Portugal,software_house,https://github.com/qualweb
-FCCN - serviços digitais da FCT,fccn.pt,Portugal,software_house,https://github.com/fccn
-buzzvel,buzzvel.com,Portugal,software_house,https://github.com/Buzzvel
-"Nova SBE Data, Operations & Technology Knowledge Center ",www2.novasbe.unl.pt,Portugal,software_house,https://github.com/Data-Science-Knowledge-Center-Nova-SBE
-Phantasma.info,phantasma.info,Portugal,software_house,https://github.com/phantasma-io-archive
-Vigil,vigil.global,Portugal,software_house,https://github.com/VigilTech
-SINFO,sinfo.org,Portugal,software_house,https://github.com/sinfo
-Landing.jobs,landing.jobs,Portugal,software_house,https://github.com/LandingJobs
-MMS@FCUL,mms.rd.ciencias.ulisboa.pt,Portugal,software_house,https://github.com/mms-fcul
-Momentum One,momentum-one.io,Portugal,software_house,https://github.com/Momentum-Free
-SAPO,oss.sapo.pt,Portugal,software_house,https://github.com/sapo
-The Quasar Research Group,tqrg.github.io,Portugal,software_house,https://github.com/TQRG
-advertio,advertio.com,Portugal,software_house,https://github.com/advertio
-Champalimaud Foundation,fchampalimaud.org,Portugal,software_house,https://github.com/fchampalimaud
-NEECIST,neecist.org,Portugal,software_house,https://github.com/NEECIST
-Hole19,hole19golf.com,Portugal,software_house,https://github.com/hole19
-Mediaweb,mediaweb.pt,Portugal,software_house,https://github.com/mediaweb-pt
-ScientISST,scientisst.com,Portugal,software_house,https://github.com/scientisst
-Outer Corner,outercorner.com,Portugal,software_house,https://github.com/OuterCorner
-Erasmus Mundus Master of Science in Geospatial Technologies,mastergeotech.info,Portugal,software_house,https://github.com/erasmus-mundus-geotech-master
-Nova AI Club,nova-ai-club.com,Portugal,software_house,https://github.com/nova-ai-club
-VisLab,vislab.isr.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/vislab-tecnico-lisboa
-NEIIST,neiist.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/neiist-dev
-Computational Biology & Population Genomics Group,cobig2.com,Portugal,software_house,https://github.com/CoBiG2
-Caixa Mágica Software,caixamagica.pt,Portugal,software_house,https://github.com/caixa-magica-software
-GAIPS Lab,gaips.inesc-id.pt,Portugal,software_house,https://github.com/GAIPS
-LITTHUB,litthub.com,Portugal,software_house,https://github.com/litthub-stuff
-Altyra Solutions,altyra.com,Portugal,software_house,https://github.com/Altyrasolutionslda
-Lisbon Javascript Conference,lxjs.org,Portugal,software_house,https://github.com/LXJS
-tb.lx,tblx.io,Portugal,software_house,https://github.com/tblxio
-UnderLX,underlx.com,Portugal,software_house,https://github.com/underlx
-PDMFC,pdmfc.com,Portugal,software_house,https://github.com/pdmfc
-Creative Tech | Devoteam Portugal,pt.devoteam.com,Portugal,software_house,https://github.com/creative-tech-pt
-DECENTER Project,decenterproject.weebly.com,Portugal,software_house,https://github.com/decenter2021
-Journalistic,journalisticapp.com,Portugal,software_house,https://github.com/journalisticapp
-The RAD Consulting Group,radically.digital,Portugal,software_house,https://github.com/radically-digital
-SocRob@Home,socrob.github.io,Portugal,software_house,https://github.com/socrob
-INESC-ID,inesc-id.pt,Portugal,software_house,https://github.com/inesc-id
-Técnico Lisboa - DSI,dsi.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/ist-dsi
-Tesselo,tesselo.com,Portugal,software_house,https://github.com/tesselo
-QL,quleap.com,Portugal,software_house,https://github.com/OrigamiTeam
-Ribeiro Lab,ribeirolab.org,Portugal,software_house,https://github.com/ribeiro-lab
-NLX-Group,nlx.di.fc.ul.pt,Portugal,software_house,https://github.com/nlx-group
-NEEC,neec-fct.com,Portugal,software_house,https://github.com/NEEC-FCT
-"Easypay, instituição de pagamentos",easypay.pt,Portugal,software_house,https://github.com/Easypay
-Uniplaces LTD,uniplaces.com,Portugal,software_house,https://github.com/uniplaces
-Hexis Technology Hub,hexis-hub.com,Portugal,software_house,https://github.com/hexis-hub
-Apolonia Group,apoloniagroup.com,Portugal,software_house,https://github.com/traffickin
-Kwan Community,kwan.com,Portugal,software_house,https://github.com/kwanpt
-Zero Labs,labs.radiozero.pt,Portugal,software_house,https://github.com/zero-labs
-WavEC-Offshore Renewables,wavec.org,Portugal,software_house,https://github.com/WavEC-Offshore-Renewables
-RoboSavvy,robosavvy.com,Portugal,software_house,https://github.com/robosavvy
-SIPG-ISR,sipg.isr.ist.utl.pt,Portugal,software_house,https://github.com/sipg-isr
-MARETEC,maretec.org,Portugal,software_house,https://github.com/maretec
-Beyond,bynd.com,Portugal,software_house,https://github.com/Beyond-Digital
-ComparaJá,comparaja.pt,Portugal,software_house,https://github.com/comparaja
-Reativ,reativ.com,Portugal,software_house,https://github.com/reativ-solutions
-freeCodeCamp Lisbon,freecodecamplisbon.org,Portugal,software_house,https://github.com/freeCodeCampLisbon
-Developh,developh.co,Portugal,software_house,https://github.com/Developh
-Variograma,variograma.com,Portugal,software_house,https://github.com/variograma
-"IN+ Center for Innovation, Technology and Policy Research, Instituto Superior Técnico",in3.dem.ist.utl.pt,Portugal,software_house,https://github.com/INmais
-Xpand IT,xpand-it.com,Portugal,software_house,https://github.com/xpandit
-Bitstream,bitstream.pt,Portugal,software_house,https://github.com/bitstreampt
-Liquid,onliquid.com,Portugal,software_house,https://github.com/lqd-io
-Quodis,quodis.com,Portugal,software_house,https://github.com/quodis
-Pixels Camp,pixels.camp,Portugal,software_house,https://github.com/PixelsCamp
-InvoiceXpress,invoicexpress.com,Portugal,software_house,https://github.com/weareswat
-Privacy | Lx,privacylx.org,Portugal,software_house,https://github.com/PrivacyLx
-"Move Your Digital, Inc.",moveyourdigital.com,Portugal,software_house,https://github.com/moveyourdigital
-Fidgrove,fidgrove.com,Portugal,software_house,https://github.com/Fidgrove
-"Direção-Geral do Livro, dos Arquivos e das Bibliotecas",arquivos.dglab.gov.pt,Portugal,software_house,https://github.com/DGLABArquivos
-Border Innovation,border-innovation.com,Portugal,software_house,https://github.com/Border-Innovation
-Byld,byld.pt,Portugal,software_house,https://github.com/akt-team
-NIFEUP,nifeup.com,Portugal,software_house,https://github.com/NIAEFEUP
-REAMAT,ufrgs.br,Portugal,software_house,https://github.com/reamat
-Significa,significa.co,Portugal,software_house,https://github.com/significa
-noharm.ai - Cuidando dos Pacientes,noharm.ai,Portugal,software_house,https://github.com/noharm-ai
-Mindera - Software Craft,mindera.com,Portugal,software_house,https://github.com/Mindera
-Critical Manufacturing,criticalmanufacturing.com,Portugal,software_house,https://github.com/criticalmanufacturing
-Betfair,betfair.com,Portugal,software_house,https://github.com/betfair
-Parallel Applications Modelling Group - GMAP,gmap.pucrs.br,Portugal,software_house,https://github.com/GMAP
-LSTS: Underwater Systems and Technology Laboratory,lsts.pt,Portugal,software_house,https://github.com/LSTS
-xSTF,xstf.pt,Portugal,software_house,https://github.com/xSTF
-AfroPython,afropython.org,Portugal,software_house,https://github.com/AfroPython
-CWI Software,cwi.com.br,Portugal,software_house,https://github.com/CWISoftware
-Structural Bioinformatics and Computational Biology Lab,sbcb.inf.ufrgs.br,Portugal,software_house,https://github.com/sbcblab
-Aceleradora Ágil,aceleradora-tw.github.io,Portugal,software_house,https://github.com/aceleradora-TW
-Faculdade de Engenharia da Universidade do Porto,fe.up.pt,Portugal,software_house,https://github.com/FEUP
-LIAAD - Laboratory of Artificial Intelligence and Decision Support,liaad.up.pt,Portugal,software_house,https://github.com/LIAAD
-Aegro,aegro.com.br,Portugal,software_house,https://github.com/aegro
-Mconf,mconf.com,Portugal,software_house,https://github.com/mconf
-ilegra,ilegra.com,Portugal,software_house,https://github.com/ilegra
-Pixelmatters,pixelmatters.com,Portugal,software_house,https://github.com/Pixelmatters
-DevScope SA,devscope.net,Portugal,software_house,https://github.com/DevScope
-IEEE UP Student Branch,ieee.fe.up.pt,Portugal,software_house,https://github.com/ieeeupsb
-Associação Fraunhofer Portugal Research,fraunhofer.pt,Portugal,software_house,https://github.com/fraunhoferportugal
-SPeCS,specs-feup.github.io,Portugal,software_house,https://github.com/specs-feup
-Contato Seguro,contatoseguro.com.br,Portugal,software_house,https://github.com/ContatoSeguro
-On2.dev,dex01.com.br,Portugal,software_house,https://github.com/on2-dev
-PlatformE,platforme.com,Portugal,software_house,https://github.com/ripe-tech
-Computer Networks Group (UFRGS),networks.inf.ufrgs.br,Portugal,software_house,https://github.com/ComputerNetworks-UFRGS
-MOXY,moxy.studio,Portugal,software_house,https://github.com/moxystudio
-SoftDesign,softdesign.com.br,Portugal,software_house,https://github.com/SoftdesignBrasil
-Hackerspace Matehackers,matehackers.org,Portugal,software_house,https://github.com/matehackers
-JTA The Data Scientists,thedatascientists.com,Portugal,software_house,https://github.com/thedatascientists
-Empresa de Tecnologia da Informação e Comunicação de Porto Alegre,procempa.com.br,Portugal,software_house,https://github.com/Procempa
-"OceanScan - Marine Systems & Technology, Lda.",oceanscan-mst.com,Portugal,software_house,https://github.com/oceanscan
-Coverflex,coverflex.com,Portugal,software_house,https://github.com/coverflex-tech
-Descartaê,descartae.com,Portugal,software_house,https://github.com/descartae
-Laboratório de Sistemas Autônomos,lsa-pucrs.com.br,Portugal,software_house,https://github.com/lsa-pucrs-old
-VISUM Summer School,visum.inesctec.pt,Portugal,software_house,https://github.com/visum-summerschool
-1º Centro de Geoinformação,1cgeo.eb.mil.br,Portugal,software_house,https://github.com/1cgeo
-realgamessoftware,realgames.co,Portugal,software_house,https://github.com/realgamessoftware
-PROCERGS,procergs.rs.gov.br,Portugal,software_house,https://github.com/PROCERGS
-Vnda | Plataforma de Varejo,vnda.com.br,Portugal,software_house,https://github.com/vnda
-GX2 Tecnologia,gx2.com.br,Portugal,software_house,https://github.com/gx2-tecnologia
-Virtual Humans Lab,vhlab.com.br,Portugal,software_house,https://github.com/Virtual-Humans-Lab
-gufers,osgufers.github.io,Portugal,software_house,https://github.com/osgufers
-Dawntech Inc.,dawntech.dev,Portugal,software_house,https://github.com/dawntech
-Compliance Total,compliancetotal.com.br,Portugal,software_house,https://github.com/ComplianceTotal
-BUILT CoLAB,builtcolab.pt,Portugal,software_house,https://github.com/BUILT-CoLAB
-ReckonAI,reckon.ai,Portugal,software_house,https://github.com/reckon-ai
-trainline engineering,engineering.thetrainline.com,Portugal,software_house,https://github.com/trainline
-WebGlobal,webglobal.com.br,Portugal,software_house,https://github.com/WebGlobal
-Be220 Tecnologia,be220.com,Portugal,software_house,https://github.com/be220
-Didimo,didimo.co,Portugal,software_house,https://github.com/didimoinc
-CIEE-RS,cieers.org.br,Portugal,software_house,https://github.com/cieers
-Numeria Informática,numeria.com.br,Portugal,software_house,https://github.com/numeria
-Teia Labs,teialabs.com,Portugal,software_house,https://github.com/TeiaLabs
-DevOps Porto,devopsporto.github.io,Portugal,software_house,https://github.com/DevOpsPorto
-Maxiprod,maxiprod.com.br,Portugal,software_house,https://github.com/Maxiprod
-Distribuidora Coimbra,dcoimbra.com.br,Portugal,software_house,https://github.com/distribuidoracoimbra
-Dragon Venture Capital,dragonvc.com.br,Portugal,software_house,https://github.com/DragonVentureCapital
-Central do Franqueado,centraldofranqueado.com.br,Portugal,software_house,https://github.com/centraldofranqueado
-uMov.me,umov.me,Portugal,software_house,https://github.com/umovme
-PLN Group at PUCRS,inf.pucrs.br,Portugal,software_house,https://github.com/pln-pucrs
-DZ Labs,dzlabs.tech,Portugal,software_house,https://github.com/dzlabs-dev
-Núcleo Digital Grupo RBS,nucleodigital.gruporbs.com.br,Portugal,software_house,https://github.com/rbsdev
-Bode,bode.io,Portugal,software_house,https://github.com/bodedev
-Saque e Pague,saqueepague.com.br,Portugal,software_house,https://github.com/saqueepague
-WK JobHub,wkrh.com.br,Portugal,software_house,https://github.com/wkoutsourcing
-Digitopia - Casa da Música,digitopia.casadamusica.com,Portugal,software_house,https://github.com/Digitopia
-TownSq,townsq.com.br,Portugal,software_house,https://github.com/townsquad
-Terra Brasil,terra.com.br,Portugal,software_house,https://github.com/terra
-E-goi,e-goi.com,Portugal,software_house,https://github.com/E-goi
-Sound and Music Computing Lab at Porto University,dei.fe.up.pt,Portugal,software_house,https://github.com/SMC-LAB
-Safe2Pay,safe2pay.com.br,Portugal,software_house,https://github.com/SafeToPay
-Porto Codes,porto.codes,Portugal,software_house,https://github.com/portocodes
-Tribunal de Contas do Estado do Rio Grande do Sul,tce.rs.gov.br,Portugal,software_house,https://github.com/tcers
-FEUP Information Systems Laboratory,infolab.fe.up.pt,Portugal,software_house,https://github.com/feup-infolab
-Evcomx,evcomlab.com,Portugal,software_house,https://github.com/Evcom-Lab
-PlenoKW,plenokw.com.br,Portugal,software_house,https://github.com/plenokw
-Softa,softa.com.br,Portugal,software_house,https://github.com/softa
-Sul Engenharia e Sistemas,sulenge.com.br,Portugal,software_house,https://github.com/sulengenharia
-Alright Adtech,alright.com.br,Portugal,software_house,https://github.com/Alright-Adtech
-Star Measure,starmeasure.com.br,Portugal,software_house,https://github.com/Star-Measure
-CeSIUM,cesium.di.uminho.pt,Portugal,software_house,https://github.com/cesium
-NECC - Núcleo de Estudantes de Ciências da Computação,necc.di.uminho.pt,Portugal,software_house,https://github.com/NECC
-PRIMAVERA Business Software Solutions,pt.primaverabss.com,Portugal,software_house,https://github.com/PrimaverabssDeveloper
-CoderDojo Braga,coderdojobraga.org,Portugal,software_house,https://github.com/coderdojobraga
-BiSBi @ Centre of Biological Engineering,ceb.uminho.pt,Portugal,software_house,https://github.com/BioSystemsUM
-KEEP SOLUTIONS,keep.pt,Portugal,software_house,https://github.com/keeps
-Metabolic Engineering Group at CBMA,metabolicengineeringgroupcbma.github.io,Portugal,software_house,https://github.com/MetabolicEngineeringGroupCBMA
-Yari Labs,yarilabs.com,Portugal,software_house,https://github.com/realyarilabs
-LMF,lmf.di.uminho.pt,Portugal,software_house,https://github.com/arcalab
-Cegid - Eticadata,eticadata.com,Portugal,software_house,https://github.com/Eticadata
-Q-Better,q-better.com,Portugal,software_house,https://github.com/Q-Better
-PluggableAI,pluggableai.xyz,Portugal,software_house,https://github.com/pluggableai
-Imaginando,imaginando.pt,Portugal,software_house,https://github.com/imaginando
-NKA ,nka.pt,Portugal,software_house,https://github.com/NKA-New-Knowledge-Advice
-Dipcode,dipcode.com,Portugal,software_house,https://github.com/dipcode-software
-esolidar,esolidar.com,Portugal,software_house,https://github.com/esolidar
-Seegno,seegno.com,Portugal,software_house,https://github.com/seegno
-Geoatributo,geoatributo.com,Portugal,software_house,https://github.com/geoatributo
-Sketchpixel,sketchpixel.com,Portugal,software_house,https://github.com/SKETCHPIXEL
-DBR-HASLab,dbr-haslab.github.io,Portugal,software_house,https://github.com/dbr-haslab
-Improve Braga,improvebraga.org,Portugal,software_house,https://github.com/improvebraga
-healthium,nutrium.com,Portugal,software_house,https://github.com/healthium
-Encontro Nacional de Estudantes de Informática,enei.pt,Portugal,software_house,https://github.com/eneiconf
-PeakIT,peakit.pt,Portugal,software_house,https://github.com/peakitpt
-Spottd,spottd.app,Portugal,software_house,https://github.com/spottd-app
-Jasmin Software,jasminsoftware.com,Portugal,software_house,https://github.com/jasminsoftware
-Sioslife,sioslife.com,Portugal,software_house,https://github.com/Hidepixel
-#include <braga>,includebraga.org,Portugal,software_house,https://github.com/includebraga
-U-PLAY,uplaypro.com,Portugal,software_house,https://github.com/U-Play
-4Dev,4dev.pt,Portugal,software_house,https://github.com/4DevCoding
-Plazr,plazr.net,Portugal,software_house,https://github.com/Plazr
-GROUPINBLUE,groupinblue.pt,Portugal,software_house,https://github.com/GROUPINBLUE
-Antonio Brandao Design,antoniobrandao.com,Portugal,software_house,https://github.com/antoniobrandaodesign
-Renamind,renamind.com,Portugal,software_house,https://github.com/renamind
-LabCG,labcg.di.uminho.pt,Portugal,software_house,https://github.com/labcg-uminho
-"ECG, CRL",ecgcoop.org,Portugal,software_house,https://github.com/EuropeanCitizensGroup
-EvoBioMed,evobiomed.com,Portugal,software_house,https://github.com/evobiomed-team
-Young Minho Enterprise,yme.pt,Portugal,software_house,https://github.com/YME
-Blleb - Digital Interactive ,blleb.com,Portugal,software_house,https://github.com/Blleb
-WIP - Technology Centre,wipcentre.com,Portugal,software_house,https://github.com/wipcentre
-Eaze,eazeapp.github.io,Portugal,software_house,https://github.com/eazeapp
-SilicoLife,silicolife.com,Portugal,software_house,https://github.com/silicolife
-MFSTECHGROUP,mfstechgroup.com,Portugal,software_house,https://github.com/MiguelAFSantos-MFSTECH
-Aurora,auroradigital.co,Portugal,software_house,https://github.com/aurora-digital
-Scytale,scytale.pt,Portugal,software_house,https://github.com/wearescytale
-Sigma9,sigma9.pt,Portugal,software_house,https://github.com/sigma9
-Codrops,codrops.com,Portugal,software_house,https://github.com/codrops
-Composability Labs,compolabs.org,Portugal,software_house,https://github.com/compolabs
-JustDjango,justdjango.com,Portugal,software_house,https://github.com/justdjango
-dwyl,dwyl.com,Portugal,software_house,https://github.com/dwyl
-DETI - UA,ua.pt,Portugal,software_house,https://github.com/detiuaveiro
-ISEP-DEI,dei.isep.ipp.pt,Portugal,software_house,https://github.com/Departamento-de-Engenharia-Informatica
-Codacy,codacy.com,Portugal,software_house,https://github.com/codacy
-FARFETCH,farfetchtechblog.com,Portugal,software_house,https://github.com/Farfetch
-"AlticeLabs, S.A.",alticelabs.com,Portugal,software_house,https://github.com/AlticeLabsProjects
-"ARTE | Agência para a Reforma Tecnológica do Estado, I.P.",arte.gov.pt,Portugal,software_house,https://github.com/amagovpt
-t3rn,t3rn.io,Portugal,software_house,https://github.com/t3rn
-Offensive Wireless,offensive-wireless.com,Portugal,software_house,https://github.com/Offensive-Wireless
-VOST Portugal,vost.pt,Portugal,software_house,https://github.com/vostpt
-Pera Wallet,perawallet.app,Portugal,software_house,https://github.com/perawallet
-AMALIA LLM,amaliallm.pt,Portugal,software_house,https://github.com/AMALIA-LLM
-Wizardsardine,wizardsardine.com,Portugal,software_house,https://github.com/wizardsardine
-devPT,devpt.co,Portugal,software_house,https://github.com/devpt-org
-Ethiack,ethiack.com,Portugal,software_house,https://github.com/ethiack
-Carris Metropolitana,carrismetropolitana.pt,Portugal,software_house,https://github.com/carrismetropolitana
-Guarda,guarda.com,Portugal,software_house,https://github.com/guardaco
-As Raparigas do Código,raparigasdocodigo.pt,Portugal,software_house,https://github.com/As-Raparigas-do-Codigo
-Frontend Portugal,apibr.com,Portugal,software_house,https://github.com/frontend-pt
-Fogos.pt,fogos.pt,Portugal,software_house,https://github.com/FogosPT
-etke.cc,etke.cc,Portugal,software_house,https://github.com/etkecc
-INESC TEC,inesctec.pt,Portugal,software_house,https://github.com/INESCTEC
-Rockstor,rockstor.com,Portugal,software_house,https://github.com/rockstor
-Hellō,hello.dev,Portugal,software_house,https://github.com/hellocoop
-Certifications Study,certs-study.com,Portugal,software_house,https://github.com/Certs-Study
-"DiRoots, LDA",diroots.com,Portugal,software_house,https://github.com/DiRoots-Limited
-Reviewpad,reviewpad.com,Portugal,software_house,https://github.com/reviewpad
-UA.PT Bioinformatics,bioinformatics.ua.pt,Portugal,software_house,https://github.com/bioinformatics-ua
-Endurain,endurain.com,Portugal,software_house,https://github.com/endurain-project
-Volkswagen Group Digital Solutions [Portugal],vwg-digitalsolutions.pt,Portugal,software_house,https://github.com/vwsdclx
-Data Science for Social Good Portugal,dssg.pt,Portugal,software_house,https://github.com/dssg-pt
-PRIMAVERA Business Software Solutions,primaverabss.com,Portugal,software_house,https://github.com/primaverabss
-Medical Imaging Multimodality Breast Cancer Diagnosis User Interface,mimbcd-ui.github.io,Portugal,software_house,https://github.com/MIMBCD-UI
-Sharkord,sharkord.com,Portugal,software_house,https://github.com/Sharkord
-Central de Dados,centraldedados.pt,Portugal,software_house,https://github.com/centraldedados
-Three Sigma,threesigma.xyz,Portugal,software_house,https://github.com/threesigmaxyz
-42 Portugal,42portugal.org,Portugal,software_house,https://github.com/42-Portugal
-"Instituto Superior de Agronomia, Universidade de Lisboa",isa.ulisboa.pt,Portugal,software_house,https://github.com/isa-ulisboa
-OS Expert,os.expert,Portugal,software_house,https://github.com/o-s-expert
-Subvisual,subvisual.com,Portugal,software_house,https://github.com/subvisual
-status - escola profissional,status.edu.pt,Portugal,software_house,https://github.com/status-escola-profissional
-noisr,noisr.pt,Portugal,software_house,https://github.com/noisr-ist
-BI4ALL,bi4all.pt,Portugal,software_house,https://github.com/BI4ALL
-Augusta Labs,augustalabs.ai,Portugal,software_house,https://github.com/augustalabs
-GitScrum,gitscrum.com,Portugal,software_house,https://github.com/gitscrum-core
-SIAI Research,siai.info,Portugal,software_house,https://github.com/SIAI-Research
-MOV.AI,mov.ai,Portugal,software_house,https://github.com/MOV-AI
-Coreflux Community,coreflux.org,Portugal,software_house,https://github.com/CorefluxCommunity
-LayerX,layerx.xyz,Portugal,software_house,https://github.com/layerx-labs
-LisboaJS,lisboajs.org,Portugal,software_house,https://github.com/lisboajs
-Inductiva.AI,inductiva.ai,Portugal,software_house,https://github.com/inductiva
-PegasusSimulator,pegasussimulator.github.io,Portugal,software_house,https://github.com/PegasusSimulator
-Meshcore Portugal,meshcore.pt,Portugal,software_house,https://github.com/Meshcore-Portugal
-TeamDev Integration Products,teamdev.com,Portugal,software_house,https://github.com/TeamDev-IP
-High-Assurance Software Laboratory,haslab.pt,Portugal,software_house,https://github.com/haslab
-A-to-Be Mobility Technology SA,a-to-be.com,Portugal,software_house,https://github.com/a-to-be-mobility-technology
-Ifthenpay,ifthenpay.com,Portugal,software_house,https://github.com/ifthenpay
-Caffeine Algorithm,caffeinealgorithm.com,Portugal,software_house,https://github.com/caffeinealgorithm
-Bepro Network,bepro.network,Portugal,software_house,https://github.com/bepronetwork
-PHP Portugal,php-portugal.com,Portugal,software_house,https://github.com/php-portugal
-Bloco,bloco.io,Portugal,software_house,https://github.com/blocoio
-Acolad,acolad.com,Portugal,software_house,https://github.com/acoladgroup
-Bliss Applications,blissapplications.com,Portugal,software_house,https://github.com/blissapps
-blueOASIS,blueoasis.tech,Portugal,software_house,https://github.com/blueOceanSustainableSolutions
-jeKnowledge,jeknowledge.pt,Portugal,software_house,https://github.com/jeKnowledge
-Laravel Portugal,laravel.pt,Portugal,software_house,https://github.com/laravel-portugal
-ATNoG - Aveiro Telecommunications and Networking Group,it.pt,Portugal,software_house,https://github.com/ATNoG
-Laboratory of Automation and Robotics,lars.mec.ua.pt,Portugal,software_house,https://github.com/lardemua
-dsor-isr,isr.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/dsor-isr
-Nucleus of Computer Graphics and Multimedia,ncgm.fe.up.pt,Portugal,software_house,https://github.com/ncgmfeup
-Netuno,netuno.org,Portugal,software_house,https://github.com/netuno-org
-Programação em Sistemas Computacionais,isel.pt,Portugal,software_house,https://github.com/isel-leic-psc
-"BioTM, LASIGE, Fac. Ciências, Universidade de Lisboa",dest.rd.ciencias.ulisboa.pt,Portugal,software_house,https://github.com/lasigeBioTM
-LART | Leiria Academic Racing Team,fslart.github.io,Portugal,software_house,https://github.com/FSLART
-Técnico Fuel Cell,tfcell.tecnico.ulisboa.pt,Portugal,software_house,https://github.com/TecnicoFuelCell
-cegid-ila,portal.devops.ila.cegid.com,Portugal,software_house,https://github.com/Cegid-ILA
-Porto Space Team,portospaceteam.pt,Portugal,software_house,https://github.com/PortoSpaceTeamNI
-Laboratory of Automation and Robotics,lar.dei.uminho.pt,Portugal,software_house,https://github.com/LARobotics
-Doutor Finanças,doutorfinancas.pt,Portugal,software_house,https://github.com/doutorfinancas
-GreenHub,greenhubproject.org,Portugal,software_house,https://github.com/greenhub-project
-PyCon Portugal,pycon.pt,Portugal,software_house,https://github.com/pyconpt
-Spine Event Engine,spine.io,Portugal,software_house,https://github.com/SpineEventEngine
-Active Directory Attacks,ad-attacks.com,Portugal,software_house,https://github.com/AD-Attacks
-Python Portugal,python.pt,Portugal,software_house,https://github.com/pythonpt
-dev.family,dev.family,Portugal,software_house,https://github.com/dev-family
-Premium Minds,premium-minds.com,Portugal,software_house,https://github.com/premium-minds
-Imaginary Cloud,imaginarycloud.com,Portugal,software_house,https://github.com/imaginary-cloud
-Critical Software,criticalsoftware.com,Portugal,software_house,https://github.com/criticalsoftware
-Create IT,create.pt,Portugal,software_house,https://github.com/createitpt
-Data Science Portugal,datascienceportugal.com,Portugal,software_house,https://github.com/DataSciencePortugal
-FS FEUP,formulastudent.fe.up.pt,Portugal,software_house,https://github.com/fs-feup
-TubeLab,tubelab.net,Portugal,software_house,https://github.com/TubeLabHQ
-"Licenciatura em Videojogos, Universidade Lusófona",ulusofona.pt,Portugal,software_house,https://github.com/VideojogosLusofona
-PegasusResearch,pegasusresearch.github.io,Portugal,software_house,https://github.com/PegasusResearch
-Duzentos Communication Agency,duzentos.pt,Portugal,agency,https://digitalagencynetwork.com/agency/duzentos-communication-agency/
-WhiteKube,whitekube.com,Portugal,agency,https://digitalagencynetwork.com/agency/whitekube/
-Bluesoft,bluesoft.pt,Portugal,agency,https://digitalagencynetwork.com/agency/bluesoft/
-WidgiLabs,widgilabs.com,Portugal,agency,https://digitalagencynetwork.com/agency/widgilabs/
-delft,tomasdelft.com,Portugal,agency,https://digitalagencynetwork.com/agency/delft/
-Distinct Agency,distinctagency.io,Portugal,agency,https://digitalagencynetwork.com/agency/distinct-agency/
-Confetti,confetti-agency.com,Portugal,agency,https://digitalagencynetwork.com/agency/confetti/
-Bspacy,bspacy.com,Portugal,agency,https://digitalagencynetwork.com/agency/bspacy/
-Cookies Agency,cookies.agency,Portugal,agency,https://digitalagencynetwork.com/agency/cookies-agency/
-Hypnotic Digital Agency,hypnoticagency.com,Portugal,agency,https://digitalagencynetwork.com/agency/hypnotic-digital-agency/
-Gigantic Digital Growth,gigantic.pt,Portugal,agency,https://digitalagencynetwork.com/agency/gigantic-digital-growth/
-LikeXR,likexr.com,Portugal,agency,https://digitalagencynetwork.com/agency/likexr/
-Codedesign,codedesign.org,Portugal,agency,https://digitalagencynetwork.com/agency/codedesign/
-insaim design,insaim.design,Portugal,agency,https://digitalagencynetwork.com/agency/insaim-design/
-WYperformance,wyperformance.com,Portugal,agency,https://digitalagencynetwork.com/agency/wyperformance/
-Creative Agency António,en.projectantonio.pt,Portugal,agency,https://digitalagencynetwork.com/agency/creative-agency-antonio/
-Lunar Strategy,lunarstrategy.com,Portugal,agency,https://digitalagencynetwork.com/agency/lunar-strategy/
-Link&amp;Grow,linkandgrow.pt,Portugal,agency,https://digitalagencynetwork.com/agency/linkgrow/
-Smartlinks,smartlinks.pt,Portugal,agency,https://digitalagencynetwork.com/agency/smartlinks/
-Pointless - Think Digital,pointless.pt,Portugal,agency,https://digitalagencynetwork.com/agency/pointless-think-digital/
+name,website,country,city,type,source_url
+Mintbase,bitte.ai,Portugal,,software_house,https://github.com/Mintbase
+<Academia de Código_>,academiadecodigo.org,Portugal,,software_house,https://github.com/academia-de-codigo
+Probely (a Snyk Business),probely.com,Portugal,,software_house,https://github.com/Probely
+blueCFD®,bluecfd.com,Portugal,,software_house,https://github.com/blueCFD
+Arquivo.pt,arquivo.pt,Portugal,,software_house,https://github.com/arquivo
+FenixEdu,fenixedu.org,Portugal,,software_house,https://github.com/FenixEdu
+MOHID Water Modelling System,mohid.com,Portugal,,software_house,https://github.com/Mohid-Water-Modelling-System
+QualWeb ,qualweb.di.fc.ul.pt,Portugal,,software_house,https://github.com/qualweb
+buzzvel,buzzvel.com,Portugal,,software_house,https://github.com/Buzzvel
+Phantasma.info,phantasma.info,Portugal,,software_house,https://github.com/phantasma-io-archive
+Vigil,vigil.global,Portugal,,software_house,https://github.com/VigilTech
+SINFO,sinfo.org,Portugal,,software_house,https://github.com/sinfo
+Landing.jobs,landing.jobs,Portugal,,software_house,https://github.com/LandingJobs
+MMS@FCUL,mms.rd.ciencias.ulisboa.pt,Portugal,,software_house,https://github.com/mms-fcul
+Momentum One,momentum-one.io,Portugal,,software_house,https://github.com/Momentum-Free
+SAPO,oss.sapo.pt,Portugal,,software_house,https://github.com/sapo
+The Quasar Research Group,tqrg.github.io,Portugal,,software_house,https://github.com/TQRG
+Champalimaud Foundation,fchampalimaud.org,Portugal,,software_house,https://github.com/fchampalimaud
+NEECIST,neecist.org,Portugal,,software_house,https://github.com/NEECIST
+ScientISST,scientisst.com,Portugal,,software_house,https://github.com/scientisst
+Outer Corner,outercorner.com,Portugal,,software_house,https://github.com/OuterCorner
+VisLab,vislab.isr.tecnico.ulisboa.pt,Portugal,,software_house,https://github.com/vislab-tecnico-lisboa
+Computational Biology & Population Genomics Group,cobig2.com,Portugal,,software_house,https://github.com/CoBiG2
+Altyra Solutions,altyra.com,Portugal,,software_house,https://github.com/Altyrasolutionslda
+Lisbon Javascript Conference,lxjs.org,Portugal,,software_house,https://github.com/LXJS
+tb.lx,tblx.io,Portugal,,software_house,https://github.com/tblxio
+Creative Tech | Devoteam Portugal,pt.devoteam.com,Portugal,,software_house,https://github.com/creative-tech-pt
+DECENTER Project,decenterproject.weebly.com,Portugal,,software_house,https://github.com/decenter2021
+Journalistic,journalisticapp.com,Portugal,,software_house,https://github.com/journalisticapp
+The RAD Consulting Group,radically.digital,Portugal,,software_house,https://github.com/radically-digital
+Técnico Lisboa - DSI,dsi.tecnico.ulisboa.pt,Portugal,,software_house,https://github.com/ist-dsi
+Tesselo,tesselo.com,Portugal,,software_house,https://github.com/tesselo
+Ribeiro Lab,ribeirolab.org,Portugal,,software_house,https://github.com/ribeiro-lab
+NLX-Group,nlx.di.fc.ul.pt,Portugal,,software_house,https://github.com/nlx-group
+NEEC,neec-fct.com,Portugal,,software_house,https://github.com/NEEC-FCT
+"Easypay, instituição de pagamentos",easypay.pt,Portugal,,software_house,https://github.com/Easypay
+Uniplaces LTD,uniplaces.com,Portugal,,software_house,https://github.com/uniplaces
+Zero Labs,labs.radiozero.pt,Portugal,,software_house,https://github.com/zero-labs
+WavEC-Offshore Renewables,wavec.org,Portugal,,software_house,https://github.com/WavEC-Offshore-Renewables
+RoboSavvy,robosavvy.com,Portugal,,software_house,https://github.com/robosavvy
+SIPG-ISR,sipg.isr.ist.utl.pt,Portugal,,software_house,https://github.com/sipg-isr
+MARETEC,maretec.org,Portugal,,software_house,https://github.com/maretec
+Beyond,bynd.com,Portugal,,software_house,https://github.com/Beyond-Digital
+ComparaJá,comparaja.pt,Portugal,,software_house,https://github.com/comparaja
+Reativ,reativ.com,Portugal,,software_house,https://github.com/reativ-solutions
+freeCodeCamp Lisbon,freecodecamplisbon.org,Portugal,,software_house,https://github.com/freeCodeCampLisbon
+Variograma,variograma.com,Portugal,,software_house,https://github.com/variograma
+"IN+ Center for Innovation, Technology and Policy Research, Instituto Superior Técnico",in3.dem.ist.utl.pt,Portugal,,software_house,https://github.com/INmais
+Xpand IT,xpand-it.com,Portugal,,software_house,https://github.com/xpandit
+Liquid,onliquid.com,Portugal,,software_house,https://github.com/lqd-io
+Pixels Camp,pixels.camp,Portugal,,software_house,https://github.com/PixelsCamp
+InvoiceXpress,invoicexpress.com,Portugal,,software_house,https://github.com/weareswat
+Privacy | Lx,privacylx.org,Portugal,,software_house,https://github.com/PrivacyLx
+Fidgrove,fidgrove.com,Portugal,,software_house,https://github.com/Fidgrove
+NIFEUP,nifeup.com,Portugal,,software_house,https://github.com/NIAEFEUP
+Significa,significa.co,Portugal,,software_house,https://github.com/significa
+noharm.ai - Cuidando dos Pacientes,noharm.ai,Portugal,,software_house,https://github.com/noharm-ai
+Mindera - Software Craft,mindera.com,Portugal,,software_house,https://github.com/Mindera
+Betfair,betfair.com,Portugal,,software_house,https://github.com/betfair
+Parallel Applications Modelling Group - GMAP,gmap.pucrs.br,Portugal,,software_house,https://github.com/GMAP
+xSTF,xstf.pt,Portugal,,software_house,https://github.com/xSTF
+CWI Software,cwi.com.br,Portugal,,software_house,https://github.com/CWISoftware
+Aceleradora Ágil,aceleradora-tw.github.io,Portugal,,software_house,https://github.com/aceleradora-TW
+Faculdade de Engenharia da Universidade do Porto,fe.up.pt,Portugal,,software_house,https://github.com/FEUP
+LIAAD - Laboratory of Artificial Intelligence and Decision Support,liaad.up.pt,Portugal,,software_house,https://github.com/LIAAD
+Aegro,aegro.com.br,Portugal,,software_house,https://github.com/aegro
+Mconf,mconf.com,Portugal,,software_house,https://github.com/mconf
+ilegra,ilegra.com,Portugal,,software_house,https://github.com/ilegra
+Pixelmatters,pixelmatters.com,Portugal,,software_house,https://github.com/Pixelmatters
+DevScope SA,devscope.net,Portugal,,software_house,https://github.com/DevScope
+IEEE UP Student Branch,ieee.fe.up.pt,Portugal,,software_house,https://github.com/ieeeupsb
+Associação Fraunhofer Portugal Research,fraunhofer.pt,Portugal,,software_house,https://github.com/fraunhoferportugal
+SPeCS,specs-feup.github.io,Portugal,,software_house,https://github.com/specs-feup
+Contato Seguro,contatoseguro.com.br,Portugal,,software_house,https://github.com/ContatoSeguro
+On2.dev,dex01.com.br,Portugal,,software_house,https://github.com/on2-dev
+PlatformE,platforme.com,Portugal,,software_house,https://github.com/ripe-tech
+Computer Networks Group (UFRGS),networks.inf.ufrgs.br,Portugal,,software_house,https://github.com/ComputerNetworks-UFRGS
+MOXY,moxy.studio,Portugal,,software_house,https://github.com/moxystudio
+Hackerspace Matehackers,matehackers.org,Portugal,,software_house,https://github.com/matehackers
+JTA The Data Scientists,thedatascientists.com,Portugal,,software_house,https://github.com/thedatascientists
+"OceanScan - Marine Systems & Technology, Lda.",oceanscan-mst.com,Portugal,,software_house,https://github.com/oceanscan
+Coverflex,coverflex.com,Portugal,,software_house,https://github.com/coverflex-tech
+Descartaê,descartae.com,Portugal,,software_house,https://github.com/descartae
+Laboratório de Sistemas Autônomos,lsa-pucrs.com.br,Portugal,,software_house,https://github.com/lsa-pucrs-old
+1º Centro de Geoinformação,1cgeo.eb.mil.br,Portugal,,software_house,https://github.com/1cgeo
+realgamessoftware,realgames.co,Portugal,,software_house,https://github.com/realgamessoftware
+PROCERGS,procergs.rs.gov.br,Portugal,,software_house,https://github.com/PROCERGS
+Vnda | Plataforma de Varejo,vnda.com.br,Portugal,,software_house,https://github.com/vnda
+gufers,osgufers.github.io,Portugal,,software_house,https://github.com/osgufers
+Dawntech Inc.,dawntech.dev,Portugal,,software_house,https://github.com/dawntech
+ReckonAI,reckon.ai,Portugal,,software_house,https://github.com/reckon-ai
+trainline engineering,engineering.thetrainline.com,Portugal,,software_house,https://github.com/trainline
+WebGlobal,webglobal.com.br,Portugal,,software_house,https://github.com/WebGlobal
+Be220 Tecnologia,be220.com,Portugal,,software_house,https://github.com/be220
+Didimo,didimo.co,Portugal,,software_house,https://github.com/didimoinc
+CIEE-RS,cieers.org.br,Portugal,,software_house,https://github.com/cieers
+Teia Labs,teialabs.com,Portugal,,software_house,https://github.com/TeiaLabs
+DevOps Porto,devopsporto.github.io,Portugal,,software_house,https://github.com/DevOpsPorto
+Maxiprod,maxiprod.com.br,Portugal,,software_house,https://github.com/Maxiprod
+Distribuidora Coimbra,dcoimbra.com.br,Portugal,,software_house,https://github.com/distribuidoracoimbra
+Central do Franqueado,centraldofranqueado.com.br,Portugal,,software_house,https://github.com/centraldofranqueado
+uMov.me,umov.me,Portugal,,software_house,https://github.com/umovme
+Núcleo Digital Grupo RBS,nucleodigital.gruporbs.com.br,Portugal,,software_house,https://github.com/rbsdev
+Digitopia - Casa da Música,digitopia.casadamusica.com,Portugal,,software_house,https://github.com/Digitopia
+TownSq,townsq.com.br,Portugal,,software_house,https://github.com/townsquad
+Terra Brasil,terra.com.br,Portugal,,software_house,https://github.com/terra
+E-goi,e-goi.com,Portugal,,software_house,https://github.com/E-goi
+Sound and Music Computing Lab at Porto University,dei.fe.up.pt,Portugal,,software_house,https://github.com/SMC-LAB
+Safe2Pay,safe2pay.com.br,Portugal,,software_house,https://github.com/SafeToPay
+Porto Codes,porto.codes,Portugal,,software_house,https://github.com/portocodes
+Tribunal de Contas do Estado do Rio Grande do Sul,tce.rs.gov.br,Portugal,,software_house,https://github.com/tcers
+FEUP Information Systems Laboratory,infolab.fe.up.pt,Portugal,,software_house,https://github.com/feup-infolab
+Evcomx,evcomlab.com,Portugal,,software_house,https://github.com/Evcom-Lab
+Softa,softa.com.br,Portugal,,software_house,https://github.com/softa
+Sul Engenharia e Sistemas,sulenge.com.br,Portugal,,software_house,https://github.com/sulengenharia
+Alright Adtech,alright.com.br,Portugal,,software_house,https://github.com/Alright-Adtech
+PRIMAVERA Business Software Solutions,pt.primaverabss.com,Portugal,,software_house,https://github.com/PrimaverabssDeveloper
+CoderDojo Braga,coderdojobraga.org,Portugal,,software_house,https://github.com/coderdojobraga
+Metabolic Engineering Group at CBMA,metabolicengineeringgroupcbma.github.io,Portugal,,software_house,https://github.com/MetabolicEngineeringGroupCBMA
+LMF,lmf.di.uminho.pt,Portugal,,software_house,https://github.com/arcalab
+Cegid - Eticadata,eticadata.com,Portugal,,software_house,https://github.com/Eticadata
+esolidar,esolidar.com,Portugal,,software_house,https://github.com/esolidar
+Seegno,seegno.com,Portugal,,software_house,https://github.com/seegno
+DBR-HASLab,dbr-haslab.github.io,Portugal,,software_house,https://github.com/dbr-haslab
+Improve Braga,improvebraga.org,Portugal,,software_house,https://github.com/improvebraga
+Encontro Nacional de Estudantes de Informática,enei.pt,Portugal,,software_house,https://github.com/eneiconf
+PeakIT,peakit.pt,Portugal,,software_house,https://github.com/peakitpt
+Jasmin Software,jasminsoftware.com,Portugal,,software_house,https://github.com/jasminsoftware
+#include <braga>,includebraga.org,Portugal,,software_house,https://github.com/includebraga
+U-PLAY,uplaypro.com,Portugal,,software_house,https://github.com/U-Play
+Plazr,plazr.net,Portugal,,software_house,https://github.com/Plazr
+GROUPINBLUE,groupinblue.pt,Portugal,,software_house,https://github.com/GROUPINBLUE
+Antonio Brandao Design,antoniobrandao.com,Portugal,,software_house,https://github.com/antoniobrandaodesign
+LabCG,labcg.di.uminho.pt,Portugal,,software_house,https://github.com/labcg-uminho
+EvoBioMed,evobiomed.com,Portugal,,software_house,https://github.com/evobiomed-team
+Blleb - Digital Interactive ,blleb.com,Portugal,,software_house,https://github.com/Blleb
+Eaze,eazeapp.github.io,Portugal,,software_house,https://github.com/eazeapp
+Aurora,auroradigital.co,Portugal,,software_house,https://github.com/aurora-digital
+Scytale,scytale.pt,Portugal,,software_house,https://github.com/wearescytale
+Sigma9,sigma9.pt,Portugal,,software_house,https://github.com/sigma9
+Codrops,codrops.com,Portugal,,software_house,https://github.com/codrops
+Composability Labs,compolabs.org,Portugal,,software_house,https://github.com/compolabs
+dwyl,dwyl.com,Portugal,,software_house,https://github.com/dwyl
+DETI - UA,ua.pt,Portugal,,software_house,https://github.com/detiuaveiro
+ISEP-DEI,dei.isep.ipp.pt,Portugal,,software_house,https://github.com/Departamento-de-Engenharia-Informatica
+FARFETCH,farfetchtechblog.com,Portugal,,software_house,https://github.com/Farfetch
+"AlticeLabs, S.A.",alticelabs.com,Portugal,,software_house,https://github.com/AlticeLabsProjects
+"ARTE | Agência para a Reforma Tecnológica do Estado, I.P.",arte.gov.pt,Portugal,,software_house,https://github.com/amagovpt
+Offensive Wireless,offensive-wireless.com,Portugal,,software_house,https://github.com/Offensive-Wireless
+VOST Portugal,vost.pt,Portugal,,software_house,https://github.com/vostpt
+Pera Wallet,perawallet.app,Portugal,,software_house,https://github.com/perawallet
+AMALIA LLM,amaliallm.pt,Portugal,,software_house,https://github.com/AMALIA-LLM
+devPT,devpt.co,Portugal,,software_house,https://github.com/devpt-org
+Carris Metropolitana,carrismetropolitana.pt,Portugal,,software_house,https://github.com/carrismetropolitana
+Guarda,guarda.com,Portugal,,software_house,https://github.com/guardaco
+As Raparigas do Código,raparigasdocodigo.pt,Portugal,,software_house,https://github.com/As-Raparigas-do-Codigo
+Frontend Portugal,apibr.com,Portugal,,software_house,https://github.com/frontend-pt
+Fogos.pt,fogos.pt,Portugal,,software_house,https://github.com/FogosPT
+etke.cc,etke.cc,Portugal,,software_house,https://github.com/etkecc
+INESC TEC,inesctec.pt,Portugal,,software_house,https://github.com/INESCTEC
+Rockstor,rockstor.com,Portugal,,software_house,https://github.com/rockstor
+Hellō,hello.dev,Portugal,,software_house,https://github.com/hellocoop
+Certifications Study,certs-study.com,Portugal,,software_house,https://github.com/Certs-Study
+Reviewpad,reviewpad.com,Portugal,,software_house,https://github.com/reviewpad
+UA.PT Bioinformatics,bioinformatics.ua.pt,Portugal,,software_house,https://github.com/bioinformatics-ua
+Endurain,endurain.com,Portugal,,software_house,https://github.com/endurain-project
+Volkswagen Group Digital Solutions [Portugal],vwg-digitalsolutions.pt,Portugal,,software_house,https://github.com/vwsdclx
+Data Science for Social Good Portugal,dssg.pt,Portugal,,software_house,https://github.com/dssg-pt
+PRIMAVERA Business Software Solutions,primaverabss.com,Portugal,,software_house,https://github.com/primaverabss
+Sharkord,sharkord.com,Portugal,,software_house,https://github.com/Sharkord
+Central de Dados,centraldedados.pt,Portugal,,software_house,https://github.com/centraldedados
+Three Sigma,threesigma.xyz,Portugal,,software_house,https://github.com/threesigmaxyz
+42 Portugal,42portugal.org,Portugal,,software_house,https://github.com/42-Portugal
+OS Expert,os.expert,Portugal,,software_house,https://github.com/o-s-expert
+Subvisual,subvisual.com,Portugal,,software_house,https://github.com/subvisual
+noisr,noisr.pt,Portugal,,software_house,https://github.com/noisr-ist
+BI4ALL,bi4all.pt,Portugal,,software_house,https://github.com/BI4ALL
+Augusta Labs,augustalabs.ai,Portugal,,software_house,https://github.com/augustalabs
+GitScrum,gitscrum.com,Portugal,,software_house,https://github.com/gitscrum-core
+SIAI Research,siai.info,Portugal,,software_house,https://github.com/SIAI-Research
+MOV.AI,mov.ai,Portugal,,software_house,https://github.com/MOV-AI
+Coreflux Community,coreflux.org,Portugal,,software_house,https://github.com/CorefluxCommunity
+LisboaJS,lisboajs.org,Portugal,,software_house,https://github.com/lisboajs
+Inductiva.AI,inductiva.ai,Portugal,,software_house,https://github.com/inductiva
+PegasusSimulator,pegasussimulator.github.io,Portugal,,software_house,https://github.com/PegasusSimulator
+Meshcore Portugal,meshcore.pt,Portugal,,software_house,https://github.com/Meshcore-Portugal
+High-Assurance Software Laboratory,haslab.pt,Portugal,,software_house,https://github.com/haslab
+Bepro Network,bepro.network,Portugal,,software_house,https://github.com/bepronetwork
+PHP Portugal,php-portugal.com,Portugal,,software_house,https://github.com/php-portugal
+Bliss Applications,blissapplications.com,Portugal,,software_house,https://github.com/blissapps
+jeKnowledge,jeknowledge.pt,Portugal,,software_house,https://github.com/jeKnowledge
+Laravel Portugal,laravel.pt,Portugal,,software_house,https://github.com/laravel-portugal
+Laboratory of Automation and Robotics,lars.mec.ua.pt,Portugal,,software_house,https://github.com/lardemua
+Nucleus of Computer Graphics and Multimedia,ncgm.fe.up.pt,Portugal,,software_house,https://github.com/ncgmfeup
+Netuno,netuno.org,Portugal,,software_house,https://github.com/netuno-org
+Programação em Sistemas Computacionais,isel.pt,Portugal,,software_house,https://github.com/isel-leic-psc
+cegid-ila,portal.devops.ila.cegid.com,Portugal,,software_house,https://github.com/Cegid-ILA
+GreenHub,greenhubproject.org,Portugal,,software_house,https://github.com/greenhub-project
+PyCon Portugal,pycon.pt,Portugal,,software_house,https://github.com/pyconpt
+Spine Event Engine,spine.io,Portugal,,software_house,https://github.com/SpineEventEngine
+Active Directory Attacks,ad-attacks.com,Portugal,,software_house,https://github.com/AD-Attacks
+Python Portugal,python.pt,Portugal,,software_house,https://github.com/pythonpt
+dev.family,dev.family,Portugal,,software_house,https://github.com/dev-family
+Critical Software,criticalsoftware.com,Portugal,,software_house,https://github.com/criticalsoftware
+Create IT,create.pt,Portugal,,software_house,https://github.com/createitpt
+Data Science Portugal,datascienceportugal.com,Portugal,,software_house,https://github.com/DataSciencePortugal
+TubeLab,tubelab.net,Portugal,,software_house,https://github.com/TubeLabHQ
+PegasusResearch,pegasusresearch.github.io,Portugal,,software_house,https://github.com/PegasusResearch
+Madeira Hacker Club (MHC),madeirahacker.club,Portugal,,software_house,https://github.com/MadeiraHackerSpace
+NEI/AAC,neiaac.com,Portugal,,software_house,https://github.com/NEIAAC
+Pink Room,pinkroom.dev,Portugal,,software_house,https://github.com/pink-room
+CIBIT-UC,cibit-uc.github.io,Portugal,,software_house,https://github.com/CIBIT-UC
+"Ingeniarius, Ltd",ingeniarius.pt,Portugal,,software_house,https://github.com/ingeniarius-ltd
+Sensebloom,sensebloom.com,Portugal,,software_house,https://github.com/Sensebloom
+Junior Enterprise for Science and Technology,jest.pt,Portugal,,software_house,https://github.com/jest-uc
+Kinetikos Health,kinetikoshealth.com,Portugal,,software_house,https://github.com/kinetikosio
+Sentilant,sentilant.com,Portugal,,software_house,https://github.com/sentilant
+Oncontrol Technologies Lda,oncontrol-tech.com,Portugal,,software_house,https://github.com/oncontroltech
+NEEEC/AAC,neeec.pt,Portugal,,software_house,https://github.com/NEEEC
+Evolve Software,evolveportugal.github.io,Portugal,,software_house,https://github.com/evolveportugal
+Present Technologies,present-technologies.com,Portugal,,software_house,https://github.com/ptech
+"OneSource, Consultoria Informática, Lda.",onesource.pt,Portugal,,software_house,https://github.com/OneSourceConsult
+Improve Coimbra,improvecoimbra.org,Portugal,,software_house,https://github.com/ImproveCoimbra
+GDG Coimbra,gdgcoimbra.github.io,Portugal,,software_house,https://github.com/GDGCoimbra
+xDA,xdatelier.org,Portugal,,software_house,https://github.com/xDAtelier
+Spaceway,spaceway.pt,Portugal,,software_house,https://github.com/Spaceway
+Apostar em TI,apostaremti.pt,Portugal,,software_house,https://github.com/isec-aet
+Cnotinfor,cnotinfor.com,Portugal,,software_house,https://github.com/Cnotinfor
+Envelop,envelop.app,Portugal,,software_house,https://github.com/envelop-app
+"DesignCorner, Lda.",designcorner.pt,Portugal,,software_house,https://github.com/DesignCorner-pt
+"LFS - Informática, Unipessoal Lda.",lfs-informatica.pt,Portugal,,software_house,https://github.com/LFSI13
+Condomínio Criativo,condominiocriativo.pt,Portugal,,software_house,https://github.com/condominio-criativo
+Sys-Admin-pt,sysadmin.nunofidalgo.pt,Portugal,,software_house,https://github.com/sys-admin-pt
+Junisec,junisec.pt,Portugal,,software_house,https://github.com/junisec
+IT On Demand,itondemand.pt,Portugal,,software_house,https://github.com/itondemand
+Núcleo de Estudantes de Informática da Associação Académica de Coimbra,nei.dei.uc.pt,Portugal,,software_house,https://github.com/nei-aac
+Connect Coimbra,connectcoimbra.com,Portugal,,software_house,https://github.com/ConnectCoimbra
+Institute of Systems and Robotics,isr.uc.pt,Portugal,,software_house,https://github.com/isr-uc
+MediaPrimer,mediaprimer.pt,Portugal,,software_house,https://github.com/MediaPrimer-Portugal
+GDC S. Martinho da Cortiça - Futsal,gdcsmc.com,Portugal,,software_house,https://github.com/GDCSMC-Futsal
+Made by Form,madebyform.com,Portugal,,software_house,https://github.com/madebyform
+"MagicBrain / OFPG, Lda.",magicbrain.pt,Portugal,,software_house,https://github.com/MagicBrain-OFPG
+"CRRF Solucoes 360, Lda",credisegur.pt,Portugal,,software_house,https://github.com/geral-dscoimbra
+The Loop Co.,theloop.pt,Portugal,,software_house,https://github.com/theloopco
+Betar,betar.io,Portugal,,software_house,https://github.com/BetarTeam
+One.Stop.Transport,ost.pt,Portugal,,software_house,https://github.com/OneStopTransport
+Wizdee,wizdee.com,Portugal,,software_house,https://github.com/wizdee
+Glintt | Pharma Solutions - Tier2,glintt.com,Portugal,,software_house,https://github.com/glintt-devops
+CHOPIN,chopin.isr.uc.pt,Portugal,,software_house,https://github.com/chopin-isr-university-coimbra
+Nest Collective,nestcollective.co,Portugal,,software_house,https://github.com/nestcollective
+Rádio Universidade de Coimbra,ruc.pt,Portugal,,software_house,https://github.com/radiouniversidadedecoimbra
+Poof's Quest,poofsquest.github.io,Portugal,,software_house,https://github.com/poofsquest
+Appsconcept,appsconcept.eu,Portugal,,software_house,https://github.com/appsconcept
+UNDERSEE,undersee.io,Portugal,,software_house,https://github.com/undersee
+unplugg,unplu.gg,Portugal,,software_house,https://github.com/unplugg
+Grupo de Linux da Universidade de Aveiro,glua.ua.pt,Portugal,,software_house,https://github.com/GLUA-UA
+Núcleo de Estudantes de Informática - AAUAv,nei.web.ua.pt,Portugal,,software_house,https://github.com/NEI-AAUAV
+Engenius UA Formula Student,engeniusteam.web.ua.pt,Portugal,,software_house,https://github.com/engeniusua
+Ubiwhere,ubiwhere.com,Portugal,,software_house,https://github.com/Ubiwhere
+miio.com,miio.com,Portugal,,software_house,https://github.com/muvext
+Computational Biology Laboratory,cobilab.github.io,Portugal,,software_house,https://github.com/cobilab
+ThinkDigital,thinkdigital.pt,Portugal,,software_house,https://github.com/thinkdigital
+Hack'Aveiro,hackaveiro.org,Portugal,,software_house,https://github.com/HackAveiro
+Campus Lab,campus.altice.pt,Portugal,,software_house,https://github.com/campus-lab
+MAGNUM CAP,magnumcap.com,Portugal,,software_house,https://github.com/MAGNUM-CAP
+NEECT,neect.aauav.pt,Portugal,,software_house,https://github.com/neect
+Hardware City,hardwarecity.org,Portugal,,software_house,https://github.com/hardwarecity
+MoneyWiz - HCI,moneywiz.github.io,Portugal,,software_house,https://github.com/moneywiz
+Proportione,proportione.com,Portugal,,software_house,https://github.com/Proportione
+EgiChem,egichem.com,Portugal,,software_house,https://github.com/EgiChem
+WIFI Monitor,master.d1cclt5l9wb2xs.amplifyapp.com,Portugal,,software_house,https://github.com/WIFIMonitor
+YouClap,youclap.tech,Portugal,,software_house,https://github.com/YouClap
+Nexus UA Motorsports,nexusaveiro.web.ua.pt,Portugal,,software_house,https://github.com/MotochanicsUA
+"VR360, LDA.",vr360.pt,Portugal,,software_house,https://github.com/VR360PT
+NEXUS PPS 3.6,nexuslab.pt,Portugal,,software_house,https://github.com/NEXUS-PPS-3-6
+Mad Max,velamadmax.pt,Portugal,,software_house,https://github.com/velamadmax
+Beubi - Ubiprism,beubi.com,Portugal,,software_house,https://github.com/beubi
+YouInteract2015,youinteract.web.ua.pt,Portugal,,software_house,https://github.com/YouInteract2015
+Minecode,minecode.github.io,Portugal,,software_house,https://github.com/minecode
+Wish and Cook,wishandcook.com,Portugal,,software_house,https://github.com/teamwac
+Utopian Misfits,utopianmisfits.com,Portugal,,software_house,https://github.com/utopianmisfits
+KulzerTec,kulzertec.com,Portugal,,software_house,https://github.com/KulzerTec
+Digital Crafting,scriptline.me,Portugal,,software_house,https://github.com/Digital-Crafting
+Bear's Touch Software,beartouchsoft.com,Portugal,,software_house,https://github.com/BearsTouchSoft
+R2sys,r2sys.eu,Portugal,,software_house,https://github.com/r2sys
+Energify,energify.pt,Portugal,,software_house,https://github.com/energify
+SwiftAveiro,swiftaveiro.xyz,Portugal,,software_house,https://github.com/SwiftAveiro
+inoviquity,inoviquity.online,Portugal,,software_house,https://github.com/inoviquity
+XLM,lagoon.pt,Portugal,,software_house,https://github.com/Lagoon
+Pet Universal,petuniversal.com,Portugal,,software_house,https://github.com/petuniversal
+Filipengine,filipengine.pt,Portugal,,software_house,https://github.com/Filipengine
+Ciber Rato @ UA,ciber.atnog.org,Portugal,,software_house,https://github.com/CiberRato
+DETImótica,detimotica.github.io,Portugal,,software_house,https://github.com/DETImotica
+BEST Aveiro,bestaveiro.web.ua.pt,Portugal,,software_house,https://github.com/BESTAveiro
+Overwrite,overwrite.pt,Portugal,,software_house,https://github.com/OverwriteSolutions
+rho systems,rho.pt,Portugal,,software_house,https://github.com/rhosystems
+Walby Portugal Lda,walby.pt,Portugal,,software_house,https://github.com/Walby-PT
+Fórum de Curso de ECT,ect-ua.com,Portugal,,software_house,https://github.com/ect-ua
+Joao Henriques,iknowaghost.com,Portugal,,software_house,https://github.com/iknowaghost
+PT Inovação,ptinovacao.pt,Portugal,,software_house,https://github.com/ptinovacao
+TranSafe @ UA,transafe.rafaelferreira.pt,Portugal,,software_house,https://github.com/TranSafe-es
+Bikeemotion,bikeemotion.com,Portugal,,software_house,https://github.com/Bikeemotion
+Yacooba Labs,yacoobalabs.com,Portugal,,software_house,https://github.com/Yacooba
+Travel to Madeira,traveltomadeira.com,Portugal,,software_house,https://github.com/traveltomadeira
+"Empresa do Diário de Notícias, Lda",dnoticias.pt,Portugal,,software_house,https://github.com/dnoticias
+STN Europe,shopping-time.co,Portugal,,software_house,https://github.com/stn-europe
+Geek Sessions,geeksessions.io,Portugal,,software_house,https://github.com/geeksessions
+4P2P,4p2p.pt,Portugal,,software_house,https://github.com/4-P2P
+eLab Hackerspace,elab-hackerspace.org,Portugal,,software_house,https://github.com/eLab-Hackerspace
+Programadores LEI FCT,tarlovskyy.com,Portugal,,software_house,https://github.com/LEI1
+GDG Faro,gdgfaro.xyz,Portugal,,software_house,https://github.com/GDG-Faro
+evodeck.digital,evodeck.digital,Portugal,,software_house,https://github.com/evodeck
+Bluesoft,bluesoft.pt,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/bluesoft/
+WidgiLabs,widgilabs.com,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/widgilabs/
+Gigantic Digital Growth,gigantic.pt,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/gigantic-digital-growth/
+LikeXR,likexr.com,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/likexr/
+Codedesign,codedesign.org,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/codedesign/
+WYperformance,wyperformance.com,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/wyperformance/
+Link&amp;Grow,linkandgrow.pt,Portugal,Lisbon,agency,https://digitalagencynetwork.com/agency/linkgrow/

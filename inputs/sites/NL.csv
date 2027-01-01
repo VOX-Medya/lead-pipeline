@@ -1,378 +1,687 @@
-name,website,country,type,source_url
-DuckDB Foundation,duckdb.org,Netherlands,software_house,https://github.com/duckdb
-Outflank B.V.,outflank.nl,Netherlands,software_house,https://github.com/outflanknl
-Leaning Technologies,labs.leaningtech.com,Netherlands,software_house,https://github.com/leaningtech
-Adyen,adyen.com,Netherlands,software_house,https://github.com/Adyen
-ING Bank,ing.com,Netherlands,software_house,https://github.com/ing-bank
-HackYourFuture,hackyourfuture.net,Netherlands,software_house,https://github.com/HackYourFuture
-Dusk,dusk.network,Netherlands,software_house,https://github.com/dusk-network
-Picnic,jobs.picnic.app,Netherlands,software_house,https://github.com/PicnicSupermarket
-SWI-Prolog,swi-prolog.org,Netherlands,software_house,https://github.com/SWI-Prolog
-TomTom,docs.tomtom.com,Netherlands,software_house,https://github.com/tomtom-international
-SIPCAPTURE,sipcapture.org,Netherlands,software_house,https://github.com/sipcapture
-Booking.com,booking.com,Netherlands,software_house,https://github.com/bookingcom
-Backbase B.V.,backbase.com,Netherlands,software_house,https://github.com/Backbase
-DuckLabs,ducklabs.com,Netherlands,software_house,https://github.com/duckdblabs
-NUTS Finance,nuts.finance,Netherlands,software_house,https://github.com/nutsfinance
-Netherlands eScience Center,esciencecenter.nl,Netherlands,software_house,https://github.com/NLeSC
-KeeWeb,keeweb.info,Netherlands,software_house,https://github.com/keeweb
-Ajax.org,ajax.org,Netherlands,software_house,https://github.com/ajaxorg
-Xebia Data,xebia.com,Netherlands,software_house,https://github.com/godatadriven
-sensity,sensity.ai,Netherlands,software_house,https://github.com/sensity-ai
-Firely,fire.ly,Netherlands,software_house,https://github.com/FirelyTeam
-Prosus AI,prosus.com,Netherlands,software_house,https://github.com/ProsusAI
-Digital Container Shipping Association,dcsa.org,Netherlands,software_house,https://github.com/dcsaorg
-PyLadies Amsterdam,amsterdam.pyladies.com,Netherlands,software_house,https://github.com/pyladiesams
-Spoticord Music,spoticord.com,Netherlands,software_house,https://github.com/SpoticordMusic
-Gigapipe - Metrico Department,gigapipe.com,Netherlands,software_house,https://github.com/metrico
-De Nederlandsche Bank,dnb.nl,Netherlands,software_house,https://github.com/DeNederlandscheBank
-LibertyGlobal,developer.libertyglobal.com,Netherlands,software_house,https://github.com/LibertyGlobal
-Medito Foundation,meditofoundation.org,Netherlands,software_house,https://github.com/meditohq
-AMLAB ,amlab.science.uva.nl,Netherlands,software_house,https://github.com/AMLab-Amsterdam
-Radical Data,radicaldata.org,Netherlands,software_house,https://github.com/radical-data
-Poki,developers.poki.com,Netherlands,software_house,https://github.com/poki
-QUVA Deep Vision Lab,ivi.fnwi.uva.nl,Netherlands,software_house,https://github.com/QUVA-Lab
-Bynder,bynder.com,Netherlands,software_house,https://github.com/Bynder
-LTO Network,ltonetwork.com,Netherlands,software_house,https://github.com/ltonetwork
-ABN AMRO,developer.abnamro.com,Netherlands,software_house,https://github.com/abnamro
-Eep Talstra Centre for Bible and Computer,etcbc.nl,Netherlands,software_house,https://github.com/ETCBC
-Software and Sustainability Group - VU Amsterdam,s2group.cs.vu.nl,Netherlands,software_house,https://github.com/S2-group
-Xomnia,xomnia.com,Netherlands,software_house,https://github.com/XomniaAI
-Ironhack,ironhack.com,Netherlands,software_house,https://github.com/ironhack
-Computational Linguistics and & Text Mining Lab,cltl.nl,Netherlands,software_house,https://github.com/cltl
-instruqt,instruqt.com,Netherlands,software_house,https://github.com/instruqt
-larq,larq.dev,Netherlands,software_house,https://github.com/larq
-NAP Framework,nap-framework.tech,Netherlands,software_house,https://github.com/napframework
-Studocu,studocu.com,Netherlands,software_house,https://github.com/StuDocu
-This is not Rocket Science,thisisnotrocketscience.nl,Netherlands,software_house,https://github.com/ThisIsNotRocketScience
-KPN,kpn.com,Netherlands,software_house,https://github.com/kpn
-Amsterdam Science Park Study Group,scienceparkstudygroup.info,Netherlands,software_house,https://github.com/ScienceParkStudyGroup
-GÉANT,geant.org,Netherlands,software_house,https://github.com/GEANT
-EventSauce,eventsauce.io,Netherlands,software_house,https://github.com/EventSaucePHP
-European Medicines Agency,ema.europa.eu,Netherlands,software_house,https://github.com/EuropeanMedicinesAgency
-Shell Recharge Solutions EU,shellrecharge.com,Netherlands,software_house,https://github.com/ShellRechargeSolutionsEU
-qxip,qxip.net,Netherlands,software_house,https://github.com/QXIP
-Virtuagym,virtuagym.com,Netherlands,software_house,https://github.com/virtuagym
-EGI Federation,egi.eu,Netherlands,software_house,https://github.com/EGI-Federation
-Coolblue Development,aboutcoolblue.com,Netherlands,software_house,https://github.com/coolblue-development
-Creative Media and Game Technologies,cmgt.hr.nl,Netherlands,software_house,https://github.com/HR-CMGT
-Hogeschool Rotterdam,hogeschoolrotterdam.nl,Netherlands,software_house,https://github.com/hogeschool
-Cardano,cardano.com,Netherlands,software_house,https://github.com/cardano
-The Ocean Cleanup,theoceancleanup.com,Netherlands,software_house,https://github.com/TheOceanCleanupAlgorithms
-Openprovider,openprovider.com,Netherlands,software_house,https://github.com/openprovider
-Simply Deliver B.V.,simplydeliver.com,Netherlands,software_house,https://github.com/simplydeliver
-Harborn digital,harborn.com,Netherlands,software_house,https://github.com/Harborn-digital
-Coolblue,coolblue.nl,Netherlands,software_house,https://github.com/coolblue
-Floorplanner,floorplanner.com,Netherlands,software_house,https://github.com/floorplanner
-QualityQuick,qquick.org,Netherlands,software_house,https://github.com/QQuick
-The Yuki Company B.V.,yukisoftware.com,Netherlands,software_house,https://github.com/The-Yuki-Company
-Metrological,metrological.com,Netherlands,software_house,https://github.com/Metrological
-WeAreReasonablePeople ,wearereasonablepeople.com,Netherlands,software_house,https://github.com/wearereasonablepeople
-Digital Business Solutions,portofrotterdam.com,Netherlands,software_house,https://github.com/RotterdamLogisticsLab
-Motion10,motion10.com,Netherlands,software_house,https://github.com/Motion10
-Matrix Master,info@matrixmaster.info,Netherlands,software_house,https://github.com/MatrixMasterProgram
-Crownstone,crownstone.rocks,Netherlands,software_house,https://github.com/crownstone
-2525 Ventures B.V.,litebit.eu,Netherlands,software_house,https://github.com/2525VenturesBV
-Dutch & Dutch,dutchdutch.com,Netherlands,software_house,https://github.com/dutchanddutch
-Erasmus MC,erasmusmc.nl,Netherlands,software_house,https://github.com/genid
-V17 Development,v17.dev,Netherlands,software_house,https://github.com/v17development
-Bondify BV,bondify.com,Netherlands,software_house,https://github.com/bondifybv
-VI Company,vicompany.nl,Netherlands,software_house,https://github.com/vicompany
-Jedlix,jedlix.com,Netherlands,software_house,https://github.com/jedlix
-eXPerienced Bytes,xpbytes.com,Netherlands,software_house,https://github.com/XPBytes
-Stager,stager.co,Netherlands,software_house,https://github.com/Stager-Software
-Weave,weave.nl,Netherlands,software_house,https://github.com/weavedev
-V2_Lab,v2.nl,Netherlands,software_house,https://github.com/v2lab
-Beequip,beequip.com,Netherlands,software_house,https://github.com/BEEQUIP
-Alpha.One,alpha.one,Netherlands,software_house,https://github.com/AlphaDotOne
-Crewlinker,crewlinker.com,Netherlands,software_house,https://github.com/crewlinker
-Sense Observation Systems,sense-health.com,Netherlands,software_house,https://github.com/senseobservationsystems
-Econometric Institute,eur.nl,Netherlands,software_house,https://github.com/EconometricInstitute
-FOTOMAT,fotomat.app,Netherlands,software_house,https://github.com/viewbook
-Data Science Workshops,datascienceworkshops.com,Netherlands,software_house,https://github.com/datascienceworkshops
-Count & Cooper,countcooper.nl,Netherlands,software_house,https://github.com/countandcooper
-blauwfruit,blauwfruit.nl,Netherlands,software_house,https://github.com/blauwfruit
-Pieter Pot,pieter-pot.nl,Netherlands,software_house,https://github.com/pieter-pot
-Initworks,initworks.com,Netherlands,software_house,https://github.com/Initworks
-Maatwerk Online,maatwerkonline.nl,Netherlands,software_house,https://github.com/maatwerkonline
-Distributed Organisms B.V.,gitlab.almende.org,Netherlands,software_house,https://github.com/dobots
-Vurig,vurig.nl,Netherlands,software_house,https://github.com/vurig
-ASReview,asreview.ai,Netherlands,software_house,https://github.com/asreview
-DHL eCommerce,dhlecommerce.nl,Netherlands,software_house,https://github.com/dhlparcel
-kramphub.com,kramphub.com,Netherlands,software_house,https://github.com/kramphub
-Study association Sticky,svsticky.nl,Netherlands,software_house,https://github.com/svsticky
-CLARIN ERIC,clarin.eu,Netherlands,software_house,https://github.com/clarin-eric
-Ontola,ontola.io,Netherlands,software_house,https://github.com/ontola
-UU-Hydro,globalhydrology.nl,Netherlands,software_house,https://github.com/UU-Hydro
-Westerdijk Fungal Biodiversity Institute,wi.knaw.nl,Netherlands,software_house,https://github.com/WesterdijkInstitute
-Happy Horizon Utrecht,experius.nl,Netherlands,software_house,https://github.com/experius
-Open Education API / Open Onderwijs API,oeapi.eu,Netherlands,software_house,https://github.com/open-education-api
-StackState B.V.,stackstate.com,Netherlands,software_house,https://github.com/StackVista
-UU Research Software Lab,cdh.uu.nl,Netherlands,software_house,https://github.com/UUDigitalHumanitieslab
-Colorbleed,colorbleed.nl,Netherlands,software_house,https://github.com/Colorbleed
-Gemeente Utrecht,utrecht.nl,Netherlands,software_house,https://github.com/GemeenteUtrecht
-UU CS Department,cs.uu.nl,Netherlands,software_house,https://github.com/UU-ComputerScience
-Unit4,unit4.github.io,Netherlands,software_house,https://github.com/Unit4
-Objectiv,objectiv.io,Netherlands,software_house,https://github.com/objectiv
-Institute for Marine and Atmospheric research Utrecht,imau.nl,Netherlands,software_house,https://github.com/UU-IMAU
-Mountain Hydrology,mountainhydrology.org,Netherlands,software_house,https://github.com/mountainhydrology
-Doodle3D,doodle3d.com,Netherlands,software_house,https://github.com/Doodle3D
-Platform Linked Data Nederland,pldn.nl,Netherlands,software_house,https://github.com/pldn
-TOMP Workgroup,tomp-wg.org,Netherlands,software_house,https://github.com/TOMP-WG
-Delta10,delta10.nl,Netherlands,software_house,https://github.com/delta10
-ILS Labs,uilots-labs.wp.hum.uu.nl,Netherlands,software_house,https://github.com/UiL-OTS-labs
-PCRaster,pcraster.eu,Netherlands,software_house,https://github.com/pcraster
-Single Cell Discoveries,scdiscoveries.com,Netherlands,software_house,https://github.com/scdiscov
-ITvisors ,itvisors.com,Netherlands,software_house,https://github.com/Itvisors
-UMCU RIBS ,utrecht-bci.nl,Netherlands,software_house,https://github.com/UMCU-RIBS
-Blendle,blendle.com,Netherlands,software_house,https://github.com/blendle
-Sanshinkai Aikido Utrecht,utrecht.sanshinkai.eu,Netherlands,software_house,https://github.com/SanshinkaiAikido
-TrainTool,traintool.com,Netherlands,software_house,https://github.com/traintool
-Frankwatching B.V.,frankwatching.com,Netherlands,software_house,https://github.com/Frankwatching
-RVO,rvo.nl,Netherlands,software_house,https://github.com/rvo-nl
-Medicore,medicore.nl,Netherlands,software_house,https://github.com/MedicoreNL
-"GIS Competence Centre, Ministerie van Economische Zaken",rijksoverheid.nl,Netherlands,software_house,https://github.com/MinELenI
-Het Rooster,hetrooster.nl,Netherlands,software_house,https://github.com/hetrooster
-DXPR,dxpr.com,Netherlands,software_house,https://github.com/dxpr
-U.S.C.K.I. Incognito,uscki.nl,Netherlands,software_house,https://github.com/uscki
-Aknostic,aknostic.com,Netherlands,software_house,https://github.com/aknostic
-SnappCar,snappcar.nl,Netherlands,software_house,https://github.com/SnappCar
-govroam,govroam.nl,Netherlands,software_house,https://github.com/govroam
-code-workshop-kit,code-workshop-kit.com,Netherlands,software_house,https://github.com/code-workshop-kit
-Skyworkz,skyworkz.nl,Netherlands,software_house,https://github.com/skyworkz
-Channext,channext.com,Netherlands,software_house,https://github.com/Channext
-Sendy,sendy.nl,Netherlands,software_house,https://github.com/sendynl
-RobotaLife,robotalife.com,Netherlands,software_house,https://github.com/robotalife
-Touchwonders,touchwonders.com,Netherlands,software_house,https://github.com/Touchwonders
-Sourcelabs B.V.,sourcelabs.nl,Netherlands,software_house,https://github.com/sourcelabs-nl
-HERE Technologies,developer.here.com,Netherlands,software_house,https://github.com/heremaps
-Philips Hue,developers.meethue.com,Netherlands,software_house,https://github.com/PhilipsHue
-Molecular Machine Learning,molecularmachinelearning.com,Netherlands,software_house,https://github.com/molML
-BIASlab,biaslab.org,Netherlands,software_house,https://github.com/biaslab
-AI for Decision Making @TU/e,tue.nl,Netherlands,software_house,https://github.com/ai-for-decision-making-tue
-Mobile Perception Systems Lab at TU/e,tue-mps.org,Netherlands,software_house,https://github.com/tue-mps
-Tech United Eindhoven - @Home team,techunited.nl,Netherlands,software_house,https://github.com/tue-robotics
-Study Association GEWIS,gewis.nl,Netherlands,software_house,https://github.com/GEWIS
-OWOW,owow.io,Netherlands,software_house,https://github.com/owowagency
-Information Systems in the Built Environment,isbe.bwk.tue.nl,Netherlands,software_house,https://github.com/ISBE-TUe
-UKERN,ukern.exploitation.cool,Netherlands,software_house,https://github.com/UKERN-Developers
-Kabisa,kabisa.nl,Netherlands,software_house,https://github.com/kabisa
-Sendcloud,sendcloud.com,Netherlands,software_house,https://github.com/SendCloud
-ISAAC,isaac.nl,Netherlands,software_house,https://github.com/isaaceindhoven
-Dutch Coding Company,dutchcodingcompany.com,Netherlands,software_house,https://github.com/DutchCodingCompany
-Sioux Technologies,sioux.eu,Netherlands,software_house,https://github.com/sioux-technologies
-Prodrive Technologies,prodrive-technologies.com,Netherlands,software_house,https://github.com/ProdriveTechnologies
-ESRG Knights of the Kitchen Table,kotkt.nl,Netherlands,software_house,https://github.com/esrg-knights
-Webador,webador.com,Netherlands,software_house,https://github.com/Webador
-Quad,quad.team,Netherlands,software_house,https://github.com/quad-teams
-Omines Internetbureau,omines.nl,Netherlands,software_house,https://github.com/omines
-Code Yellow B.V.,codeyellow.nl,Netherlands,software_house,https://github.com/CodeYellowBV
-Kumina bv,kumina.nl,Netherlands,software_house,https://github.com/kumina
-BrewPi,brewpi.com,Netherlands,software_house,https://github.com/BrewPi
-ALGO @ TU Eindhoven,algo.win.tue.nl,Netherlands,software_house,https://github.com/tue-alga
-Marello Commerce,marello.com,Netherlands,software_house,https://github.com/marellocommerce
-Studyportals,studyportals.com,Netherlands,software_house,https://github.com/studyportals
-Pipple,pipple.nl,Netherlands,software_house,https://github.com/PippleNL
-We Provide ,iodigital.com,Netherlands,software_house,https://github.com/weprovide
-Mapcreator,mapcreator.io,Netherlands,software_house,https://github.com/MapcreatorIO
-MarketRedesign Scientific B.V.,marketredesign.com,Netherlands,software_house,https://github.com/marketredesign
-Solar Team Eindhoven,solarteameindhoven.nl,Netherlands,software_house,https://github.com/SolarTeamEindhoven
-RapidProM,rapidprom.org,Netherlands,software_house,https://github.com/rapidprom
-Team Pi 6968,teampi.nl,Netherlands,software_house,https://github.com/TeamPi6968
-KMWE,kmwe.com,Netherlands,software_house,https://github.com/KMWE
-Stuurmen Branding Agency,stuur.men,Netherlands,software_house,https://github.com/Stuurmen
-Techonomy,techonomy.nl,Netherlands,software_house,https://github.com/techonomydev
-Nanoscopy for Nanomedicine,n4nlab.eu,Netherlands,software_house,https://github.com/n4nlab
-BMD Studio,bmd.studio,Netherlands,software_house,https://github.com/bmd-studio
-VBTI Masterclasses,vbti.nl,Netherlands,software_house,https://github.com/VBTI-Masterclasses
-Breen Services,breenservices.nl,Netherlands,software_house,https://github.com/Breen-Services
-Studievereniging Thor,thor.edu,Netherlands,software_house,https://github.com/etsvThor
-ShapeReality,shapereality.io,Netherlands,software_house,https://github.com/ShapeReality
-E.S.V. Demos,demos.nl,Netherlands,software_house,https://github.com/esvdemos
-Equipe Zorgbedrijven,equipezorgbedrijven.nl,Netherlands,software_house,https://github.com/equipezorgbedrijven
-Semaku,semaku.com,Netherlands,software_house,https://github.com/Semaku
-SoftwareStartups,softwarestartups.com,Netherlands,software_house,https://github.com/SoftwareStartups
-Digital Excellence,dex.software,Netherlands,software_house,https://github.com/DigitalExcellence
-ESAC Internetcommissie,esac.nl,Netherlands,software_house,https://github.com/esac-ic
-Unfolded,unfolded.nl,Netherlands,software_house,https://github.com/unfolded-digital-agency
-DMWS BV.,dmws.nl,Netherlands,software_house,https://github.com/dmws
-Collecthor BV,collecthor.nl,Netherlands,software_house,https://github.com/collecthor
-Bistroo,bistroo.nl,Netherlands,software_house,https://github.com/bistroo
-AlphaBeats Works B.V.,listenalphabeats.com,Netherlands,software_house,https://github.com/listenalphabeats
-Open Circle Solutions,opencirclesolutions.com,Netherlands,software_house,https://github.com/opencirclesolutions
-Coosto,coosto.com,Netherlands,software_house,https://github.com/coosto
-Finetic,finetic.nl,Netherlands,software_house,https://github.com/finetic
-AMSYSTEMS,atumsystems.nl,Netherlands,software_house,https://github.com/amsystems-3d
-Whyellow,whyellow.nl,Netherlands,software_house,https://github.com/Whyellow
-NEXT.exchange,next.exchange,Netherlands,software_house,https://github.com/NextExchange
-Wolfpack IT,wolfpackit.nl,Netherlands,software_house,https://github.com/wolfpack-it
-On Your Marks,onyourmarks.agency,Netherlands,software_house,https://github.com/onyourmarks-agency
-Volst,volst.studio,Netherlands,software_house,https://github.com/Volst
-SkillsTown,skillstown.com,Netherlands,software_house,https://github.com/SkillsTown
-Astrata Europe B.V.,astrata.eu,Netherlands,software_house,https://github.com/astrata-eu
-Hypar Collective,hyparcollective.nl,Netherlands,software_house,https://github.com/Hypar-Collective
-Rapasso,rapasso.nl,Netherlands,software_house,https://github.com/rapasso
-Wepplin,wepplin.com,Netherlands,software_house,https://github.com/Wepplin
-WHITE Digital Agency ,white.nl,Netherlands,software_house,https://github.com/white-nl
-Vogel's Products,vogels.com,Netherlands,software_house,https://github.com/vogelsproducts
-TU/e Information Systems Group,is.ieis.tue.nl,Netherlands,software_house,https://github.com/TUe-IS
-no.dots,nodots.nl,Netherlands,software_house,https://github.com/no-dots
-The IT Philosopher,philosopher.it,Netherlands,software_house,https://github.com/The-IT-Philosopher
-De Jonge Onderzoekers Eindhoven,djoe.nl,Netherlands,software_house,https://github.com/djoe-nl
-FruitPunch AI,fruitpunch.ai,Netherlands,software_house,https://github.com/fruitpunch-ai
-s.v.i.d. Lucid,lucid.cc,Netherlands,software_house,https://github.com/svidlucid
-BitSensor,bitsensor.io,Netherlands,software_house,https://github.com/bitsensor
-CleverIT,cleverit.nl,Netherlands,software_house,https://github.com/CleverIT
-byFlow B.V.,3dbyflow.com,Netherlands,software_house,https://github.com/byFlow
-Kamsteeg Software,kamsteegsoftware.nl,Netherlands,software_house,https://github.com/kamsteegsoftware
-Qteco B.V.,qteco.nl,Netherlands,software_house,https://github.com/qteco
-Anyday,anyday.agency,Netherlands,software_house,https://github.com/anyday-agency
-Robot Rose,robot-rose.com,Netherlands,software_house,https://github.com/RobotRose
-"Applied Micro Electronics ""AME"" B.V.",ame.nu,Netherlands,software_house,https://github.com/AppliedMicroElectronics
-KIC InnoEnergy SE,innoenergy.com,Netherlands,software_house,https://github.com/KIC-InnoEnergy-SE
-Scenius Software Engineering B.V.,scenius.nl,Netherlands,software_house,https://github.com/scenius-software
-JetBrains,jetbrains.com,Netherlands,software_house,https://github.com/JetBrains
-ArjanCodes,arjancodes.com,Netherlands,software_house,https://github.com/ArjanCodes
-OPNsense,opnsense.org,Netherlands,software_house,https://github.com/opnsense
-sede-x,shell.com,Netherlands,software_house,https://github.com/sede-x
-Royal Ahold Delhaize,aholddelhaize.com,Netherlands,software_house,https://github.com/RoyalAholdDelhaize
-Polars,pola.rs,Netherlands,software_house,https://github.com/pola-rs
-OpenVoiceOS,openvoiceos.org,Netherlands,software_house,https://github.com/OpenVoiceOS
-Framer,framer.com,Netherlands,software_house,https://github.com/framer
-Ultimaker,ultimaker.com,Netherlands,software_house,https://github.com/Ultimaker
-Alliander,alliander.com,Netherlands,software_house,https://github.com/Alliander
-Motion,motion.dev,Netherlands,software_house,https://github.com/motiondivision
-Desert Ant Labs,desertant.com,Netherlands,software_house,https://github.com/Desert-Ant-Labs
-Fox-IT,fox-it.com,Netherlands,software_house,https://github.com/fox-it
-Nebius,nebius.com,Netherlands,software_house,https://github.com/nebius
-stats.fm for Spotify (previously Spotistats),stats.fm,Netherlands,software_house,https://github.com/statsfm
-3D geoinformation research group at TU Delft,3d.bk.tudelft.nl,Netherlands,software_house,https://github.com/tudelft3d
-Stichting Deltares,deltares.nl,Netherlands,software_house,https://github.com/Deltares
-Ministerie van Binnenlandse Zaken en Koninkrijksrelaties,minbzk.nl,Netherlands,software_house,https://github.com/MinBZK
-SU2 code,su2foundation.org,Netherlands,software_house,https://github.com/su2code
-STM32-base project,stm32-base.org,Netherlands,software_house,https://github.com/STM32-base
-CISOfy,cisofy.com,Netherlands,software_house,https://github.com/CISOfy
-frontend.fyi,frontend.fyi,Netherlands,software_house,https://github.com/frontendfyi
-Philips Software,philips.com,Netherlands,software_house,https://github.com/philips-software
-TU Delft,mavlab.tudelft.nl,Netherlands,software_house,https://github.com/tudelft
-Codam,codam.nl,Netherlands,software_house,https://github.com/codam-coding-college
-Fugro,fugro.com,Netherlands,software_house,https://github.com/fugro
-OpenRemote,openremote.io,Netherlands,software_house,https://github.com/openremote
-Tweede golf,tweedegolf.nl,Netherlands,software_house,https://github.com/tweedegolf
-Trifecta Tech Foundation,trifectatech.org,Netherlands,software_house,https://github.com/trifectatechfoundation
-Datalumina,datalumina.com,Netherlands,software_house,https://github.com/datalumina
-The JASP Statistics Project,jasp-stats.org,Netherlands,software_house,https://github.com/jasp-stats
-RIPE NCC,ripe.net,Netherlands,software_house,https://github.com/RIPE-NCC
-Diagnostic Image Analysis Group,diagnijmegen.nl,Netherlands,software_house,https://github.com/DIAGNijmegen
-Baseflow,baseflow.com,Netherlands,software_house,https://github.com/Baseflow
-Apps2Samsung,apps2samsung.com,Netherlands,software_house,https://github.com/Apps2Samsung
-XRPL Labs,xrpl-labs.com,Netherlands,software_house,https://github.com/XRPL-Labs
-Green Web Foundation,thegreenwebfoundation.org,Netherlands,software_house,https://github.com/thegreenwebfoundation
-Power Grid Model,lfenergy.org,Netherlands,software_house,https://github.com/PowerGridModel
-Project Lombok,projectlombok.org,Netherlands,software_house,https://github.com/projectlombok
-Klarluft,klarluft.com,Netherlands,software_house,https://github.com/klarluft
-Yoast,yoast.com,Netherlands,software_house,https://github.com/Yoast
-Nosana,nosana.com,Netherlands,software_house,https://github.com/nosana-ci
-Sapphire,sapphirejs.dev,Netherlands,software_house,https://github.com/sapphiredev
-Polytoria,polytoria.com,Netherlands,software_house,https://github.com/Polytoria
-Calagopus,calagopus.com,Netherlands,software_house,https://github.com/calagopus
-GPT-NL,gpt-nl.nl,Netherlands,software_house,https://github.com/GPT-NL
-Python GUIs,pythonguis.com,Netherlands,software_house,https://github.com/pythonguis
-"Ministerie van Volksgezondheid, Welzijn en Sport",minvws.nl,Netherlands,software_house,https://github.com/minvws
-Dutchcoders,dutchcoders.io,Netherlands,software_house,https://github.com/dutchcoders
-Netherlands Forensic Institute (NFI),forensicinstitute.nl,Netherlands,software_house,https://github.com/NetherlandsForensicInstitute
-I CAN Hack,icanhack.nl,Netherlands,software_house,https://github.com/I-CAN-hack
-PostNL,postnl.nl,Netherlands,software_house,https://github.com/Postnl-Production
-Nedap N.V.,nedap.com,Netherlands,software_house,https://github.com/nedap
-Axoniq,axoniq.io,Netherlands,software_house,https://github.com/AxonIQ
-BUas ADSAI,buas.nl,Netherlands,software_house,https://github.com/BredaUniversityADSAI
-ASML Netherlands B.V.,asml.com,Netherlands,software_house,https://github.com/ASML-Labs
-FieldTrip toolbox,fieldtriptoolbox.org,Netherlands,software_house,https://github.com/fieldtrip
-Global AI Community,globalai.community,Netherlands,software_house,https://github.com/GlobalAICommunity
-LikeC4,likec4.dev,Netherlands,software_house,https://github.com/likec4
-Stryker Mutator,stryker-mutator.io,Netherlands,software_house,https://github.com/stryker-mutator
-Europeana,europeana.eu,Netherlands,software_house,https://github.com/europeana
-Ignite Realtime,igniterealtime.org,Netherlands,software_house,https://github.com/igniterealtime
-UWV,uwv.nl,Netherlands,software_house,https://github.com/nluwv
-Fairphone,fairphone.com,Netherlands,software_house,https://github.com/fairphone
-Wasted Audio,wasted.audio,Netherlands,software_house,https://github.com/Wasted-Audio
-ReactiveBayes,rxinfer.com,Netherlands,software_house,https://github.com/ReactiveBayes
-Tribler,tribler.org,Netherlands,software_house,https://github.com/Tribler
-API Dev Tools,apitools.dev,Netherlands,software_house,https://github.com/APIDevTools
-Traverse Research,traverseresearch.nl,Netherlands,software_house,https://github.com/Traverse-Research
-Process Intelligence Research,pi-research.org,Netherlands,software_house,https://github.com/process-intelligence-research
-Arkane Linux,arkanelinux.org,Netherlands,software_house,https://github.com/arkanelinux
-POLKASCAN,polkascan.org,Netherlands,software_house,https://github.com/polkascan
-Art of WiFi,artofwifi.net,Netherlands,software_house,https://github.com/Art-of-WiFi
-Pronamic,pronamic.eu,Netherlands,software_house,https://github.com/pronamic
-Palindrome Engineering,reflect.money,Netherlands,software_house,https://github.com/palindrome-eng
-Badge.Team,badge.team,Netherlands,software_house,https://github.com/badgeteam
-Maastricht Law & Tech Lab,maastrichtuniversity.nl,Netherlands,software_house,https://github.com/maastrichtlawtech
-GDK Software,gdksoftware.com,Netherlands,software_house,https://github.com/GDKsoftware
-fallow,fallow.tools,Netherlands,software_house,https://github.com/fallow-rs
-Vegan Hacktivists,veganhacktivists.org,Netherlands,software_house,https://github.com/veganhacktivists
-Street Side Software,streetsidesoftware.com,Netherlands,software_house,https://github.com/streetsidesoftware
-TU Delft Intelligent Vehicles,intelligent-vehicles.org,Netherlands,software_house,https://github.com/tudelft-iv
-Ploi,ploi.io,Netherlands,software_house,https://github.com/ploi
-Yivi,yivi.app,Netherlands,software_house,https://github.com/privacybydesign
-Schuberg Philis,schubergphilis.com,Netherlands,software_house,https://github.com/schubergphilis
-channable,channable.com,Netherlands,software_house,https://github.com/channable
-Pqina,pqina.nl,Netherlands,software_house,https://github.com/pqina
-Van Oord,vanoord.com,Netherlands,software_house,https://github.com/VanOord
-Phusion B.V.,phusion.nl,Netherlands,software_house,https://github.com/phusion
-AliasVault,aliasvault.com,Netherlands,software_house,https://github.com/aliasvault
-Blueprint,blueprint.zip,Netherlands,software_house,https://github.com/blueprintframework
-Delft AI Energy Lab,tudelft.nl,Netherlands,software_house,https://github.com/TU-Delft-AI-Energy-Lab
-Terrateam,stategraph.com,Netherlands,software_house,https://github.com/terrateamio
-Hunt & Hackett,huntandhackett.com,Netherlands,software_house,https://github.com/huntandhackett
-Hadrian,hadrian.io,Netherlands,software_house,https://github.com/hadriansecurity
-The Netherlands Red Cross,510.global,Netherlands,software_house,https://github.com/rodekruis
-Mishka Group,mishka.tools,Netherlands,software_house,https://github.com/mishka-group
-Siteboon,siteboon.ai,Netherlands,software_house,https://github.com/siteboon
-Aurora,aurorabuilder.com,Netherlands,software_house,https://github.com/aurorabuilder
-Elektor Labs,elektor-labs.com,Netherlands,software_house,https://github.com/ElektorLabs
-Key Mapper,keymapper.app,Netherlands,software_house,https://github.com/keymapperorg
-TNO,tno.nl,Netherlands,software_house,https://github.com/TNO
-DIVD-NL,divd.nl,Netherlands,software_house,https://github.com/DIVD-NL
-Weaviate Tutorials,weaviate.io,Netherlands,software_house,https://github.com/weaviate-tutorials
-webeet.io,webeet.io,Netherlands,software_house,https://github.com/webeet-io
-Computational Drug Discovery Leiden,cddl.nl,Netherlands,software_house,https://github.com/CDDLeiden
-Workflow Orchestrator,workfloworchestrator.org,Netherlands,software_house,https://github.com/workfloworchestrator
-Brandium Agency,brandium.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/brandium/
-OUME,oumelabs.com,Netherlands,agency,https://digitalagencynetwork.com/agency/oume/
-AND CREATIVE,and-creative.agency,Netherlands,agency,https://digitalagencynetwork.com/agency/and-creative/
-Bastian Lewis,bastianlewis.agency,Netherlands,agency,https://digitalagencynetwork.com/agency/bastian-lewis/
-Invalley,invalley.com,Netherlands,agency,https://digitalagencynetwork.com/agency/invalley/
-WeAreBrain,wearebrain.com,Netherlands,agency,https://digitalagencynetwork.com/agency/wearebrain/
-Socials Matter,socialsmatter.com,Netherlands,agency,https://digitalagencynetwork.com/agency/socials-matter/
-Build in Amsterdam,buildinamsterdam.com,Netherlands,agency,https://digitalagencynetwork.com/agency/build-in-amsterdam/
-Online Klik,onlineklik.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/online-klik/
-Design &amp; Practice,designandpractice.com,Netherlands,agency,https://digitalagencynetwork.com/agency/design-practice/
-Brendly,brendly.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/brendly/
-Headsprung,headsprung.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/headsprung/
-Wrkt Digital,wrkt.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/wrkt-digital/
-Accent Interactive,accentinteractive.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/accent-interactive/
-Higuita,higuita.amsterdam,Netherlands,agency,https://digitalagencynetwork.com/agency/higuita/
-Miyagami,miyagami.com,Netherlands,agency,https://digitalagencynetwork.com/agency/miyagami/
-Gradient,begradient.com,Netherlands,agency,https://digitalagencynetwork.com/agency/gradient/
-Webfluencer,webfluencer.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/webfluencer/
-Bolden,bolden.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/bolden/
-Zacht Studios,zacht.studio,Netherlands,agency,https://digitalagencynetwork.com/agency/zacht-studios/
-Generous.studio,generous.studio,Netherlands,agency,https://digitalagencynetwork.com/agency/generous-studio/
-Dept,deptagency.com,Netherlands,agency,https://digitalagencynetwork.com/agency/dept/
-Dutchy Design,dd.agency,Netherlands,agency,https://digitalagencynetwork.com/agency/dutchy-design/
-Pigworks,pig.works,Netherlands,agency,https://digitalagencynetwork.com/agency/pigworks/
-The Valley,thevalley.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/thevalley/
-This Page Amsterdam,thispage.amsterdam,Netherlands,agency,https://digitalagencynetwork.com/agency/this-page-amsterdam/
-INFO,info.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/info/
-AGCS,agcs.works,Netherlands,agency,https://digitalagencynetwork.com/agency/agcs/
-Balans Social,balanssocial.com,Netherlands,agency,https://digitalagencynetwork.com/agency/balans-social/
-UMFANG,umfang.com,Netherlands,agency,https://digitalagencynetwork.com/agency/umfang/
-Upside,upside.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/upside/
-Danki Digital,danki.com,Netherlands,agency,https://digitalagencynetwork.com/agency/danki-digital/
-FocusReactive,focusreactive.com,Netherlands,agency,https://digitalagencynetwork.com/agency/focusreactive/
-fresk.digital,fresk.digital,Netherlands,agency,https://digitalagencynetwork.com/agency/fresk-digital/
-Under Reality,underreality.com,Netherlands,agency,https://digitalagencynetwork.com/agency/under-reality/
-Profound,profoundprojects.com,Netherlands,agency,https://digitalagencynetwork.com/agency/profound/
-Chase Marketing,chasemarketing.nl,Netherlands,agency,https://digitalagencynetwork.com/agency/chase-marketing/
-Your Next Agency,yournextagency.com,Netherlands,agency,https://digitalagencynetwork.com/agency/your-next-agency/
+name,website,country,city,type,source_url
+DuckDB Foundation,duckdb.org,Netherlands,,software_house,https://github.com/duckdb
+Outflank B.V.,outflank.nl,Netherlands,,software_house,https://github.com/outflanknl
+Leaning Technologies,labs.leaningtech.com,Netherlands,,software_house,https://github.com/leaningtech
+Adyen,adyen.com,Netherlands,,software_house,https://github.com/Adyen
+ING Bank,ing.com,Netherlands,,software_house,https://github.com/ing-bank
+HackYourFuture,hackyourfuture.net,Netherlands,,software_house,https://github.com/HackYourFuture
+Dusk,dusk.network,Netherlands,,software_house,https://github.com/dusk-network
+Picnic,jobs.picnic.app,Netherlands,,software_house,https://github.com/PicnicSupermarket
+SWI-Prolog,swi-prolog.org,Netherlands,,software_house,https://github.com/SWI-Prolog
+TomTom,docs.tomtom.com,Netherlands,,software_house,https://github.com/tomtom-international
+SIPCAPTURE,sipcapture.org,Netherlands,,software_house,https://github.com/sipcapture
+Booking.com,booking.com,Netherlands,,software_house,https://github.com/bookingcom
+Backbase B.V.,backbase.com,Netherlands,,software_house,https://github.com/Backbase
+DuckLabs,ducklabs.com,Netherlands,,software_house,https://github.com/duckdblabs
+NUTS Finance,nuts.finance,Netherlands,,software_house,https://github.com/nutsfinance
+Netherlands eScience Center,esciencecenter.nl,Netherlands,,software_house,https://github.com/NLeSC
+KeeWeb,keeweb.info,Netherlands,,software_house,https://github.com/keeweb
+Ajax.org,ajax.org,Netherlands,,software_house,https://github.com/ajaxorg
+sensity,sensity.ai,Netherlands,,software_house,https://github.com/sensity-ai
+Firely,fire.ly,Netherlands,,software_house,https://github.com/FirelyTeam
+Bird,bird.com,Netherlands,,software_house,https://github.com/messagebird
+Prosus AI,prosus.com,Netherlands,,software_house,https://github.com/ProsusAI
+Digital Container Shipping Association,dcsa.org,Netherlands,,software_house,https://github.com/dcsaorg
+PyLadies Amsterdam,amsterdam.pyladies.com,Netherlands,,software_house,https://github.com/pyladiesams
+Spoticord Music,spoticord.com,Netherlands,,software_house,https://github.com/SpoticordMusic
+Gigapipe - Metrico Department,gigapipe.com,Netherlands,,software_house,https://github.com/metrico
+De Nederlandsche Bank,dnb.nl,Netherlands,,software_house,https://github.com/DeNederlandscheBank
+LibertyGlobal,developer.libertyglobal.com,Netherlands,,software_house,https://github.com/LibertyGlobal
+Medito Foundation,meditofoundation.org,Netherlands,,software_house,https://github.com/meditohq
+AMLAB ,amlab.science.uva.nl,Netherlands,,software_house,https://github.com/AMLab-Amsterdam
+Radical Data,radicaldata.org,Netherlands,,software_house,https://github.com/radical-data
+Poki,developers.poki.com,Netherlands,,software_house,https://github.com/poki
+QUVA Deep Vision Lab,ivi.fnwi.uva.nl,Netherlands,,software_house,https://github.com/QUVA-Lab
+Bynder,bynder.com,Netherlands,,software_house,https://github.com/Bynder
+LTO Network,ltonetwork.com,Netherlands,,software_house,https://github.com/ltonetwork
+ABN AMRO,developer.abnamro.com,Netherlands,,software_house,https://github.com/abnamro
+Eep Talstra Centre for Bible and Computer,etcbc.nl,Netherlands,,software_house,https://github.com/ETCBC
+Software and Sustainability Group - VU Amsterdam,s2group.cs.vu.nl,Netherlands,,software_house,https://github.com/S2-group
+Xomnia,xomnia.com,Netherlands,,software_house,https://github.com/XomniaAI
+Ironhack,ironhack.com,Netherlands,,software_house,https://github.com/ironhack
+Computational Linguistics and & Text Mining Lab,cltl.nl,Netherlands,,software_house,https://github.com/cltl
+instruqt,instruqt.com,Netherlands,,software_house,https://github.com/instruqt
+larq,larq.dev,Netherlands,,software_house,https://github.com/larq
+NAP Framework,nap-framework.tech,Netherlands,,software_house,https://github.com/napframework
+Studocu,studocu.com,Netherlands,,software_house,https://github.com/StuDocu
+This is not Rocket Science,thisisnotrocketscience.nl,Netherlands,,software_house,https://github.com/ThisIsNotRocketScience
+KPN,kpn.com,Netherlands,,software_house,https://github.com/kpn
+Amsterdam Science Park Study Group,scienceparkstudygroup.info,Netherlands,,software_house,https://github.com/ScienceParkStudyGroup
+GÉANT,geant.org,Netherlands,,software_house,https://github.com/GEANT
+EventSauce,eventsauce.io,Netherlands,,software_house,https://github.com/EventSaucePHP
+European Medicines Agency,ema.europa.eu,Netherlands,,software_house,https://github.com/EuropeanMedicinesAgency
+Shell Recharge Solutions EU,shellrecharge.com,Netherlands,,software_house,https://github.com/ShellRechargeSolutionsEU
+qxip,qxip.net,Netherlands,,software_house,https://github.com/QXIP
+Virtuagym,virtuagym.com,Netherlands,,software_house,https://github.com/virtuagym
+EGI Federation,egi.eu,Netherlands,,software_house,https://github.com/EGI-Federation
+Coolblue Development,aboutcoolblue.com,Netherlands,,software_house,https://github.com/coolblue-development
+Creative Media and Game Technologies,cmgt.hr.nl,Netherlands,,software_house,https://github.com/HR-CMGT
+Hogeschool Rotterdam,hogeschoolrotterdam.nl,Netherlands,,software_house,https://github.com/hogeschool
+Cardano,cardano.com,Netherlands,,software_house,https://github.com/cardano
+The Ocean Cleanup,theoceancleanup.com,Netherlands,,software_house,https://github.com/TheOceanCleanupAlgorithms
+Openprovider,openprovider.com,Netherlands,,software_house,https://github.com/openprovider
+Simply Deliver B.V.,simplydeliver.com,Netherlands,,software_house,https://github.com/simplydeliver
+Harborn digital,harborn.com,Netherlands,,software_house,https://github.com/Harborn-digital
+Coolblue,coolblue.nl,Netherlands,,software_house,https://github.com/coolblue
+Floorplanner,floorplanner.com,Netherlands,,software_house,https://github.com/floorplanner
+QualityQuick,qquick.org,Netherlands,,software_house,https://github.com/QQuick
+The Yuki Company B.V.,yukisoftware.com,Netherlands,,software_house,https://github.com/The-Yuki-Company
+Metrological,metrological.com,Netherlands,,software_house,https://github.com/Metrological
+WeAreReasonablePeople ,wearereasonablepeople.com,Netherlands,,software_house,https://github.com/wearereasonablepeople
+Digital Business Solutions,portofrotterdam.com,Netherlands,,software_house,https://github.com/RotterdamLogisticsLab
+Motion10,motion10.com,Netherlands,,software_house,https://github.com/Motion10
+Matrix Master,info@matrixmaster.info,Netherlands,,software_house,https://github.com/MatrixMasterProgram
+Crownstone,crownstone.rocks,Netherlands,,software_house,https://github.com/crownstone
+2525 Ventures B.V.,litebit.eu,Netherlands,,software_house,https://github.com/2525VenturesBV
+Dutch & Dutch,dutchdutch.com,Netherlands,,software_house,https://github.com/dutchanddutch
+Erasmus MC,erasmusmc.nl,Netherlands,,software_house,https://github.com/genid
+V17 Development,v17.dev,Netherlands,,software_house,https://github.com/v17development
+Bondify BV,bondify.com,Netherlands,,software_house,https://github.com/bondifybv
+VI Company,vicompany.nl,Netherlands,,software_house,https://github.com/vicompany
+Jedlix,jedlix.com,Netherlands,,software_house,https://github.com/jedlix
+eXPerienced Bytes,xpbytes.com,Netherlands,,software_house,https://github.com/XPBytes
+Stager,stager.co,Netherlands,,software_house,https://github.com/Stager-Software
+Weave,weave.nl,Netherlands,,software_house,https://github.com/weavedev
+V2_Lab,v2.nl,Netherlands,,software_house,https://github.com/v2lab
+Beequip,beequip.com,Netherlands,,software_house,https://github.com/BEEQUIP
+Alpha.One,alpha.one,Netherlands,,software_house,https://github.com/AlphaDotOne
+Crewlinker,crewlinker.com,Netherlands,,software_house,https://github.com/crewlinker
+Sense Observation Systems,sense-health.com,Netherlands,,software_house,https://github.com/senseobservationsystems
+Econometric Institute,eur.nl,Netherlands,,software_house,https://github.com/EconometricInstitute
+FOTOMAT,fotomat.app,Netherlands,,software_house,https://github.com/viewbook
+Data Science Workshops,datascienceworkshops.com,Netherlands,,software_house,https://github.com/datascienceworkshops
+Count & Cooper,countcooper.nl,Netherlands,,software_house,https://github.com/countandcooper
+blauwfruit,blauwfruit.nl,Netherlands,,software_house,https://github.com/blauwfruit
+Pieter Pot,pieter-pot.nl,Netherlands,,software_house,https://github.com/pieter-pot
+Initworks,initworks.com,Netherlands,,software_house,https://github.com/Initworks
+Maatwerk Online,maatwerkonline.nl,Netherlands,,software_house,https://github.com/maatwerkonline
+Distributed Organisms B.V.,gitlab.almende.org,Netherlands,,software_house,https://github.com/dobots
+Vurig,vurig.nl,Netherlands,,software_house,https://github.com/vurig
+ASReview,asreview.ai,Netherlands,,software_house,https://github.com/asreview
+DHL eCommerce,dhlecommerce.nl,Netherlands,,software_house,https://github.com/dhlparcel
+kramphub.com,kramphub.com,Netherlands,,software_house,https://github.com/kramphub
+Study association Sticky,svsticky.nl,Netherlands,,software_house,https://github.com/svsticky
+CLARIN ERIC,clarin.eu,Netherlands,,software_house,https://github.com/clarin-eric
+Ontola,ontola.io,Netherlands,,software_house,https://github.com/ontola
+UU-Hydro,globalhydrology.nl,Netherlands,,software_house,https://github.com/UU-Hydro
+Westerdijk Fungal Biodiversity Institute,wi.knaw.nl,Netherlands,,software_house,https://github.com/WesterdijkInstitute
+Happy Horizon Utrecht,experius.nl,Netherlands,,software_house,https://github.com/experius
+Open Education API / Open Onderwijs API,oeapi.eu,Netherlands,,software_house,https://github.com/open-education-api
+StackState B.V.,stackstate.com,Netherlands,,software_house,https://github.com/StackVista
+UU Research Software Lab,cdh.uu.nl,Netherlands,,software_house,https://github.com/UUDigitalHumanitieslab
+Colorbleed,colorbleed.nl,Netherlands,,software_house,https://github.com/Colorbleed
+Gemeente Utrecht,utrecht.nl,Netherlands,,software_house,https://github.com/GemeenteUtrecht
+UU CS Department,cs.uu.nl,Netherlands,,software_house,https://github.com/UU-ComputerScience
+Unit4,unit4.github.io,Netherlands,,software_house,https://github.com/Unit4
+Objectiv,objectiv.io,Netherlands,,software_house,https://github.com/objectiv
+Institute for Marine and Atmospheric research Utrecht,imau.nl,Netherlands,,software_house,https://github.com/UU-IMAU
+Mountain Hydrology,mountainhydrology.org,Netherlands,,software_house,https://github.com/mountainhydrology
+Doodle3D,doodle3d.com,Netherlands,,software_house,https://github.com/Doodle3D
+Platform Linked Data Nederland,pldn.nl,Netherlands,,software_house,https://github.com/pldn
+TOMP Workgroup,tomp-wg.org,Netherlands,,software_house,https://github.com/TOMP-WG
+Delta10,delta10.nl,Netherlands,,software_house,https://github.com/delta10
+ILS Labs,uilots-labs.wp.hum.uu.nl,Netherlands,,software_house,https://github.com/UiL-OTS-labs
+PCRaster,pcraster.eu,Netherlands,,software_house,https://github.com/pcraster
+Single Cell Discoveries,scdiscoveries.com,Netherlands,,software_house,https://github.com/scdiscov
+ITvisors ,itvisors.com,Netherlands,,software_house,https://github.com/Itvisors
+UMCU RIBS ,utrecht-bci.nl,Netherlands,,software_house,https://github.com/UMCU-RIBS
+Blendle,blendle.com,Netherlands,,software_house,https://github.com/blendle
+Sanshinkai Aikido Utrecht,utrecht.sanshinkai.eu,Netherlands,,software_house,https://github.com/SanshinkaiAikido
+TrainTool,traintool.com,Netherlands,,software_house,https://github.com/traintool
+Frankwatching B.V.,frankwatching.com,Netherlands,,software_house,https://github.com/Frankwatching
+RVO,rvo.nl,Netherlands,,software_house,https://github.com/rvo-nl
+Medicore,medicore.nl,Netherlands,,software_house,https://github.com/MedicoreNL
+"GIS Competence Centre, Ministerie van Economische Zaken",rijksoverheid.nl,Netherlands,,software_house,https://github.com/MinELenI
+Het Rooster,hetrooster.nl,Netherlands,,software_house,https://github.com/hetrooster
+DXPR,dxpr.com,Netherlands,,software_house,https://github.com/dxpr
+U.S.C.K.I. Incognito,uscki.nl,Netherlands,,software_house,https://github.com/uscki
+Aknostic,aknostic.com,Netherlands,,software_house,https://github.com/aknostic
+SnappCar,snappcar.nl,Netherlands,,software_house,https://github.com/SnappCar
+code-workshop-kit,code-workshop-kit.com,Netherlands,,software_house,https://github.com/code-workshop-kit
+Channext,channext.com,Netherlands,,software_house,https://github.com/Channext
+Sendy,sendy.nl,Netherlands,,software_house,https://github.com/sendynl
+RobotaLife,robotalife.com,Netherlands,,software_house,https://github.com/robotalife
+Touchwonders,touchwonders.com,Netherlands,,software_house,https://github.com/Touchwonders
+HERE Technologies,developer.here.com,Netherlands,,software_house,https://github.com/heremaps
+Philips Hue,developers.meethue.com,Netherlands,,software_house,https://github.com/PhilipsHue
+Molecular Machine Learning,molecularmachinelearning.com,Netherlands,,software_house,https://github.com/molML
+AI for Decision Making @TU/e,tue.nl,Netherlands,,software_house,https://github.com/ai-for-decision-making-tue
+Mobile Perception Systems Lab at TU/e,tue-mps.org,Netherlands,,software_house,https://github.com/tue-mps
+Study Association GEWIS,gewis.nl,Netherlands,,software_house,https://github.com/GEWIS
+UKERN,ukern.exploitation.cool,Netherlands,,software_house,https://github.com/UKERN-Developers
+Kabisa,kabisa.nl,Netherlands,,software_house,https://github.com/kabisa
+ISAAC,isaac.nl,Netherlands,,software_house,https://github.com/isaaceindhoven
+BrewPi,brewpi.com,Netherlands,,software_house,https://github.com/BrewPi
+ALGO @ TU Eindhoven,algo.win.tue.nl,Netherlands,,software_house,https://github.com/tue-alga
+Marello Commerce,marello.com,Netherlands,,software_house,https://github.com/marellocommerce
+Studyportals,studyportals.com,Netherlands,,software_house,https://github.com/studyportals
+MarketRedesign Scientific B.V.,marketredesign.com,Netherlands,,software_house,https://github.com/marketredesign
+Solar Team Eindhoven,solarteameindhoven.nl,Netherlands,,software_house,https://github.com/SolarTeamEindhoven
+RapidProM,rapidprom.org,Netherlands,,software_house,https://github.com/rapidprom
+KMWE,kmwe.com,Netherlands,,software_house,https://github.com/KMWE
+Nanoscopy for Nanomedicine,n4nlab.eu,Netherlands,,software_house,https://github.com/n4nlab
+BMD Studio,bmd.studio,Netherlands,,software_house,https://github.com/bmd-studio
+E.S.V. Demos,demos.nl,Netherlands,,software_house,https://github.com/esvdemos
+Digital Excellence,dex.software,Netherlands,,software_house,https://github.com/DigitalExcellence
+DMWS BV.,dmws.nl,Netherlands,,software_house,https://github.com/dmws
+Bistroo,bistroo.nl,Netherlands,,software_house,https://github.com/bistroo
+AlphaBeats Works B.V.,listenalphabeats.com,Netherlands,,software_house,https://github.com/listenalphabeats
+Open Circle Solutions,opencirclesolutions.com,Netherlands,,software_house,https://github.com/opencirclesolutions
+AMSYSTEMS,atumsystems.nl,Netherlands,,software_house,https://github.com/amsystems-3d
+Whyellow,whyellow.nl,Netherlands,,software_house,https://github.com/Whyellow
+NEXT.exchange,next.exchange,Netherlands,,software_house,https://github.com/NextExchange
+Volst,volst.studio,Netherlands,,software_house,https://github.com/Volst
+Astrata Europe B.V.,astrata.eu,Netherlands,,software_house,https://github.com/astrata-eu
+Hypar Collective,hyparcollective.nl,Netherlands,,software_house,https://github.com/Hypar-Collective
+Wepplin,wepplin.com,Netherlands,,software_house,https://github.com/Wepplin
+WHITE Digital Agency ,white.nl,Netherlands,,software_house,https://github.com/white-nl
+Vogel's Products,vogels.com,Netherlands,,software_house,https://github.com/vogelsproducts
+TU/e Information Systems Group,is.ieis.tue.nl,Netherlands,,software_house,https://github.com/TUe-IS
+The IT Philosopher,philosopher.it,Netherlands,,software_house,https://github.com/The-IT-Philosopher
+De Jonge Onderzoekers Eindhoven,djoe.nl,Netherlands,,software_house,https://github.com/djoe-nl
+BitSensor,bitsensor.io,Netherlands,,software_house,https://github.com/bitsensor
+byFlow B.V.,3dbyflow.com,Netherlands,,software_house,https://github.com/byFlow
+Robot Rose,robot-rose.com,Netherlands,,software_house,https://github.com/RobotRose
+"Applied Micro Electronics ""AME"" B.V.",ame.nu,Netherlands,,software_house,https://github.com/AppliedMicroElectronics
+JetBrains,jetbrains.com,Netherlands,,software_house,https://github.com/JetBrains
+ArjanCodes,arjancodes.com,Netherlands,,software_house,https://github.com/ArjanCodes
+sede-x,shell.com,Netherlands,,software_house,https://github.com/sede-x
+Royal Ahold Delhaize,aholddelhaize.com,Netherlands,,software_house,https://github.com/RoyalAholdDelhaize
+Polars,pola.rs,Netherlands,,software_house,https://github.com/pola-rs
+Ultimaker,ultimaker.com,Netherlands,,software_house,https://github.com/Ultimaker
+Alliander,alliander.com,Netherlands,,software_house,https://github.com/Alliander
+Motion,motion.dev,Netherlands,,software_house,https://github.com/motiondivision
+Fox-IT,fox-it.com,Netherlands,,software_house,https://github.com/fox-it
+Nebius,nebius.com,Netherlands,,software_house,https://github.com/nebius
+stats.fm for Spotify (previously Spotistats),stats.fm,Netherlands,,software_house,https://github.com/statsfm
+3D geoinformation research group at TU Delft,3d.bk.tudelft.nl,Netherlands,,software_house,https://github.com/tudelft3d
+Ministerie van Binnenlandse Zaken en Koninkrijksrelaties,minbzk.nl,Netherlands,,software_house,https://github.com/MinBZK
+STM32-base project,stm32-base.org,Netherlands,,software_house,https://github.com/STM32-base
+Philips Software,philips.com,Netherlands,,software_house,https://github.com/philips-software
+TU Delft,mavlab.tudelft.nl,Netherlands,,software_house,https://github.com/tudelft
+Codam,codam.nl,Netherlands,,software_house,https://github.com/codam-coding-college
+Fugro,fugro.com,Netherlands,,software_house,https://github.com/fugro
+OpenRemote,openremote.io,Netherlands,,software_house,https://github.com/openremote
+Datalumina,datalumina.com,Netherlands,,software_house,https://github.com/datalumina
+The JASP Statistics Project,jasp-stats.org,Netherlands,,software_house,https://github.com/jasp-stats
+RIPE NCC,ripe.net,Netherlands,,software_house,https://github.com/RIPE-NCC
+Diagnostic Image Analysis Group,diagnijmegen.nl,Netherlands,,software_house,https://github.com/DIAGNijmegen
+Apps2Samsung,apps2samsung.com,Netherlands,,software_house,https://github.com/Apps2Samsung
+XRPL Labs,xrpl-labs.com,Netherlands,,software_house,https://github.com/XRPL-Labs
+Green Web Foundation,thegreenwebfoundation.org,Netherlands,,software_house,https://github.com/thegreenwebfoundation
+Project Lombok,projectlombok.org,Netherlands,,software_house,https://github.com/projectlombok
+Nosana,nosana.com,Netherlands,,software_house,https://github.com/nosana-ci
+Polytoria,polytoria.com,Netherlands,,software_house,https://github.com/Polytoria
+GPT-NL,gpt-nl.nl,Netherlands,,software_house,https://github.com/GPT-NL
+"Ministerie van Volksgezondheid, Welzijn en Sport",minvws.nl,Netherlands,,software_house,https://github.com/minvws
+Dutchcoders,dutchcoders.io,Netherlands,,software_house,https://github.com/dutchcoders
+Netherlands Forensic Institute (NFI),forensicinstitute.nl,Netherlands,,software_house,https://github.com/NetherlandsForensicInstitute
+PostNL,postnl.nl,Netherlands,,software_house,https://github.com/Postnl-Production
+Nedap N.V.,nedap.com,Netherlands,,software_house,https://github.com/nedap
+BUas ADSAI,buas.nl,Netherlands,,software_house,https://github.com/BredaUniversityADSAI
+ASML Netherlands B.V.,asml.com,Netherlands,,software_house,https://github.com/ASML-Labs
+LikeC4,likec4.dev,Netherlands,,software_house,https://github.com/likec4
+Stryker Mutator,stryker-mutator.io,Netherlands,,software_house,https://github.com/stryker-mutator
+Europeana,europeana.eu,Netherlands,,software_house,https://github.com/europeana
+Ignite Realtime,igniterealtime.org,Netherlands,,software_house,https://github.com/igniterealtime
+UWV,uwv.nl,Netherlands,,software_house,https://github.com/nluwv
+Fairphone,fairphone.com,Netherlands,,software_house,https://github.com/fairphone
+Wasted Audio,wasted.audio,Netherlands,,software_house,https://github.com/Wasted-Audio
+ReactiveBayes,rxinfer.com,Netherlands,,software_house,https://github.com/ReactiveBayes
+Tribler,tribler.org,Netherlands,,software_house,https://github.com/Tribler
+API Dev Tools,apitools.dev,Netherlands,,software_house,https://github.com/APIDevTools
+Traverse Research,traverseresearch.nl,Netherlands,,software_house,https://github.com/Traverse-Research
+POLKASCAN,polkascan.org,Netherlands,,software_house,https://github.com/polkascan
+Pronamic,pronamic.eu,Netherlands,,software_house,https://github.com/pronamic
+Palindrome Engineering,reflect.money,Netherlands,,software_house,https://github.com/palindrome-eng
+Street Side Software,streetsidesoftware.com,Netherlands,,software_house,https://github.com/streetsidesoftware
+TU Delft Intelligent Vehicles,intelligent-vehicles.org,Netherlands,,software_house,https://github.com/tudelft-iv
+Ploi,ploi.io,Netherlands,,software_house,https://github.com/ploi
+Schuberg Philis,schubergphilis.com,Netherlands,,software_house,https://github.com/schubergphilis
+channable,channable.com,Netherlands,,software_house,https://github.com/channable
+Pqina,pqina.nl,Netherlands,,software_house,https://github.com/pqina
+Van Oord,vanoord.com,Netherlands,,software_house,https://github.com/VanOord
+Blueprint,blueprint.zip,Netherlands,,software_house,https://github.com/blueprintframework
+Delft AI Energy Lab,tudelft.nl,Netherlands,,software_house,https://github.com/TU-Delft-AI-Energy-Lab
+Terrateam,stategraph.com,Netherlands,,software_house,https://github.com/terrateamio
+Hadrian,hadrian.io,Netherlands,,software_house,https://github.com/hadriansecurity
+Mishka Group,mishka.tools,Netherlands,,software_house,https://github.com/mishka-group
+Siteboon,siteboon.ai,Netherlands,,software_house,https://github.com/siteboon
+Aurora,aurorabuilder.com,Netherlands,,software_house,https://github.com/aurorabuilder
+Elektor Labs,elektor-labs.com,Netherlands,,software_house,https://github.com/ElektorLabs
+Weaviate Tutorials,weaviate.io,Netherlands,,software_house,https://github.com/weaviate-tutorials
+webeet.io,webeet.io,Netherlands,,software_house,https://github.com/webeet-io
+Computational Drug Discovery Leiden,cddl.nl,Netherlands,,software_house,https://github.com/CDDLeiden
+OPENRNDR,openrndr.org,Netherlands,,software_house,https://github.com/openrndr
+Enablon,enablon.com,Netherlands,,software_house,https://github.com/eVisionSoftware
+Resolume,resolume.com,Netherlands,,software_house,https://github.com/resolume
+KBNLresearch account.,kb.nl,Netherlands,,software_house,https://github.com/KBNLresearch
+Centraal Bureau voor de Statistiek,cbs.nl,Netherlands,,software_house,https://github.com/statistiekcbs
+Typotheque,typotheque.com,Netherlands,,software_house,https://github.com/typotheque
+ICTU,ictu.nl,Netherlands,,software_house,https://github.com/ICTU
+WIGO4IT,wigo4it.nl,Netherlands,,software_house,https://github.com/wigo4it
+BeDataDriven,bedatadriven.com,Netherlands,,software_house,https://github.com/bedatadriven
+SSC-ICT Innovatie,ssc-ict.nl,Netherlands,,software_house,https://github.com/SSC-ICT-Innovatie
+"Koninklijke Academie van Beeldende Kunsten, Den Haag",kabk.nl,Netherlands,,software_house,https://github.com/kabk
+Municipality of the Hague,denhaag.nl,Netherlands,,software_house,https://github.com/Gemeente-DenHaag
+Data.overheid.nl,data.overheid.nl,Netherlands,,software_house,https://github.com/dataoverheid
+Nationaal Archief,nationaalarchief.nl,Netherlands,,software_house,https://github.com/NationaalArchief
+Formelio,formelio.nl,Netherlands,,software_house,https://github.com/formelio
+Solutions Design bv,sd.nl,Netherlands,,software_house,https://github.com/SolutionsDesign
+RNDR,rndr.studio,Netherlands,,software_house,https://github.com/RNDRnl
+Fenêtre online solutions,fenetre.nl,Netherlands,,software_house,https://github.com/Fenetre
+S2E Software Systems B.V.,s2e-systems.com,Netherlands,,software_house,https://github.com/s2e-systems
+Ldesign Media,ldesignmedia.nl,Netherlands,,software_house,https://github.com/LdesignMedia
+Deerns,deerns.sharepoint.com,Netherlands,,software_house,https://github.com/deerns
+Eyra,eyra.co,Netherlands,,software_house,https://github.com/eyra
+Solar Monkey,solarmonkey.nl,Netherlands,,software_house,https://github.com/solarmonkey
+New Designers,newdesigners.agency,Netherlands,,software_house,https://github.com/newdesigners
+Digidentity,digidentity.eu,Netherlands,,software_house,https://github.com/digidentity
+Bliksem Labs,bliksemlabs.org,Netherlands,,software_house,https://github.com/bliksemlabs
+The AI Games,theaigames.com,Netherlands,,software_house,https://github.com/theaigames
+Jongens van Techniek,jongensvantechniek.nl,Netherlands,,software_house,https://github.com/jongensvantechniek
+noodlewerk,noodlewerk.com,Netherlands,,software_house,https://github.com/noodlewerk
+Ponea Health Ltd,ponea.com,Netherlands,,software_house,https://github.com/poneahealthltd
+Husense,husense.io,Netherlands,,software_house,https://github.com/husense-nl
+GetSocial,getsocial.im,Netherlands,,software_house,https://github.com/getsocial-im
+Q42 - Philips Hue,q42.nl,Netherlands,,software_house,https://github.com/Q42Philips
+DIVD fund,divd.fund,Netherlands,,software_house,https://github.com/divd-fund
+ASRR Technologies,asrr.nl,Netherlands,,software_house,https://github.com/ASRRtechnologies
+"OlinData, a HeleCloud company",olindata.com,Netherlands,,software_house,https://github.com/olindata
+Blue10,blue10.com,Netherlands,,software_house,https://github.com/blue-10
+gracious,gracious.nl,Netherlands,,software_house,https://github.com/graciousagency
+Tygron Platform,tygron.com,Netherlands,,software_house,https://github.com/Tygron
+Mass-Driver,mass-driver.com,Netherlands,,software_house,https://github.com/mass-driver
+Leiden Learning and Innovation Centre,leidenlearninginnovation.org,Netherlands,,software_house,https://github.com/lu-llinc
+H5mag,h5mag.com,Netherlands,,software_house,https://github.com/h5mag
+Studievereniging voor IT & Design,svsim.nl,Netherlands,,software_house,https://github.com/StudieverenigingSIM
+heatcrypto,heatwallet.com,Netherlands,,software_house,https://github.com/heatcrypto
+Schuttelaar & Partners,schuttelaar-partners.com,Netherlands,,software_house,https://github.com/schuttelaar
+De Haagse Hogeschool - Semester SE-2,hhs.nl,Netherlands,,software_house,https://github.com/hhs-se-semester-2-onderwijs
+Firi Games,firigames.com,Netherlands,,software_house,https://github.com/firi
+Your Porter App,yourporter.com,Netherlands,,software_house,https://github.com/YourPorterApp
+Blisterpartner,blisterpartner.nl,Netherlands,,software_house,https://github.com/blisterpartner
+Verve,verveagency.com,Netherlands,,software_house,https://github.com/vruchtvlees
+Sdu,sdu.nl,Netherlands,,software_house,https://github.com/SDUUitgevers
+I-Finance Services,i-financeservices.nl,Netherlands,,software_house,https://github.com/I-Finance
+Finturi,finturi.com,Netherlands,,software_house,https://github.com/Finturi
+oneacre.online,oneacre.online,Netherlands,,software_house,https://github.com/oneacre
+HarryOnline,harryonline.net,Netherlands,,software_house,https://github.com/harryonline
+ANGI studio,angistudio.com,Netherlands,,software_house,https://github.com/ANGIstudio
+International Blockchain Reserve,ibrb.org,Netherlands,,software_house,https://github.com/ibrb
+OWNR,ownr.fm,Netherlands,,software_house,https://github.com/OWNR
+Macroscoop BV,macroscoop.nl,Netherlands,,software_house,https://github.com/macroscoop
+KING,kinggemeenten.nl,Netherlands,,software_house,https://github.com/KINGgemeenten
+Knurl Lab,knurl-lab.in,Netherlands,,software_house,https://github.com/Knurllab
+Energy Bazaar,energybazaar.org,Netherlands,,software_house,https://github.com/EnergyBazaar
+Scape Foundation,scape.foundation,Netherlands,,software_house,https://github.com/scape-foundation
+CollabSoft,collabsoft.net,Netherlands,,software_house,https://github.com/collabsoft-net
+Reevoke,reevoke.com,Netherlands,,software_house,https://github.com/reevoke
+de idee,deidee.nl,Netherlands,,software_house,https://github.com/deidee
+NL-ix,nl-ix.net,Netherlands,,software_house,https://github.com/NL-ix
+Mainblades Inspections B.V.,mainblades.com,Netherlands,,software_house,https://github.com/mainblades
+Chapter8,chapter8.com,Netherlands,,software_house,https://github.com/chptr8
+Sharewire,sharewire.net,Netherlands,,software_house,https://github.com/sharewire
+SOO Media,soomedia.nl,Netherlands,,software_house,https://github.com/SooMedia
+Deplect,deplect.com,Netherlands,,software_house,https://github.com/deplect
+Proteon,proteon.com,Netherlands,,software_house,https://github.com/Proteon
+Tilted,tltd.nl,Netherlands,,software_house,https://github.com/tltd
+The Code Connectors,thecodeconnectors.nl,Netherlands,,software_house,https://github.com/thecodeconnectors
+Talksome,talksome.com,Netherlands,,software_house,https://github.com/Talksome
+Delighters,delighters.io,Netherlands,,software_house,https://github.com/delightersio
+QuantApex,quantapex.com,Netherlands,,software_house,https://github.com/QuantApex
+Haagse Makers,haagsemakers.nl,Netherlands,,software_house,https://github.com/haagsemakers
+Indigo Webstudio,indigowebstudio.nl,Netherlands,,software_house,https://github.com/indigoweb
+VitaChain Foundation,vitachain.org,Netherlands,,software_house,https://github.com/vitachain
+Agga Technologies,agga.capital,Netherlands,,software_house,https://github.com/agga-tech
+elgentos commerce & configurators,elgentos.nl,Netherlands,,software_house,https://github.com/elgentos
+Warpnet B.V.,warpnet.nl,Netherlands,,software_house,https://github.com/warpnet
+Really Simple Plugins,really-simple-plugins.com,Netherlands,,software_house,https://github.com/Really-Simple-Plugins
+Geodienst,rug.nl,Netherlands,,software_house,https://github.com/geodienst
+Cogsci.nl,cogsci.nl,Netherlands,,software_house,https://github.com/open-cogsci
+Defacto,defacto.nl,Netherlands,,software_house,https://github.com/DefactoSoftware
+Collab,collab.nl,Netherlands,,software_house,https://github.com/collab-project
+VoIPGRID,voipgrid.nl,Netherlands,,software_house,https://github.com/VoIPGRID
+Simplicate Software,simplicate.nl,Netherlands,,software_house,https://github.com/simplicate-software
+Doxis AI.dp,klippa.com,Netherlands,,software_house,https://github.com/klippa-app
+OSSO B.V.,osso.nl,Netherlands,,software_house,https://github.com/ossobv
+New Nexus AI Solutions,newnexus.nl,Netherlands,,software_house,https://github.com/Munker-NL
+Software Engineering and Architecture Group,cs.rug.nl,Netherlands,,software_house,https://github.com/search-rug
+Atos DPM EDA,eviden.com,Netherlands,,software_house,https://github.com/NL-GRN-EDA
+Rapide Software,rapide.software,Netherlands,,software_house,https://github.com/rapideinternet
+Falcon Media,falconmedia.nl,Netherlands,,software_house,https://github.com/falconmedia
+kostergroup,koster-group.nl,Netherlands,,software_house,https://github.com/kostergroup
+Provincie Groningen,provinciegroningen.nl,Netherlands,,software_house,https://github.com/ProvincieGroningen
+Payt,paytsoftware.com,Netherlands,,software_house,https://github.com/payt
+drugis.org - drug information systems,drugis.org,Netherlands,,software_house,https://github.com/drugis
+Dugdale Research Group,hannahdugdale.wordpress.com,Netherlands,,software_house,https://github.com/DugdaleResearchGroup
+Atos DPM EDA MDV,atos.net,Netherlands,,software_house,https://github.com/NL-GRN-MDV
+Belsimpel.nl B.V.,belsimpel.nl,Netherlands,,software_house,https://github.com/belsimpel
+OptiWise Technologies B.V.,optiwise.nl,Netherlands,,software_house,https://github.com/optiwise
+Bencom Group B.V.,bencom.nl,Netherlands,,software_house,https://github.com/BencomGroupBV
+AquiveMedia,aquivemedia.nl,Netherlands,,software_house,https://github.com/AquiveMedia
+xCore,xcore.nl,Netherlands,,software_house,https://github.com/dealer4dealer
+Maakplek Groningen,maakplek.nl,Netherlands,,software_house,https://github.com/maakplek
+Indietopia,indietopia.org,Netherlands,,software_house,https://github.com/Indietopia
+Webmethod,webmethod.nl,Netherlands,,software_house,https://github.com/webmethod
+NIO Communicatie,niocommunicatie.nl,Netherlands,,software_house,https://github.com/NIOLAB
+S.V. RealTime,sv-realtime.nl,Netherlands,,software_house,https://github.com/svrealtime
+Code050 BV,code050.nl,Netherlands,,software_house,https://github.com/code050
+Paylogic,careers.seetickets.com,Netherlands,,software_house,https://github.com/paylogic
+Concept7,concept7.nl,Netherlands,,software_house,https://github.com/concept7
+exomas₂,exomas.io,Netherlands,,software_house,https://github.com/exomas
+Horus View and Explore,horus.nu,Netherlands,,software_house,https://github.com/horus-view-and-explore
+EV Biotech BV,evbio.tech,Netherlands,,software_house,https://github.com/EVBiotechBV
+Global Health Hub Groningen,umcgresearch.org,Netherlands,,software_house,https://github.com/UMCG-Global-Health
+Alexion Software,alexion.nl,Netherlands,,software_house,https://github.com/AlexionSoftware
+Practical Astronomy Crew,astro.rug.nl,Netherlands,,software_house,https://github.com/PracticalAstronomyCrew
+Voys B.V.,voys.nl,Netherlands,,software_house,https://github.com/voys
+De Jonge Onderzoekers Groningen,djog.nl,Netherlands,,software_house,https://github.com/djog
+SmartDelta,smartdelta.nl,Netherlands,,software_house,https://github.com/SmartDelta
+PayPro,paypro.nl,Netherlands,,software_house,https://github.com/paypronl
+knalgeel,knalgeel.com,Netherlands,,software_house,https://github.com/knalgeel
+365Werk,365werk.nl,Netherlands,,software_house,https://github.com/365Werk
+Konstruktiv,konstruktiv.nl,Netherlands,,software_house,https://github.com/konstruktivism
+CropX B.V.,cropx.nl,Netherlands,,software_house,https://github.com/Crop-R
+compsy,compsy.ch,Netherlands,,software_house,https://github.com/compsy
+Aevai Health,aevai-health.com,Netherlands,,software_house,https://github.com/aevai-health
+Python United,pythonunited.com,Netherlands,,software_house,https://github.com/PythonUnited
+SLASH2,slash2.nl,Netherlands,,software_house,https://github.com/SLASH2NL
+MemoryLab B.V.,memorylab.nl,Netherlands,,software_house,https://github.com/SlimStampen
+RGOc,rgoc.nl,Netherlands,,software_house,https://github.com/rgoc
+PromoCat,promocat.nl,Netherlands,,software_house,https://github.com/promocat
+DIYbio Groningen,diybiogroningen.org,Netherlands,,software_house,https://github.com/DIYbioGroningen
+Frissekom,frissekom.nl,Netherlands,,software_house,https://github.com/frissekom
+YTEC,ytec.nl,Netherlands,,software_house,https://github.com/ytec-nl
+Appmantle,appmantle.com,Netherlands,,software_house,https://github.com/appmantle
+VrijdagOnline B.V.,vrijdagonline.nl,Netherlands,,software_house,https://github.com/Vrijdagonline
+PINK,punktlich.nl,Netherlands,,software_house,https://github.com/Punktlich
+Groningen.rb,groningen-rb.org,Netherlands,,software_house,https://github.com/Groningen-rb
+Mastering CLI Tools,masteringclitools.com,Netherlands,,software_house,https://github.com/masteringclitools
+geoloep,geoloep.nl,Netherlands,,software_house,https://github.com/geoloep
+Peperzaken,peperzaken.nl,Netherlands,,software_house,https://github.com/peperzaken
+Revision,getrevision.com,Netherlands,,software_house,https://github.com/getrevision
+beeproger,beeproger.com,Netherlands,,software_house,https://github.com/beeproger
+Wyldebeast & Wunderliebe,w20e.com,Netherlands,,software_house,https://github.com/wyldebeast-wunderliebe
+Metaware,metaware.nl,Netherlands,,software_house,https://github.com/MetawareBV
+GameComponent,gamecomponent.com,Netherlands,,software_house,https://github.com/GameComponent
+Enkodo,enkodo.app,Netherlands,,software_house,https://github.com/EnkodoNL
+Sencilia BV,sencilia.nl,Netherlands,,software_house,https://github.com/sencilia
+TensorDot,tensordot.com,Netherlands,,software_house,https://github.com/tensordot
+madebyhc,madebyhc.nl,Netherlands,,software_house,https://github.com/hcdesigns
+ON. IT,weareon-it.nl,Netherlands,,software_house,https://github.com/Ondigital-IT
+Devhouse Spindle,wearespindle.com,Netherlands,,software_house,https://github.com/wearespindle
+AndCode B.V.,andcode.nl,Netherlands,,software_house,https://github.com/AndCodeDev
+BioWDL,biowdl.github.io,Netherlands,,software_house,https://github.com/biowdl
+Naturalis Biodiversity Center,naturalis.nl,Netherlands,,software_house,https://github.com/naturalis
+LUdev,ludev.nl,Netherlands,,software_house,https://github.com/ludev-nl
+Centre for Science and Technology Studies,cwts.nl,Netherlands,,software_house,https://github.com/CWTSLeiden
+amusecode,amusecode.org,Netherlands,,software_house,https://github.com/amusecode
+Leiden University Medical Center,lumc.nl,Netherlands,,software_house,https://github.com/LUMC
+Dutch Language Institute,ivdnt.org,Netherlands,,software_house,https://github.com/instituutnederlandsetaal
+Samotics,samotics.com,Netherlands,,software_house,https://github.com/SemioticLabs
+GenomeScan,genomescan.nl,Netherlands,,software_house,https://github.com/genomescan
+Altocode,altocode.nl,Netherlands,,software_house,https://github.com/altocodenl
+Leiden Open Variation Database,lovd.nl,Netherlands,,software_house,https://github.com/LOVDnl
+Text Mining and Retrieval Leiden (TMRL),tmr.liacs.nl,Netherlands,,software_house,https://github.com/tmleiden
+Mutalyzer,mutalyzer.nl,Netherlands,,software_house,https://github.com/mutalyzer
+MakerSpaceLeiden,makerspaceleiden.nl,Netherlands,,software_house,https://github.com/MakerSpaceLeiden
+Chiff,chiff.app,Netherlands,,software_house,https://github.com/chiff-app
+Leiden Computational Biology Center,lcbc.nl,Netherlands,,software_house,https://github.com/LeidenCBC
+"CODES shared by CODELAB @ Cognitive Psychology Unit, Leiden University",arkoghosh.com,Netherlands,,software_house,https://github.com/codelableidenvelux
+Biomedical Visual Analytics Unit LUMC - TU Delft,biovault.github.io,Netherlands,,software_house,https://github.com/biovault
+Martin van Hecke - Complex Media and Metamaterials Lab,physics.leidenuniv.nl,Netherlands,,software_house,https://github.com/vanheckelab
+Biopet,biopet-docs.readthedocs.io,Netherlands,,software_house,https://github.com/biopet
+Leiden Developers,leiden.dev,Netherlands,,software_house,https://github.com/LeidenDevs
+LACDR-CDS - Beltman lab ,universiteitleiden.nl,Netherlands,,software_house,https://github.com/lacdr-tox
+LIACS,liacs.nl,Netherlands,,software_house,https://github.com/liacs
+Semantica,semantica.nl,Netherlands,,software_house,https://github.com/SemanticaSoftware
+Mutable Labs,mutablelabs.ai,Netherlands,,software_house,https://github.com/Mutable-Labs
+KatanaPIM,katanapim.com,Netherlands,,software_house,https://github.com/tritac
+Munisense BV,munisense.com,Netherlands,,software_house,https://github.com/munisense
+BrightBlocks,brightblocks.nl,Netherlands,,software_house,https://github.com/BrightBlocks
+Future Genomics Technologies,futuregenomics.tech,Netherlands,,software_house,https://github.com/FG-Technologies
+Molepi,molepi.nl,Netherlands,,software_house,https://github.com/molepi
+Space Corp,spacecorp.nl,Netherlands,,software_house,https://github.com/spacecorp
+VSL Catena,vslcatena.nl,Netherlands,,software_house,https://github.com/VSLCatena
+netpunt,netpunt.nl,Netherlands,,software_house,https://github.com/netpunt
+Reconstructing Languages of the Lesser Sunda Islands,vici.marianklamer.org,Netherlands,,software_house,https://github.com/lessersunda
+aQa Leiden University,aqa.universiteitleiden.nl,Netherlands,,software_house,https://github.com/aQaLeiden
+Medianique,medianique.nl,Netherlands,,software_house,https://github.com/medianique
+Stichting Wireless Leiden,wirelessleiden.nl,Netherlands,,software_house,https://github.com/WirelessLeiden
+Dedact,dedact.nl,Netherlands,,software_house,https://github.com/Dedact
+Leiden Probe Microscopy BV,leidenprobemicroscopy.com,Netherlands,,software_house,https://github.com/LeidenProbeMicroscopy
+AnyWi Technologies,anywi.com,Netherlands,,software_house,https://github.com/AnyWi
+Theuy B.V.,theuy.nl,Netherlands,,software_house,https://github.com/theuybv
+Landscape AI,wearelandscape.nl,Netherlands,,software_house,https://github.com/wearelandscape
+RedNose IT,rednose.nl,Netherlands,,software_house,https://github.com/rednose-public
+BioCentric,biocentric.nl,Netherlands,,software_house,https://github.com/BioCentricResearch
+Moddix,moddix.com,Netherlands,,software_house,https://github.com/moddix
+Politibot,politibot.io,Netherlands,,software_house,https://github.com/politibot
+Vendiro,vendiro.nl,Netherlands,,software_house,https://github.com/Vendiro
+pakt.digital,pakt.digital,Netherlands,,software_house,https://github.com/pakt-digital
+blendis,blendis.nl,Netherlands,,software_house,https://github.com/blendisnl
+Stichting Duinbehoud,duinbehoud.nl,Netherlands,,software_house,https://github.com/Duinbehoud
+Blijwin,blijwin.nl,Netherlands,,software_house,https://github.com/blijweb
+Framerizer,framerizer.com,Netherlands,,software_house,https://github.com/framerizer
+Van den Bos & Fortuyn,vdbf.nl,Netherlands,,software_house,https://github.com/vdbf
+Contactivity,contactivity.com,Netherlands,,software_house,https://github.com/Contactivity
+Qreca,qreca.nl,Netherlands,,software_house,https://github.com/Qreca-App
+Haagwee,haagwee.com,Netherlands,,software_house,https://github.com/haagwee
+Cit,go2cit.nl,Netherlands,,software_house,https://github.com/Cithosting
+Leiden Laboratory for Astrophysics,home.strw.leidenuniv.nl,Netherlands,,software_house,https://github.com/leiden-laboratory-for-astrophysics
+Thirdwave,thirdwave.nl,Netherlands,,software_house,https://github.com/Thirdwave
+Infotheek,infotheek.com,Netherlands,,software_house,https://github.com/Infotheek
+Studio Projectie,projectie.com,Netherlands,,software_house,https://github.com/studioprojectie
+Syntax workshops,workshop.syntaxleiden.nl,Netherlands,,software_house,https://github.com/syntax-workshops
+Met in Space,metinspace.com,Netherlands,,software_house,https://github.com/Met-in-Space
+Syntax Leiden,syntaxleiden.nl,Netherlands,,software_house,https://github.com/syntaxleiden
+DigitaleFactuur,digitalefactuur.nl,Netherlands,,software_house,https://github.com/DigitaleFactuur
+Tjep's digital agency,tjeps.com,Netherlands,,software_house,https://github.com/Tjeps
+Alobar Productions,alobar-productions.com,Netherlands,,software_house,https://github.com/Alobar
+Hogeschool Leiden,hsleiden.nl,Netherlands,,software_house,https://github.com/Hogeschool-Leiden
+Synoptech,synop.tech,Netherlands,,software_house,https://github.com/synoptech
+Compaan Design BV,compaandesign.com,Netherlands,,software_house,https://github.com/Compaan-Design
+DiveZone,dive.zone,Netherlands,,software_house,https://github.com/DiveZone
+Inventeers Open Source,inventeers.nl,Netherlands,,software_house,https://github.com/InventeersOpenSource
+ineffable nl,ineffable.nl,Netherlands,,software_house,https://github.com/ineffable-nl
+Brainstorm IT,brainstormit.nl,Netherlands,,software_house,https://github.com/BrainstormIT
+SeQuenX B.V.,sequenx.com,Netherlands,,software_house,https://github.com/SEQUENX-B-V
+Driving the Vortex,drivingthevortex.nl,Netherlands,,software_house,https://github.com/driving-the-vortex
+Inter IKEA Systems B.V.,franchisor.ikea.com,Netherlands,,software_house,https://github.com/inter-ikea
+OpenEarth,openearth.nl,Netherlands,,software_house,https://github.com/openearth
+QuTech,qutech.nl,Netherlands,,software_house,https://github.com/QuTech-Delft
+Physical Intelligence (PhI) Lab,cosimodellasantina.eu,Netherlands,,software_house,https://github.com/phi-lab-research
+Fusion Engineering,fusion.engineering,Netherlands,,software_house,https://github.com/fusion-engineering
+ChemE-as-Code,cheme-as-code.org,Netherlands,,software_house,https://github.com/ChemE-as-Code
+Software Engineering Research Group,se.ewi.tudelft.nl,Netherlands,,software_house,https://github.com/SERG-Delft
+TU Delft Bicycle Lab,mechmotum.github.io,Netherlands,,software_house,https://github.com/mechmotum
+Formula Student Team Delft,fsteamdelft.nl,Netherlands,,software_house,https://github.com/DUT-Racing
+Fizyr,fizyr.com,Netherlands,,software_house,https://github.com/fizyr
+Kopano,kopano.cloud,Netherlands,,software_house,https://github.com/Kopano-dev
+AeroDelft,aerodelft.nl,Netherlands,,software_house,https://github.com/AeroDelft
+Airborne Wind Energy Research Group,kitepower.tudelft.nl,Netherlands,,software_house,https://github.com/awegroup
+DelfiSpace,delfispace.nl,Netherlands,,software_house,https://github.com/DelfiSpace
+W.I.S.V. 'Christiaan Huygens',ch.tudelft.nl,Netherlands,,software_house,https://github.com/WISVCH
+SecretHub,secrethub.io,Netherlands,,software_house,https://github.com/secrethub
+Delft Hyperloop,delfthyperloop.nl,Netherlands,,software_house,https://github.com/delft-hyperloop
+Spreadsheet Lab,spreadsheetlab.org,Netherlands,,software_house,https://github.com/spreadsheetlab
+Jitter B.V.,jitter.nl,Netherlands,,software_house,https://github.com/JitterCompany
+QuantWare,quantware.eu,Netherlands,,software_house,https://github.com/QW-QubitDesign
+E-mergo,e-mergo.nl,Netherlands,,software_house,https://github.com/e-mergo
+RoboHouse,robohouse.tudelftcampus.nl,Netherlands,,software_house,https://github.com/robohouse-delft
+TU Delft Hydro Motion Team,hydromotionteam.nl,Netherlands,,software_house,https://github.com/TUDelftSBT
+D.S.R. Proteus-Eretes,proteus-eretes.nl,Netherlands,,software_house,https://github.com/Proteus-Eretes
+CISELab,ciselab.nl,Netherlands,,software_house,https://github.com/ciselab
+id-StudioLab,studiolab.ide.tudelft.nl,Netherlands,,software_house,https://github.com/id-studiolab
+Delmic,delmic.com,Netherlands,,software_house,https://github.com/delmic
+Exact Online,exactonline.com,Netherlands,,software_house,https://github.com/exactonline
+9to5,9to5.software,Netherlands,,software_house,https://github.com/9to5
+Weaver Platform,weaverplatform.com,Netherlands,,software_house,https://github.com/weaverplatform
+Carya Automatisering,carya.nl,Netherlands,,software_house,https://github.com/Carya-Automatisering
+Van de Plas Lab,vandeplaslab.tudelft.nl,Netherlands,,software_house,https://github.com/vandeplaslab
+"Control for Scientific Imaging Systems, DCSC",dcsc.tudelft.nl,Netherlands,,software_house,https://github.com/csi-dcsc
+DWH and Outsite,dwhdelft.nl,Netherlands,,software_house,https://github.com/dwh-outsite
+TJIP B.V.,tjip.com,Netherlands,,software_house,https://github.com/tjipbv
+Easy LMS,easy-lms.com,Netherlands,,software_house,https://github.com/quizworks
+Doppler Tracking Ground Station,doptrack.tudelft.nl,Netherlands,,software_house,https://github.com/DopTrack
+Corbotics,corbotics.com,Netherlands,,software_house,https://github.com/corbotics
+Set Based IT Consultancy,setbased.nl,Netherlands,,software_house,https://github.com/SetBased
+Gemeente Delft,delft.nl,Netherlands,,software_house,https://github.com/Gemeente-Delft
+Delft Bioinformatics Lab,bioinformatics.tudelft.nl,Netherlands,,software_house,https://github.com/DelftBioinformaticsLab
+D.S.V. Sint Jansbrug,sintjansbrug.nl,Netherlands,,software_house,https://github.com/sintjansbrug
+DevOn,devon.nl,Netherlands,,software_house,https://github.com/DevOnGlobal
+IDFocus B.V.,idfocus.nl,Netherlands,,software_house,https://github.com/IDFocus
+Multimedia Computing Group,mmc.tudelft.nl,Netherlands,,software_house,https://github.com/mmc-tudelft
+VORtech,vortech.nl,Netherlands,,software_house,https://github.com/vortechbv
+Gonçalves lab @ TU Delft,goncalveslab.tudelft.nl,Netherlands,,software_house,https://github.com/joanagoncalveslab
+Homepage Committee ETV,etv.tudelft.nl,Netherlands,,software_house,https://github.com/hoco-etv
+Spotler FeedbackPro,insocial.nl,Netherlands,,software_house,https://github.com/InSocialBV
+Exact,exact.com,Netherlands,,software_house,https://github.com/exactsoftware
+Laixer,laixer.com,Netherlands,,software_house,https://github.com/Laixer
+Honest AgTech,honest.ag,Netherlands,,software_house,https://github.com/honest-agtech
+Studievereniging Angstrom,angstrom.nl,Netherlands,,software_house,https://github.com/Studievereniging-Angstrom
+Hiber,hiber.global,Netherlands,,software_house,https://github.com/magnitudespace
+C.S.R. Delft,csrdelft.nl,Netherlands,,software_house,https://github.com/csrdelft
+Data-Centric Design Lab,delftdesignlabs.org,Netherlands,,software_house,https://github.com/datacentricdesign
+Technische Natuurkunde (Haagse Hogeschool),dehaagsehogeschool.nl,Netherlands,,software_house,https://github.com/HHS-TN
+aanmelder.nl,aanmelder.nl,Netherlands,,software_house,https://github.com/aanmelder
+fptudelft,swerl.tudelft.nl,Netherlands,,software_house,https://github.com/fptudelft
+De Delftsche Zwervers,delftschezwervers.nl,Netherlands,,software_house,https://github.com/delftschezwervers
+PLanCompS project,plancomps.github.io,Netherlands,,software_house,https://github.com/plancomps
+Ix Technologies B.V.,ix-tech.dev,Netherlands,,software_house,https://github.com/IxTechnologies
+XD Designers,xd.nl,Netherlands,,software_house,https://github.com/xddesigners
+PHYSEE,physee.eu,Netherlands,,software_house,https://github.com/physee
+PuraSec BV,purasec.nl,Netherlands,,software_house,https://github.com/PuraSec
+IDEA League PhD School on Transiently-Powered Systems,tpc2017.neslab.it,Netherlands,,software_house,https://github.com/phdschooltpc
+SIAM Student Chapter Delft,sscdelft.github.io,Netherlands,,software_house,https://github.com/sscdelft
+Buitensport Durf,buitensportdurf.nl,Netherlands,,software_house,https://github.com/buitensportdurf
+Inholland Composites lab Delft,inhollandcomposites.nl,Netherlands,,software_house,https://github.com/inholland-compolab
+Spikkl,spikkl.nl,Netherlands,,software_house,https://github.com/spikkl
+Delft University of Technology - Network Architectures and Services,nas.ewi.tudelft.nl,Netherlands,,software_house,https://github.com/TUDelftNAS
+IHE Delft,un-ihe.org,Netherlands,,software_house,https://github.com/UNESCO-IHE
+STIL,stilorthosis.com,Netherlands,,software_house,https://github.com/STIL-software
+Bikkelbroeders,bikkelbroeders.com,Netherlands,,software_house,https://github.com/bikkelbroeders
+Oqapi,oqapi.nl,Netherlands,,software_house,https://github.com/oqapi
+MoodCat,moodcat.me,Netherlands,,software_house,https://github.com/MoodCat
+Microfactory,microfactory.io,Netherlands,,software_house,https://github.com/microfactory
+Web Information Systems,wis.ewi.tudelft.nl,Netherlands,,software_house,https://github.com/WISDelft
+MSc Geomatics at TU Delft,geomatics.bk.tudelft.nl,Netherlands,,software_house,https://github.com/tudelftgeomatics
+Digital Marketing Courses at TiSEM,tisem-digital-marketing.github.io,Netherlands,,software_house,https://github.com/tisem-digital-marketing
+Tilburg Center for Cognitive Science and Artifical Intelligence,csai.nl,Netherlands,,software_house,https://github.com/tcsai
+Webdesq,webdesq.net,Netherlands,,software_house,https://github.com/webdesq
+Happy Horizon Tilburg,happyhorizon.com,Netherlands,,software_house,https://github.com/FlashpointBV
+Scrumble,scrumble.nl,Netherlands,,software_house,https://github.com/scrumble-nl
+Bumbal.eu,bumbal.eu,Netherlands,,software_house,https://github.com/bumbal
+Prezent Internet B.V.,prezent.nl,Netherlands,,software_house,https://github.com/Prezent
+Travis Roadservices Technology B.V.,yourtravis.com,Netherlands,,software_house,https://github.com/travisroadservices
+BE-Interactive B.V.,be-interactive.nl,Netherlands,,software_house,https://github.com/be-interactive
+Tambien,tambien.nl,Netherlands,,software_house,https://github.com/tambiennl
+Momo Studio B.V.,momoyoga.com,Netherlands,,software_house,https://github.com/momo-studio
+Cardan Technobility,technobility.nl,Netherlands,,software_house,https://github.com/CardanTechnobility
+Noeste IJver,noesteijver.nl,Netherlands,,software_house,https://github.com/noesteijver
+Your Sport Pro,yoursportpro.nl,Netherlands,,software_house,https://github.com/yoursportpro
+Solin,solin.co,Netherlands,,software_house,https://github.com/solin-repo
+Adaptivity B.V.,adaptivity.nl,Netherlands,,software_house,https://github.com/AdaptivityBV
+Candour.Digital,circulaid.io,Netherlands,,software_house,https://github.com/circulaid
+EyeTi,eyeti.nl,Netherlands,,software_house,https://github.com/eyeti-nl
+Váli B.V.,valisystems.com,Netherlands,,software_house,https://github.com/Vali-Systems
+JuistdIT,juistdit.nl,Netherlands,,software_house,https://github.com/juistdit
+Zero Hunger Lab,tilburguniversity.edu,Netherlands,,software_house,https://github.com/zero-hunger-lab
+Visited,visited.nl,Netherlands,,software_house,https://github.com/visited-nl
+webscale,webscale.nl,Netherlands,,software_house,https://github.com/webscale-formulas
+Het PON & Telos,hetpon-telos.nl,Netherlands,,software_house,https://github.com/PON-Telos
+Coalition Creative,coalitioncreative.com,Netherlands,,software_house,https://github.com/CoalitionCreative
+De Taalmonsters,taalmonsters.nl,Netherlands,,software_house,https://github.com/Taalmonsters
+Pieter Keuzenkamp Websites,pieterkeuzenkamp.nl,Netherlands,,software_house,https://github.com/PieterKeuzenkampWebsites
+Ambition Development,ambitiondev.io,Netherlands,,software_house,https://github.com/ambitiondev
+DualBrands,dualbrands.nl,Netherlands,,software_house,https://github.com/dualbrands
+Kamerkoor Ad Parnassum,kamerkooradparnassum.nl,Netherlands,,software_house,https://github.com/Ad-Parnassum
+App-Artment,app-artment.com,Netherlands,,software_house,https://github.com/App-Artment
+TSEA Link,tsea.link,Netherlands,,software_house,https://github.com/tsea-link
+MAKE Interactive,make-interactive.com,Netherlands,,software_house,https://github.com/MAKE-interactive
+Estate Internet,estate.nl,Netherlands,,software_house,https://github.com/EstateInternet
+Magneds,magneds.com,Netherlands,,software_house,https://github.com/Magneds
+UNLOQ,unloq.org,Netherlands,,software_house,https://github.com/weunloq
+Pegasus-IT,pegasus-it.space,Netherlands,,software_house,https://github.com/Pegasus-IT
+Archaitect B.V.,archaitect.nl,Netherlands,,software_house,https://github.com/Archaitect-HQ
+Web Rebel,webrebel.nl,Netherlands,,software_house,https://github.com/WebRebelNL
+"Donders Institute for Brain, Cognition and Behaviour",ru.nl,Netherlands,,software_house,https://github.com/Donders-Institute
+Gemeente Nijmegen,nijmegen.nl,Netherlands,,software_house,https://github.com/GemeenteNijmegen
+GiPHouse,giphouse.nl,Netherlands,,software_house,https://github.com/GiPHouse
+UX,ux.nl,Netherlands,,software_house,https://github.com/ux-nl
+Informagi,informagus.nl,Netherlands,,software_house,https://github.com/informagi
+Language Machines,cls.ru.nl,Netherlands,,software_house,https://github.com/LanguageMachines
+Single-Assignment C Base,sac-home.org,Netherlands,,software_house,https://github.com/SacBase
+Language and Computation in Neural Systems Group,lacns.github.io,Netherlands,,software_house,https://github.com/lacns
+Study Association Thalia,thalia.nu,Netherlands,,software_house,https://github.com/svthalia
+Sint Maartenskliniek,maartenskliniek.nl,Netherlands,,software_house,https://github.com/SintMaartenskliniek
+The Huck Group,hucklab.com,Netherlands,,software_house,https://github.com/huckgroup
+The Language Archive,archive.mpi.nl,Netherlands,,software_house,https://github.com/TheLanguageArchive
+Linku,linku.nl,Netherlands,,software_house,https://github.com/LinkuNijmegen
+Nexperia,nexperia.com,Netherlands,,software_house,https://github.com/Nexperia
+Experimental Psychopathology & Affective Neuroscience,epanlab.nl,Netherlands,,software_house,https://github.com/epanlab
+First8 BV,first8.nl,Netherlands,,software_house,https://github.com/First8
+Karpe Noktem,karpenoktem.nl,Netherlands,,software_house,https://github.com/karpenoktem
+Gloed communicatie,gloedcommunicatie.nl,Netherlands,,software_house,https://github.com/gloedonline
+DigitPaint,digitpaint.nl,Netherlands,,software_house,https://github.com/DigitPaint
+TallComponents BV,tallcomponents.com,Netherlands,,software_house,https://github.com/tallcomponents
+webbio,webbio.nl,Netherlands,,software_house,https://github.com/webbio
+Rootnet,rootnet.nl,Netherlands,,software_house,https://github.com/rootnet
+Bigbridge,bigbridge.nl,Netherlands,,software_house,https://github.com/bigbridge-nl
+Studio Donder,studio-donder.com,Netherlands,,software_house,https://github.com/studio-donder
+SymCo,acais.nl,Netherlands,,software_house,https://github.com/SymCo
+Biolegio,biolegio.com,Netherlands,,software_house,https://github.com/Biolegio
+Radboudumc BioMR,biomr.radboudimaging.nl,Netherlands,,software_house,https://github.com/radboudumcbiomr
+R.U. Big Data,rubigdata.github.io,Netherlands,,software_house,https://github.com/rubigdata
+GooHoo BV,goohoo.nl,Netherlands,,software_house,https://github.com/GooHoo-BV
+Provider B.V.,provider.nl,Netherlands,,software_house,https://github.com/ProviderNL
+Ontology of Value,ontologyovalue.com,Netherlands,,software_house,https://github.com/OntologyofValue
+HostingXS B.V.,hostingxs.nl,Netherlands,,software_house,https://github.com/hostingxs
+Stichting CoderDojo Nijmegen,coderdojo-nijmegen.nl,Netherlands,,software_house,https://github.com/coderdojonijmegen
+123test,developer.123test.com,Netherlands,,software_house,https://github.com/123test
+Webbouwers.com,webbouwers.com,Netherlands,,software_house,https://github.com/webdesigningnl
+Rakoo,rakoo.com,Netherlands,,software_house,https://github.com/hubper
+orikami,orikami.ai,Netherlands,,software_house,https://github.com/orikami-nl
+10KB,10kb.nl,Netherlands,,software_house,https://github.com/10KB
+Stichting TriUnity,triunity.nl,Netherlands,,software_house,https://github.com/Stichting-TriUnity
+Spel in Bedrijf,spelinbedrijf.nl,Netherlands,,software_house,https://github.com/spelinbedrijf
+Tommiek,tommiek.nl,Netherlands,,software_house,https://github.com/Tommiek
+Carry4IT,carry4it.nl,Netherlands,,software_house,https://github.com/Carry4IT
+devwerk,devwerk.nl,Netherlands,,software_house,https://github.com/devwerk
+Donders Institute Research Data Management,data.donders.ru.nl,Netherlands,,software_house,https://github.com/donders-research-data-management
+Workfloor,workfloor.nl,Netherlands,,software_house,https://github.com/workfloor
+Hexon BV,hexon.nl,Netherlands,,software_house,https://github.com/hexon
+THT & M88,thtm88.github.io,Netherlands,,software_house,https://github.com/thtm88
+Product Plus Reclamebureau,productplus.nl,Netherlands,,software_house,https://github.com/productplusweb
+Ecobit,ecobit.nl,Netherlands,,software_house,https://github.com/Ecobit
+T.V.K.,tvk.tuvok.nl,Netherlands,,software_house,https://github.com/TuvokVersatileKolinahr
+Digischock,digischock.com,Netherlands,,software_house,https://github.com/Digishock
+Decision Neuroscience Lab,decisionneurosciencelab.com,Netherlands,,software_house,https://github.com/NDSLab
+NMGN.tech,nmgn.tech,Netherlands,,software_house,https://github.com/NMGNtech
+NijSAC,nijsac.nl,Netherlands,,software_house,https://github.com/NijSAC
+Villa van Schaeck,tc.vvs-nijmegen.nl,Netherlands,,software_house,https://github.com/villavanschaeck
+Zoolt,zoolt.com,Netherlands,,software_house,https://github.com/zoolt
+Mind-Trace,mind-trace.com,Netherlands,,software_house,https://github.com/Mind-Trace
+RTC Microscopy,radboudumc.nl,Netherlands,,software_house,https://github.com/RTC-Microscopy
+ReFactory - Next Generation Cloud Solutions,rfy.nl,Netherlands,,software_house,https://github.com/refactory-devops
+Symax,symax.nl,Netherlands,,software_house,https://github.com/symax-ehealth
+Formfutura,formfutura.com,Netherlands,,software_house,https://github.com/Formfutura
+BYRON,byron.nl,Netherlands,,software_house,https://github.com/BYRONreclamebureau
+Turning Magazine,turningmagazine.com,Netherlands,,software_house,https://github.com/Turning-Magazine
+db8,db8.nl,Netherlands,,software_house,https://github.com/db8nl
+NovoLearning,novo-learning.com,Netherlands,,software_house,https://github.com/NovoLearning
+Linux User Group Nijmegen,linuxnijmegen.nl,Netherlands,,software_house,https://github.com/linuxnijmegen
+Intrinsic B.V.,intrinsic.nl,Netherlands,,software_house,https://github.com/Intrinsinc
+Nacht en Ontij,nachtenontij.nl,Netherlands,,software_house,https://github.com/nachtenontij
+Invalley,invalley.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/invalley/
+Online Klik,onlineklik.nl,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/online-klik/
+Dept,deptagency.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/dept/
+Pigworks,pig.works,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/pigworks/
+The Valley,thevalley.nl,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/thevalley/
+This Page Amsterdam,thispage.amsterdam,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/this-page-amsterdam/
+AGCS,agcs.works,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/agcs/
+FocusReactive,focusreactive.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/focusreactive/
+Under Reality,underreality.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/under-reality/
+Profound,profoundprojects.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/profound/
+Your Next Agency,yournextagency.com,Netherlands,Amsterdam,agency,https://digitalagencynetwork.com/agency/your-next-agency/

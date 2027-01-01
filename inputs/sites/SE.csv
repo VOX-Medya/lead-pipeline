@@ -1,287 +1,215 @@
-name,website,country,type,source_url
-Spotify,spotify.github.io,Sweden,software_house,https://github.com/spotify
-Mojang,mojang.com,Sweden,software_house,https://github.com/Mojang
-Embark,embark.dev,Sweden,software_house,https://github.com/EmbarkStudios
-Erlang/OTP,erlang.org,Sweden,software_house,https://github.com/erlang
-International Neuroinformatics Coordinating Facility (INCF),incf.org,Sweden,software_house,https://github.com/INCF
-Stakater,stakater.com,Sweden,software_house,https://github.com/stakater
-Eyevinn Technology Open Source Software Center,eyevinntechnology.se,Sweden,software_house,https://github.com/Eyevinn
-"Robotics, Perception and Learning @KTH",kth.se,Sweden,software_house,https://github.com/KTH-RPL
-Elk Audio,elk.audio,Sweden,software_house,https://github.com/elk-audio
-5 Monkeys Agency,5monkeys.se,Sweden,software_house,https://github.com/5monkeys
-Technigo,technigo.io,Sweden,software_house,https://github.com/Technigo
-Optimizely Content and Customized Commerce,optimizely.com,Sweden,software_house,https://github.com/episerver
-Hopsworks,hopsworks.ai,Sweden,software_house,https://github.com/logicalclocks
-rebase.energy,rebase.energy,Sweden,software_house,https://github.com/rebase-energy
-School of Applied Technology - Stockholm,salt.study,Sweden,software_house,https://github.com/saltsthlm
-14islands,14islands.com,Sweden,software_house,https://github.com/14islands
-ASYNKRON,asynkron.se,Sweden,software_house,https://github.com/asynkron
-Sveriges Television (SVT),svt.se,Sweden,software_house,https://github.com/svt
-EPPlus Software,epplussoftware.com,Sweden,software_house,https://github.com/EPPlusSoftware
-Curity I/O,curity.io,Sweden,software_house,https://github.com/curityio
-Tink,tink.com,Sweden,software_house,https://github.com/tink-ab
-Clinical Genomics,clinical.scilifelab.se,Sweden,software_house,https://github.com/Clinical-Genomics
-Science For Life Laboratory,scilifelab.se,Sweden,software_house,https://github.com/SciLifeLab
-Viaplay Group,viaplaygroup.com,Sweden,software_house,https://github.com/nentgroup
-RaySearch Laboratories AB,raysearchlabs.com,Sweden,software_house,https://github.com/raysearchlabs
-scandiweb,scandiweb.com,Sweden,software_house,https://github.com/scandiweb
-Omegapoint AB,omegapoint.se,Sweden,software_house,https://github.com/Omegapoint
-SuperFly,superfly.tv,Sweden,software_house,https://github.com/SuperFlyTV
-Chas Academy,chasacademy.se,Sweden,software_house,https://github.com/chas-academy
-Sana Labs,sanalabs.com,Sweden,software_house,https://github.com/sanalabs
-SEB Open Source,sebgroup.com,Sweden,software_house,https://github.com/seb-oss
-Tobii Pro,tobii.com,Sweden,software_house,https://github.com/tobiipro
-European Centre for Disease Prevention and Control (ECDC),ecdc.europa.eu,Sweden,software_house,https://github.com/EU-ECDC
-PicoTorrent,picotorrent.org,Sweden,software_house,https://github.com/picotorrent
-SMaRC - Swedish Maritime Robotics Centre,smarc.se,Sweden,software_house,https://github.com/smarc-project
-AhaDNS,ahadns.com,Sweden,software_house,https://github.com/AhaDNS
-Detectify,detectify.com,Sweden,software_house,https://github.com/detectify
-Furhat Robotics,furhatrobotics.com,Sweden,software_house,https://github.com/FurhatRobotics
-Meth Meth Method,meth.js.org,Sweden,software_house,https://github.com/meth-meth-method
-KTH AI Society,kthais.com,Sweden,software_house,https://github.com/kthaisociety
-Statistics Sweden,scb.se,Sweden,software_house,https://github.com/statisticssweden
-Sinch,sinch.com,Sweden,software_house,https://github.com/sinch
-Bonnier News,bonniernews.se,Sweden,software_house,https://github.com/BonnierNews
-KeyboardKit,keyboardkit.com,Sweden,software_house,https://github.com/KeyboardKit
-Vaimo,vaimo.com,Sweden,software_house,https://github.com/vaimo
-Lucid,luc.id,Sweden,software_house,https://github.com/lucidhq
-NetEnt (Evolution Group),evolution.com,Sweden,software_house,https://github.com/netent-tech
-Devolens (formerly Cryptolens AB),devolens.com,Sweden,software_house,https://github.com/Cryptolens
-Natural Cycles,naturalcycles.com,Sweden,software_house,https://github.com/NaturalCycles
-Qred Bank AB,qred.com,Sweden,software_house,https://github.com/qred
-VOI Technologies AB,voi.com,Sweden,software_house,https://github.com/voiapp
-Kivra,kivra.com,Sweden,software_house,https://github.com/kivra
-Hi3G Access Ab,tre.se,Sweden,software_house,https://github.com/hi3g-access
-Leandro's Abstract Machines,abstractmachines.dev,Sweden,software_house,https://github.com/AbstractMachinesLab
-TV4 Media,tv4.se,Sweden,software_house,https://github.com/TV4
-Umain,umain.com,Sweden,software_house,https://github.com/apegroup
-Fröjd Agency,frojd.se,Sweden,software_house,https://github.com/Frojd
-Shortcut Labs,flic.io,Sweden,software_house,https://github.com/50ButtonsEach
-Vermiculus Financial Technology,vermiculus.se,Sweden,software_house,https://github.com/VermicFinTech
-Important Looking Pirates,ilpvfx.com,Sweden,software_house,https://github.com/ilpvfx
-Skolverket,skolverket.se,Sweden,software_house,https://github.com/skolverket
-Axolot Games,axolotgames.com,Sweden,software_house,https://github.com/AxolotGames
-Cint,cint.com,Sweden,software_house,https://github.com/Cint
-Data Exchange with Digital Identity Wallets,igrant.io,Sweden,software_house,https://github.com/decentralised-dataexchange
-Open Vision API,openvisionapi.com,Sweden,software_house,https://github.com/openvisionapi
-KTH Formula Student - Powertrain & Electronics,kthformulastudent.se,Sweden,software_house,https://github.com/kthfspe
-The Swedish Internet Foundation,internetstiftelsen.se,Sweden,software_house,https://github.com/dotse
-Sandberg lab,sandberglab.se,Sweden,software_house,https://github.com/sandberg-lab
-Strawberry,strawberryhotels.com,Sweden,software_house,https://github.com/eberrydigital
-Teamtailor,teamtailor.com,Sweden,software_house,https://github.com/Teamtailor
-Curbal Data Labs,curbal-data-labs,Sweden,software_house,https://github.com/Curbal-Data-Labs
-valtech,valtech.com,Sweden,software_house,https://github.com/valtech
-LootLocker,lootlocker.com,Sweden,software_house,https://github.com/lootlocker
-Normative,normative.io,Sweden,software_house,https://github.com/normative-io
-Flowminder,flowminder.org,Sweden,software_house,https://github.com/Flowminder
-Instabox AB,instabox.se,Sweden,software_house,https://github.com/instabox
-J++,jplusplus.org,Sweden,software_house,https://github.com/jplusplus
-Sektionen för Informationsteknik,kth.it,Sweden,software_house,https://github.com/itsektionen
-Aller Media A/S,aller.com,Sweden,software_house,https://github.com/allermedia
-Active Login,activelogin.net,Sweden,software_house,https://github.com/ActiveLogin
-Karolinska datalager och applikationsutveckling,karolinska.se,Sweden,software_house,https://github.com/kardapp
-FossID,fossid.com,Sweden,software_house,https://github.com/fossid-ab
-BookBeat,bookbeat.com,Sweden,software_house,https://github.com/BookBeat
-Apparata AB,apparata.se,Sweden,software_house,https://github.com/apparata
-Silicon Witchery,siliconwitchery.com,Sweden,software_house,https://github.com/siliconwitchery
-Kisi,kisi.io,Sweden,software_house,https://github.com/kisi-inc
-Systems and Synthetic Biology at Chalmers University of Technology,sysbio.se,Sweden,software_house,https://github.com/SysBioChalmers
-Qualisys,qualisys.com,Sweden,software_house,https://github.com/qualisys
-Division of Applied Acoustics at Chalmers University of Technology,ta.chalmers.se,Sweden,software_house,https://github.com/AppliedAcousticsChalmers
-Yrgo,yrgo.se,Sweden,software_house,https://github.com/yrgo
-Zenseact,zenseact.com,Sweden,software_house,https://github.com/zenseact
-BojarLab,dbojar.com,Sweden,software_house,https://github.com/BojarLab
-SKIP,skipgu.org,Sweden,software_house,https://github.com/skipgu
-Soft Matter Lab,softmatterlab.org,Sweden,software_house,https://github.com/softmatterlab
-Callista Enterprise,callistaenterprise.se,Sweden,software_house,https://github.com/callistaenterprise
-CLASP,clasp.gu.se,Sweden,software_house,https://github.com/GU-CLASP
-Simtestlab Sweden AB,simtestlab.se,Sweden,software_house,https://github.com/Simtestlab
-Ongoing WMS,ongoingwarehouse.com,Sweden,software_house,https://github.com/OngoingWarehouse
-Chalmers Plasma Theory,ft.nephy.chalmers.se,Sweden,software_house,https://github.com/chalmersplasmatheory
-Fully Studios,fullystudios.se,Sweden,software_house,https://github.com/fullystudios
-Etraveli Group Technology,etraveligroup.com,Sweden,software_house,https://github.com/etraveli
-Forza Football,forzafootball.com,Sweden,software_house,https://github.com/forzafootball
-Antonelli Lab,antonelli-lab.net,Sweden,software_house,https://github.com/AntonelliLab
-Parametric Solutions,parametric.se,Sweden,software_house,https://github.com/ParametricSolutions
-Pelagicore Group,pelagicore.com,Sweden,software_house,https://github.com/Pelagicore
-Maritime Operations - RISE,ri.se,Sweden,software_house,https://github.com/MO-RISE
-Aino,aino.agency,Sweden,software_house,https://github.com/aino
-TimeEdit,timeedit.com,Sweden,software_house,https://github.com/timeedit
-CTK,ctk.se,Sweden,software_house,https://github.com/chalmersteknologkonsulter
-Devies,devies.se,Sweden,software_house,https://github.com/DeviesDevelopment
-BiG Network,bignetwork.se,Sweden,software_house,https://github.com/BigNetwork
-Varvet,varvet.com,Sweden,software_house,https://github.com/varvet
-Spinit AB,spinit.se,Sweden,software_house,https://github.com/Spinit-AB
-KITS AB,kits.se,Sweden,software_house,https://github.com/kits-ab
-Avinode Group,avinode.com,Sweden,software_house,https://github.com/Avinode
-Metry,metry.io,Sweden,software_house,https://github.com/metry-io
-Touchtech,touchtech.com,Sweden,software_house,https://github.com/TouchtechAB
-E-sektionens Teletekniska Avdelning,eta.chalmers.se,Sweden,software_house,https://github.com/ETAChalmers
-Swedish National Data Service,snd.se,Sweden,software_house,https://github.com/snd-sweden
-WCOM AB,wcom.se,Sweden,software_house,https://github.com/WCOMAB
-AppGate SDP Internal,appgate.com,Sweden,software_house,https://github.com/appgate-sdp-int
-Fraunhofer-Chalmers Centre,fcc.chalmers.se,Sweden,software_house,https://github.com/FraunhoferChalmersCentre
-We App,weapp.se,Sweden,software_house,https://github.com/we-app
-NewTonality,newtonality.net,Sweden,software_house,https://github.com/new-tonality-project
-Abilia,abilia.se,Sweden,software_house,https://github.com/abilia
-Manta Marine Technologies,mantamarine.com,Sweden,software_house,https://github.com/leanmarine
-Acorn Technology,acorntechnology.se,Sweden,software_house,https://github.com/acorn-technology
-Appspotr,appspotr.com,Sweden,software_house,https://github.com/AppSpotr
-LED Alert Hackerspace,ledalert.org,Sweden,software_house,https://github.com/ledalert
-Dotnet Mentor,dotnetmentor.se,Sweden,software_house,https://github.com/dotnetmentor
-Azure Voodoo,azurevoodoo.net,Sweden,software_house,https://github.com/azurevoodoo
-Winningtemp,winningtemp.com,Sweden,software_house,https://github.com/winningtemp
-Viking Analytics AB,vikinganalytics.se,Sweden,software_house,https://github.com/vikinganalytics
-CRAFT Academy,craftacademy.se,Sweden,software_house,https://github.com/CraftAcademy
-Webbhuset,webbhuset.se,Sweden,software_house,https://github.com/webbhuset
-Västtrafik AB,developer.vasttrafik.se,Sweden,software_house,https://github.com/vasttrafik
-Lundgren+Lindqvist,lundgrenlindqvist.se,Sweden,software_house,https://github.com/LundgrenLindqvist
-Stratsys,stratsys.com,Sweden,software_house,https://github.com/stratsys
-Server.pro,server.pro,Sweden,software_house,https://github.com/Server-pro
-Adway,adway.ai,Sweden,software_house,https://github.com/adway-ai
-Colibrio Publishing Platform,colibrio.com,Sweden,software_house,https://github.com/colibrio-publishing-platform
-Industrial Path Solutions,industrialpathsolutions.com,Sweden,software_house,https://github.com/industrialpathsolutions
-Humly Edtech AB,humly.io,Sweden,software_house,https://github.com/humly
-FrontEdge IT,frontedgeit.se,Sweden,software_house,https://github.com/FrontEdgeIT
-Digital Grammars AB,digitalgrammars.com,Sweden,software_house,https://github.com/DigitalGrammarsAB
-Wipcore,wipcore.se,Sweden,software_house,https://github.com/Wipcore
-Our Studio,ourstudio.se,Sweden,software_house,https://github.com/ourstudio-se
-Annevo AB,annevo.se,Sweden,software_house,https://github.com/Annevo
-Webmind Sverige AB,webmind.se,Sweden,software_house,https://github.com/webmindse
-Appva,appva.com,Sweden,software_house,https://github.com/Appva
-Kntnt,kntnt.com,Sweden,software_house,https://github.com/Kntnt
-IoT Chalmers,cse.chalmers.se,Sweden,software_house,https://github.com/iot-chalmers
-Fabled,fabled.se,Sweden,software_house,https://github.com/fabled-se
-nvh.group,nvh.group,Sweden,software_house,https://github.com/tekniskakustik
-Monator Technologies AB,monator.com,Sweden,software_house,https://github.com/monator
-SpeedLedger,engineering.speedledger.com,Sweden,software_house,https://github.com/speedledger
-Pontarius,pontarius.org,Sweden,software_house,https://github.com/pontarius
-Nortical,nortical.io,Sweden,software_house,https://github.com/Nortical
-Stendahls,stendahls.se,Sweden,software_house,https://github.com/stendahls
-Vixo AB,vixo.se,Sweden,software_house,https://github.com/Vixo
-Geresdi Lab,geresdi-lab.org,Sweden,software_house,https://github.com/Geresdi-lab
-University of Gothenburg,gu.se,Sweden,software_house,https://github.com/UniversityOfGothenburg
-NTI Johannebergs Programmeringsklubb,welovecode.xyz,Sweden,software_house,https://github.com/ITGGoteborg
-Lynchburg Collective,lynchburgcollective.com,Sweden,software_house,https://github.com/lynchborg
-HCI @ GU,hci.gu.se,Sweden,software_house,https://github.com/hci-gu
-Northern Lights Software (N0rthern L1ghts),northern-lights.net,Sweden,software_house,https://github.com/N0rthernL1ghts
-Fleecelabs,fleecelabs.se,Sweden,software_house,https://github.com/fleecelabs
-BI Partner AB,bipartner.se,Sweden,software_house,https://github.com/BI-Partner-AB
-Stena IT,stena.com,Sweden,software_house,https://github.com/StenaIT
-ArrivalGuides,arrivalguides.com,Sweden,software_house,https://github.com/arrivalguides
-Ejwa Software,ejwa.se,Sweden,software_house,https://github.com/ejwa
-Box Dragon,boxdragon.se,Sweden,software_house,https://github.com/BoxDragon
-Nejla AB,nejla.com,Sweden,software_house,https://github.com/nejla
-ProAgile,proagile.se,Sweden,software_house,https://github.com/ProAgileAB
-InterEast,intereastgroup.com,Sweden,software_house,https://github.com/intereasttransport
-Valentin & Byhr AB,valentin.se,Sweden,software_house,https://github.com/ValentinByhr
-ustwo™,ustwo.com,Sweden,software_house,https://github.com/ustwo
-BlockSettle,blocksettle.com,Sweden,software_house,https://github.com/BlockSettle
-Appium Logics Solutions,appiumlogicssolutions.com,Sweden,software_house,https://github.com/AppiumLogicsSolutions
-Sharkmob AB,sharkmob.com,Sweden,software_house,https://github.com/sharkmob
-goDevBox,godevbox.com,Sweden,software_house,https://github.com/godevbox
-Nikka Systems,nikkasystems.com,Sweden,software_house,https://github.com/nikkasystems
-Grafana Labs,grafana.com,Sweden,software_house,https://github.com/grafana
-Lovable,lovable.dev,Sweden,software_house,https://github.com/GPT-Engineer-App
-nf-core,nf-co.re,Sweden,software_house,https://github.com/nf-core
-Volvo Cars,volvocars.com,Sweden,software_house,https://github.com/volvo-cars
-WebRTC,webrtc.org,Sweden,software_house,https://github.com/webrtc
-Telia Company,teliacompany.com,Sweden,software_house,https://github.com/telia-company
-Antmicro,antmicro.com,Sweden,software_house,https://github.com/antmicro
-Rerun,rerun.com,Sweden,software_house,https://github.com/rerun-io
-Fluxer,fluxer.com,Sweden,software_house,https://github.com/fluxerapp
-Bitcraze,bitcraze.io,Sweden,software_house,https://github.com/bitcraze
-MudBlazor,mudblazor.com,Sweden,software_house,https://github.com/MudBlazor
-Klarna,klarna.com,Sweden,software_house,https://github.com/klarna
-Encore,encore.dev,Sweden,software_house,https://github.com/encoredev
-Defold,defold.com,Sweden,software_house,https://github.com/defold
-Yurotek,udemig.com,Sweden,software_house,https://github.com/Udemig
-Midday,midday.ai,Sweden,software_house,https://github.com/midday-ai
-Axis Communications,axis.com,Sweden,software_house,https://github.com/AxisCommunications
-NBIS - National Bioinformatics Infrastructure Sweden,nbis.se,Sweden,software_house,https://github.com/NBISweden
-Nhost,nhost.io,Sweden,software_house,https://github.com/nhost
-Modelica Association,modelica.org,Sweden,software_house,https://github.com/modelica
-NuLink Network,nulink.org,Sweden,software_house,https://github.com/NuLink-network
-Open EtherCAT Society,rt-labs.com,Sweden,software_house,https://github.com/OpenEtherCATsociety
-Serverpod,serverpod.dev,Sweden,software_house,https://github.com/serverpod
-CasparCG,casparcg.com,Sweden,software_house,https://github.com/CasparCG
-OpenModelica,openmodelica.org,Sweden,software_house,https://github.com/OpenModelica
-Akka Project,akka.io,Sweden,software_house,https://github.com/akka
-Tillitis AB,tillitis.se,Sweden,software_house,https://github.com/tillitis
-Frictional Games,frictionalgames.blogspot.com,Sweden,software_house,https://github.com/FrictionalGames
-MultiMC,multimc.org,Sweden,software_house,https://github.com/MultiMC
-Solder Party,solder.party,Sweden,software_house,https://github.com/solderparty
-Polestar,polestar.com,Sweden,software_house,https://github.com/polestar
-Medieinstitutet,medieinstitutet.se,Sweden,software_house,https://github.com/Medieinstitutet
-AI Sweden,ai.se,Sweden,software_house,https://github.com/aidotse
-Reversec Labs,labs.reversec.com,Sweden,software_house,https://github.com/ReversecLabs
-renode,renode.io,Sweden,software_house,https://github.com/renode
-EuroCC National Competence Center Sweden,enccs.se,Sweden,software_house,https://github.com/ENCCS
-Privasea AB,privasea.tech,Sweden,software_house,https://github.com/Privasea
-EasyPark Group,easyparkgroup.com,Sweden,software_house,https://github.com/easyparkgroup
-Qlik,qlik.com,Sweden,software_house,https://github.com/qlik-trial
-flysas-tech,flysas.com,Sweden,software_house,https://github.com/flysas-tech
-LeoVegas Group,leovegasgroup.com,Sweden,software_house,https://github.com/gutro
-Swedish Embedded,swedishembedded.com,Sweden,software_house,https://github.com/swedishembedded
-Robotics & AI Group at Luleå University of Technology,fieldrobotics.eu,Sweden,software_house,https://github.com/LTU-RAI
-Bondtech AB,bondtech.se,Sweden,software_house,https://github.com/BondtechAB
-Digg - Agency for Digital Government,digg.se,Sweden,software_house,https://github.com/diggsweden
-Proxify Dev,career.proxify.io,Sweden,software_house,https://github.com/proxify-dev
-Bithomp: XRP Explorer / Xahau Explorer,bithomp.com,Sweden,software_house,https://github.com/Bithomp
-Einride,einride.tech,Sweden,software_house,https://github.com/einride
-Noodl,noodl.net,Sweden,software_house,https://github.com/noodlapp
-CodeWithAhsan,codewithahsan.dev,Sweden,software_house,https://github.com/code-with-ahsan
-Openpanel,openpanel.dev,Sweden,software_house,https://github.com/Openpanel-dev
-BankID,bankid.com,Sweden,software_house,https://github.com/BankID
-Trafikverket,trafikverket.se,Sweden,software_house,https://github.com/trafikverket
-Flightradar24.com,flightradar24.com,Sweden,software_house,https://github.com/Flightradar24
-Agile Sensing and Intelligence Group (ASIG),kailaili.github.io,Sweden,software_house,https://github.com/ASIG-X
-Aurobay,aurobay.com,Sweden,software_house,https://github.com/aurobay
-CodeScene,codescene.com,Sweden,software_house,https://github.com/codescene-saas
-Blitter Studio,blitterstudio.com,Sweden,software_house,https://github.com/BlitterStudio
-fors.fm,fors.fm,Sweden,software_house,https://github.com/fors-fm
-Säkerhetspolisen,sakerhetspolisen.se,Sweden,software_house,https://github.com/sakerhetspolisen-gov
-TibiaData,tibiadata.com,Sweden,software_house,https://github.com/tibiadata
-Zetkin Foundation,zetkin.org,Sweden,software_house,https://github.com/zetkin
-Schneider Electric Buildings,se.com,Sweden,software_house,https://github.com/SchneiderElectricBuildings
-Grammatical Framework,grammaticalframework.org,Sweden,software_house,https://github.com/GrammaticalFramework
-Olink Proteomics,olink.com,Sweden,software_house,https://github.com/Olink-Proteomics
-Dexie,dexie.org,Sweden,software_house,https://github.com/dexie
-Knektium,wolley.se,Sweden,software_house,https://github.com/Knektium
-www.hack23.com,hack23.com,Sweden,software_house,https://github.com/Hack23
-Sveriges Radio,sverigesradio.se,Sweden,software_house,https://github.com/sverigesradio
-dbwebb.se,dbwebb.se,Sweden,software_house,https://github.com/dbwebb-se
-Konglig Datasektionen,datasektionen.se,Sweden,software_house,https://github.com/datasektionen
-"Uppsala University, Pharmacometrics Research Group",farmbio.uu.se,Sweden,software_house,https://github.com/UUPharmacometrics
-Bryntum,bryntum.com,Sweden,software_house,https://github.com/bryntum
-DigitalRoute,digitalroute.com,Sweden,software_house,https://github.com/digitalroute
-Nordnet Bank AB Private Organisation,nordnet.se,Sweden,software_house,https://github.com/nordnet-private
-Ordo One,ordo.one,Sweden,software_house,https://github.com/ordo-one
-Lime,lime-technologies.com,Sweden,software_house,https://github.com/Lundalogik
-Genomic Medicine Sweden,genomicmedicine.se,Sweden,software_house,https://github.com/genomic-medicine-sweden
-Funnel,funnel.io,Sweden,software_house,https://github.com/funnel-io
-Stunlock Studios,stunlock.com,Sweden,software_house,https://github.com/StunlockStudios
-Scaleout,scaleoutsystems.com,Sweden,software_house,https://github.com/scaleoutsystems
-Klarna Incubator,klarna.github.io,Sweden,software_house,https://github.com/klarna-incubator
-Didiyos,didiyos.com,Sweden,software_house,https://github.com/Didiyos
-Ansvar AI,ansvar.eu,Sweden,software_house,https://github.com/Ansvar-Systems
-Alp Electronix - R&D Services,alpelectronix.com,Sweden,software_house,https://github.com/alpelectronix
-elastisys,elastisys.com,Sweden,software_house,https://github.com/elastisys
-National Library of Sweden / KBLab,kb.se,Sweden,software_house,https://github.com/kb-labb
-Citerus AB,citerus.se,Sweden,software_house,https://github.com/citerus
-Vertel Sverige AB,vertel.se,Sweden,software_house,https://github.com/vertelab
-D-sektionen inom TLTH,dsek.se,Sweden,software_house,https://github.com/Dsek-LTH
-MySensors,mysensors.org,Sweden,software_house,https://github.com/mysensors
-Sundsvalls kommun,sundsvall.se,Sweden,software_house,https://github.com/Sundsvallskommun
-Fortnox Internal,fortnox.se,Sweden,software_house,https://github.com/fortnox-internal
-Försäkringskassan,forsakringskassan.se,Sweden,software_house,https://github.com/Forsakringskassan
-pharmb.io,pharmb.io,Sweden,software_house,https://github.com/pharmbio
-Winter Agency,winteragency.se,Sweden,agency,https://digitalagencynetwork.com/agency/winter-agency/
-Blue Hands Digital,bluehandsdigital.com,Sweden,agency,https://digitalagencynetwork.com/agency/blue-hands-digital/
-GO MO Group,gomogroup.com,Sweden,agency,https://digitalagencynetwork.com/agency/go-mo-group/
-BBH Stockholm,bartleboglehegarty.com,Sweden,agency,https://digitalagencynetwork.com/agency/bbh-stockholm/
-Several,several.club,Sweden,agency,https://digitalagencynetwork.com/agency/several/
-The Generation AB,thegeneration.se,Sweden,agency,https://digitalagencynetwork.com/agency/the-generation-ab/
-Strat Lab,sthlmstratlab.com,Sweden,agency,https://digitalagencynetwork.com/agency/strat-lab/
-Netsius,netsius.com,Sweden,agency,https://digitalagencynetwork.com/agency/netsius/
-Growth Hackers,growthhackers.se,Sweden,agency,https://digitalagencynetwork.com/agency/growth-hackers/
+name,website,country,city,type,source_url
+Spotify,spotify.github.io,Sweden,,software_house,https://github.com/spotify
+Mojang,mojang.com,Sweden,,software_house,https://github.com/Mojang
+Embark,embark.dev,Sweden,,software_house,https://github.com/EmbarkStudios
+Erlang/OTP,erlang.org,Sweden,,software_house,https://github.com/erlang
+Stakater,stakater.com,Sweden,,software_house,https://github.com/stakater
+"Robotics, Perception and Learning @KTH",kth.se,Sweden,,software_house,https://github.com/KTH-RPL
+Optimizely Content and Customized Commerce,optimizely.com,Sweden,,software_house,https://github.com/episerver
+Hopsworks,hopsworks.ai,Sweden,,software_house,https://github.com/logicalclocks
+rebase.energy,rebase.energy,Sweden,,software_house,https://github.com/rebase-energy
+School of Applied Technology - Stockholm,salt.study,Sweden,,software_house,https://github.com/saltsthlm
+EPPlus Software,epplussoftware.com,Sweden,,software_house,https://github.com/EPPlusSoftware
+Curity I/O,curity.io,Sweden,,software_house,https://github.com/curityio
+Tink,tink.com,Sweden,,software_house,https://github.com/tink-ab
+Clinical Genomics,clinical.scilifelab.se,Sweden,,software_house,https://github.com/Clinical-Genomics
+Viaplay Group,viaplaygroup.com,Sweden,,software_house,https://github.com/nentgroup
+scandiweb,scandiweb.com,Sweden,,software_house,https://github.com/scandiweb
+Omegapoint AB,omegapoint.se,Sweden,,software_house,https://github.com/Omegapoint
+Sana Labs,sanalabs.com,Sweden,,software_house,https://github.com/sanalabs
+SEB Open Source,sebgroup.com,Sweden,,software_house,https://github.com/seb-oss
+Tobii Pro,tobii.com,Sweden,,software_house,https://github.com/tobiipro
+European Centre for Disease Prevention and Control (ECDC),ecdc.europa.eu,Sweden,,software_house,https://github.com/EU-ECDC
+PicoTorrent,picotorrent.org,Sweden,,software_house,https://github.com/picotorrent
+AhaDNS,ahadns.com,Sweden,,software_house,https://github.com/AhaDNS
+Meth Meth Method,meth.js.org,Sweden,,software_house,https://github.com/meth-meth-method
+Bonnier News,bonniernews.se,Sweden,,software_house,https://github.com/BonnierNews
+Vaimo,vaimo.com,Sweden,,software_house,https://github.com/vaimo
+Lucid,luc.id,Sweden,,software_house,https://github.com/lucidhq
+Natural Cycles,naturalcycles.com,Sweden,,software_house,https://github.com/NaturalCycles
+Qred Bank AB,qred.com,Sweden,,software_house,https://github.com/qred
+VOI Technologies AB,voi.com,Sweden,,software_house,https://github.com/voiapp
+Kivra,kivra.com,Sweden,,software_house,https://github.com/kivra
+Hi3G Access Ab,tre.se,Sweden,,software_house,https://github.com/hi3g-access
+Leandro's Abstract Machines,abstractmachines.dev,Sweden,,software_house,https://github.com/AbstractMachinesLab
+TV4 Media,tv4.se,Sweden,,software_house,https://github.com/TV4
+Shortcut Labs,flic.io,Sweden,,software_house,https://github.com/50ButtonsEach
+Axolot Games,axolotgames.com,Sweden,,software_house,https://github.com/AxolotGames
+Cint,cint.com,Sweden,,software_house,https://github.com/Cint
+Data Exchange with Digital Identity Wallets,igrant.io,Sweden,,software_house,https://github.com/decentralised-dataexchange
+Open Vision API,openvisionapi.com,Sweden,,software_house,https://github.com/openvisionapi
+Sandberg lab,sandberglab.se,Sweden,,software_house,https://github.com/sandberg-lab
+Strawberry,strawberryhotels.com,Sweden,,software_house,https://github.com/eberrydigital
+Curbal Data Labs,curbal-data-labs,Sweden,,software_house,https://github.com/Curbal-Data-Labs
+LootLocker,lootlocker.com,Sweden,,software_house,https://github.com/lootlocker
+Normative,normative.io,Sweden,,software_house,https://github.com/normative-io
+Flowminder,flowminder.org,Sweden,,software_house,https://github.com/Flowminder
+Instabox AB,instabox.se,Sweden,,software_house,https://github.com/instabox
+Karolinska datalager och applikationsutveckling,karolinska.se,Sweden,,software_house,https://github.com/kardapp
+FossID,fossid.com,Sweden,,software_house,https://github.com/fossid-ab
+BookBeat,bookbeat.com,Sweden,,software_house,https://github.com/BookBeat
+Apparata AB,apparata.se,Sweden,,software_house,https://github.com/apparata
+Callista Enterprise,callistaenterprise.se,Sweden,,software_house,https://github.com/callistaenterprise
+Simtestlab Sweden AB,simtestlab.se,Sweden,,software_house,https://github.com/Simtestlab
+Chalmers Plasma Theory,ft.nephy.chalmers.se,Sweden,,software_house,https://github.com/chalmersplasmatheory
+Etraveli Group Technology,etraveligroup.com,Sweden,,software_house,https://github.com/etraveli
+Forza Football,forzafootball.com,Sweden,,software_house,https://github.com/forzafootball
+Antonelli Lab,antonelli-lab.net,Sweden,,software_house,https://github.com/AntonelliLab
+Pelagicore Group,pelagicore.com,Sweden,,software_house,https://github.com/Pelagicore
+TimeEdit,timeedit.com,Sweden,,software_house,https://github.com/timeedit
+BiG Network,bignetwork.se,Sweden,,software_house,https://github.com/BigNetwork
+Spinit AB,spinit.se,Sweden,,software_house,https://github.com/Spinit-AB
+Touchtech,touchtech.com,Sweden,,software_house,https://github.com/TouchtechAB
+Appspotr,appspotr.com,Sweden,,software_house,https://github.com/AppSpotr
+LED Alert Hackerspace,ledalert.org,Sweden,,software_house,https://github.com/ledalert
+Azure Voodoo,azurevoodoo.net,Sweden,,software_house,https://github.com/azurevoodoo
+Winningtemp,winningtemp.com,Sweden,,software_house,https://github.com/winningtemp
+CRAFT Academy,craftacademy.se,Sweden,,software_house,https://github.com/CraftAcademy
+Webbhuset,webbhuset.se,Sweden,,software_house,https://github.com/webbhuset
+Västtrafik AB,developer.vasttrafik.se,Sweden,,software_house,https://github.com/vasttrafik
+Lundgren+Lindqvist,lundgrenlindqvist.se,Sweden,,software_house,https://github.com/LundgrenLindqvist
+Stratsys,stratsys.com,Sweden,,software_house,https://github.com/stratsys
+Humly Edtech AB,humly.io,Sweden,,software_house,https://github.com/humly
+FrontEdge IT,frontedgeit.se,Sweden,,software_house,https://github.com/FrontEdgeIT
+Digital Grammars AB,digitalgrammars.com,Sweden,,software_house,https://github.com/DigitalGrammarsAB
+Wipcore,wipcore.se,Sweden,,software_house,https://github.com/Wipcore
+Annevo AB,annevo.se,Sweden,,software_house,https://github.com/Annevo
+Kntnt,kntnt.com,Sweden,,software_house,https://github.com/Kntnt
+IoT Chalmers,cse.chalmers.se,Sweden,,software_house,https://github.com/iot-chalmers
+nvh.group,nvh.group,Sweden,,software_house,https://github.com/tekniskakustik
+SpeedLedger,engineering.speedledger.com,Sweden,,software_house,https://github.com/speedledger
+Pontarius,pontarius.org,Sweden,,software_house,https://github.com/pontarius
+Nortical,nortical.io,Sweden,,software_house,https://github.com/Nortical
+Vixo AB,vixo.se,Sweden,,software_house,https://github.com/Vixo
+Geresdi Lab,geresdi-lab.org,Sweden,,software_house,https://github.com/Geresdi-lab
+NTI Johannebergs Programmeringsklubb,welovecode.xyz,Sweden,,software_house,https://github.com/ITGGoteborg
+Northern Lights Software (N0rthern L1ghts),northern-lights.net,Sweden,,software_house,https://github.com/N0rthernL1ghts
+Ejwa Software,ejwa.se,Sweden,,software_house,https://github.com/ejwa
+ustwo™,ustwo.com,Sweden,,software_house,https://github.com/ustwo
+BlockSettle,blocksettle.com,Sweden,,software_house,https://github.com/BlockSettle
+Appium Logics Solutions,appiumlogicssolutions.com,Sweden,,software_house,https://github.com/AppiumLogicsSolutions
+Sharkmob AB,sharkmob.com,Sweden,,software_house,https://github.com/sharkmob
+goDevBox,godevbox.com,Sweden,,software_house,https://github.com/godevbox
+Lovable,lovable.dev,Sweden,,software_house,https://github.com/GPT-Engineer-App
+nf-core,nf-co.re,Sweden,,software_house,https://github.com/nf-core
+Volvo Cars,volvocars.com,Sweden,,software_house,https://github.com/volvo-cars
+WebRTC,webrtc.org,Sweden,,software_house,https://github.com/webrtc
+Telia Company,teliacompany.com,Sweden,,software_house,https://github.com/telia-company
+Bitcraze,bitcraze.io,Sweden,,software_house,https://github.com/bitcraze
+MudBlazor,mudblazor.com,Sweden,,software_house,https://github.com/MudBlazor
+Klarna,klarna.com,Sweden,,software_house,https://github.com/klarna
+Midday,midday.ai,Sweden,,software_house,https://github.com/midday-ai
+Axis Communications,axis.com,Sweden,,software_house,https://github.com/AxisCommunications
+NuLink Network,nulink.org,Sweden,,software_house,https://github.com/NuLink-network
+Serverpod,serverpod.dev,Sweden,,software_house,https://github.com/serverpod
+CasparCG,casparcg.com,Sweden,,software_house,https://github.com/CasparCG
+OpenModelica,openmodelica.org,Sweden,,software_house,https://github.com/OpenModelica
+MultiMC,multimc.org,Sweden,,software_house,https://github.com/MultiMC
+Polestar,polestar.com,Sweden,,software_house,https://github.com/polestar
+Reversec Labs,labs.reversec.com,Sweden,,software_house,https://github.com/ReversecLabs
+renode,renode.io,Sweden,,software_house,https://github.com/renode
+EasyPark Group,easyparkgroup.com,Sweden,,software_house,https://github.com/easyparkgroup
+Qlik,qlik.com,Sweden,,software_house,https://github.com/qlik-trial
+flysas-tech,flysas.com,Sweden,,software_house,https://github.com/flysas-tech
+Robotics & AI Group at Luleå University of Technology,fieldrobotics.eu,Sweden,,software_house,https://github.com/LTU-RAI
+Bondtech AB,bondtech.se,Sweden,,software_house,https://github.com/BondtechAB
+Proxify Dev,career.proxify.io,Sweden,,software_house,https://github.com/proxify-dev
+Bithomp: XRP Explorer / Xahau Explorer,bithomp.com,Sweden,,software_house,https://github.com/Bithomp
+Einride,einride.tech,Sweden,,software_house,https://github.com/einride
+Noodl,noodl.net,Sweden,,software_house,https://github.com/noodlapp
+CodeWithAhsan,codewithahsan.dev,Sweden,,software_house,https://github.com/code-with-ahsan
+BankID,bankid.com,Sweden,,software_house,https://github.com/BankID
+Flightradar24.com,flightradar24.com,Sweden,,software_house,https://github.com/Flightradar24
+Agile Sensing and Intelligence Group (ASIG),kailaili.github.io,Sweden,,software_house,https://github.com/ASIG-X
+Säkerhetspolisen,sakerhetspolisen.se,Sweden,,software_house,https://github.com/sakerhetspolisen-gov
+Zetkin Foundation,zetkin.org,Sweden,,software_house,https://github.com/zetkin
+Schneider Electric Buildings,se.com,Sweden,,software_house,https://github.com/SchneiderElectricBuildings
+Grammatical Framework,grammaticalframework.org,Sweden,,software_house,https://github.com/GrammaticalFramework
+Olink Proteomics,olink.com,Sweden,,software_house,https://github.com/Olink-Proteomics
+Knektium,wolley.se,Sweden,,software_house,https://github.com/Knektium
+Sveriges Radio,sverigesradio.se,Sweden,,software_house,https://github.com/sverigesradio
+Nordnet Bank AB Private Organisation,nordnet.se,Sweden,,software_house,https://github.com/nordnet-private
+Ordo One,ordo.one,Sweden,,software_house,https://github.com/ordo-one
+Scaleout,scaleoutsystems.com,Sweden,,software_house,https://github.com/scaleoutsystems
+Klarna Incubator,klarna.github.io,Sweden,,software_house,https://github.com/klarna-incubator
+Alp Electronix - R&D Services,alpelectronix.com,Sweden,,software_house,https://github.com/alpelectronix
+National Library of Sweden / KBLab,kb.se,Sweden,,software_house,https://github.com/kb-labb
+Citerus AB,citerus.se,Sweden,,software_house,https://github.com/citerus
+MySensors,mysensors.org,Sweden,,software_house,https://github.com/mysensors
+Försäkringskassan,forsakringskassan.se,Sweden,,software_house,https://github.com/Forsakringskassan
+pharmb.io,pharmb.io,Sweden,,software_house,https://github.com/pharmbio
+UPPMAX,uppmax.uu.se,Sweden,,software_house,https://github.com/UPPMAX
+46elks,46elks.com,Sweden,,software_house,https://github.com/46elks
+Swedish Institute of Space Physics,irfu.se,Sweden,,software_house,https://github.com/irfu
+Repository for Q development,qusers.github.io,Sweden,,software_house,https://github.com/qusers
+The Uppsala NLP group,stp.lingfil.uu.se,Sweden,,software_house,https://github.com/UppsalaNLP
+Swedish Veterinary Agency,sva.se,Sweden,,software_house,https://github.com/SVA-SE
+Uppsala teknolog- och naturvetarkår,utn.se,Sweden,,software_house,https://github.com/UTNkar
+Materials Theory Division,physics.uu.se,Sweden,,software_house,https://github.com/uumaterialstheory
+Uppsala Conflict Data Program,ucdp.uu.se,Sweden,,software_house,https://github.com/UppsalaConflictDataProgram
+Uppsala Social Robotics Lab,usr-lab.github.io,Sweden,,software_house,https://github.com/usr-lab
+Uppsala Architecture Research Team,it.uu.se,Sweden,,software_house,https://github.com/uart
+Wählby Lab,user.it.uu.se,Sweden,,software_house,https://github.com/wahlby-lab
+Mimer Information Technology AB,mimer.com,Sweden,,software_house,https://github.com/mimersql
+InBiz,inbiz.se,Sweden,,software_house,https://github.com/InBizDev
+Vidhance,vidhance.com,Sweden,,software_house,https://github.com/vidhance
+Uppsala Datavetare,datavetenskap.nu,Sweden,,software_house,https://github.com/uppsaladatavetare
+Leif Andersson Lab,imbim.uu.se,Sweden,,software_house,https://github.com/LeifAnderssonLab
+Kaisa,kaisa.io,Sweden,,software_house,https://github.com/freespee
+Animech,animech.com,Sweden,,software_house,https://github.com/AnimechTechnologies
+"P4 Plan, formerly Hansoft",perforce.com,Sweden,,software_house,https://github.com/Hansoft
+Uppsala Genome Center,uu.se,Sweden,,software_house,https://github.com/UppsalaGenomeCenter
+Populate,populate.se,Sweden,,software_house,https://github.com/populate
+Scandinavian Physix AB,medmark.se,Sweden,,software_house,https://github.com/MedMark
+Qlok,qlok.se,Sweden,,software_house,https://github.com/Qlok
+burki-lab,burki-lab.net,Sweden,,software_house,https://github.com/burki-lab
+Interactive Solutions,interactivesolutions.se,Sweden,,software_house,https://github.com/interactive-solutions
+ICONICLI,iconicli.com,Sweden,,software_house,https://github.com/iconicli
+"Department of Informatics and Media, Uppsala University",im.uu.se,Sweden,,software_house,https://github.com/UppsalaIM
+SLU Global Bioinformatics Centre,sgbc.slu.se,Sweden,,software_house,https://github.com/SGBC
+Life-Link Friendship-Schools,life-link.org,Sweden,,software_house,https://github.com/lifelink1987
+Snowfall AB,snowfall.se,Sweden,,software_house,https://github.com/snowfallab
+Safir SDK Core,safirsdkcore.com,Sweden,,software_house,https://github.com/SafirSDK
+Dirac Research,dirac.com,Sweden,,software_house,https://github.com/DiracResearch
+Uppsalakai,uppsalakai.org,Sweden,,software_house,https://github.com/Uppsalakai
+Uppsala Clinical Research Center,ucr.uu.se,Sweden,,software_house,https://github.com/UppsalaClinicalResearchCenter
+Intellotel,intellotel.com,Sweden,,software_house,https://github.com/intellotel
+SNIC Science Cloud,cloud.snic.se,Sweden,,software_house,https://github.com/SNICScienceCloud
+Middle Turkic Database,middleturkic.lingfil.uu.se,Sweden,,software_house,https://github.com/Middle-Turkic-Database
+Productino,productino.com,Sweden,,software_house,https://github.com/Productino
+PH4 Labs,ph4labs.com,Sweden,,software_house,https://github.com/PH4Labs
+Vidview,imint.se,Sweden,,software_house,https://github.com/vidview
+Hacktiebolaget,hacktiebolaget.com,Sweden,,software_house,https://github.com/Hacktiebolaget
+AppWeb,appweb.se,Sweden,,software_house,https://github.com/AppWebSE
+Phosworks Digital Ideas,phosworks.com,Sweden,,software_house,https://github.com/Phosworks
+AdUp Sense,sensusuppsala.com,Sweden,,software_house,https://github.com/adup-sense
+Werc,werc.se,Sweden,,software_house,https://github.com/Werc1097
+Interbull Centre,interbull.org,Sweden,,software_house,https://github.com/interbull
+perq.me,perq.me,Sweden,,software_house,https://github.com/perqme
+Geological Survey of Sweden,sgu.se,Sweden,,software_house,https://github.com/Geological-Survey-of-Sweden
+Aesthetic Perception and Cognition,aestheticperceptioncognition.se,Sweden,,software_house,https://github.com/perceiving
+KFUM Uppsala Aikido,uppsalaaikido.se,Sweden,,software_house,https://github.com/uppsalaaikido
+Cogneco,cogneco.com,Sweden,,software_house,https://github.com/cogneco
+Certitrade AB,certitrade.se,Sweden,,software_house,https://github.com/certitrade
+Issuefab AB,issuefab.com,Sweden,,software_house,https://github.com/issuefab
+Cloudpress,cloudpress.org,Sweden,,software_house,https://github.com/cloudpress-team
+JOSEFIN LILJEQVIST AB,josefinliljeqvist.com,Sweden,,software_house,https://github.com/josefin-liljeqvist-ab
+Webbgaraget AB,webbgaraget.se,Sweden,,software_house,https://github.com/Webbgaraget
+raknid,raknid.com,Sweden,,software_house,https://github.com/raknid
+Vesicode AB,vesicode.com,Sweden,,software_house,https://github.com/vesicode
+Softrobot,softrobot.io,Sweden,,software_house,https://github.com/SoftRobotHQ
+Co-properties,co-properties.se,Sweden,,software_house,https://github.com/Co-Properties
+Uppsala Center for Prehospital Research,ucpr.se,Sweden,,software_house,https://github.com/uppsala-cpr
+Guru Audio,guruaudio.com,Sweden,,software_house,https://github.com/guru-audio
+Artdatabanken,artdatabanken.se,Sweden,,software_house,https://github.com/Artdatabanken
+1x,1x.com,Sweden,,software_house,https://github.com/1xInnovations
+nWise,nwise.se,Sweden,,software_house,https://github.com/nwisesweden
+Alwize AB,alwize.com,Sweden,,software_house,https://github.com/Alwize-AB
+Uppsala Biobank,uppsalabiobank.se,Sweden,,software_house,https://github.com/UppsalaBiobank
+PayFunc,payfunc.com,Sweden,,software_house,https://github.com/payfunc
+Spire,spire.se,Sweden,,software_house,https://github.com/SpireAB
+48h.Space,48h.space,Sweden,,software_house,https://github.com/navitaspace
+Highway to Business,highwaytobusiness.com,Sweden,,software_house,https://github.com/highwaytobusiness
+Väseterås Stad,vasteras.se,Sweden,,software_house,https://github.com/vasteras
+GO MO Group,gomogroup.com,Sweden,Stockholm,agency,https://digitalagencynetwork.com/agency/go-mo-group/
+Netsius,netsius.com,Sweden,Stockholm,agency,https://digitalagencynetwork.com/agency/netsius/

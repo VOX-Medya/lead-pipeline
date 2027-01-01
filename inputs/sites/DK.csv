@@ -1,275 +1,253 @@
-name,website,country,type,source_url
-Unity Technologies,unity.com,Denmark,software_house,https://github.com/Unity-Technologies
-Global Biodiversity Information Facility,gbif.org,Denmark,software_house,https://github.com/gbif
-TDC Brands,tdcbrands.dk,Denmark,software_house,https://github.com/nuuday
-DIKU,diku.dk,Denmark,software_house,https://github.com/diku-dk
-Jensen Group,molecularmodelingbasics.blogspot.dk,Denmark,software_house,https://github.com/jensengroup
-Copenhagen Atomics A/S,copenhagenatomics.com,Denmark,software_house,https://github.com/copenhagenatomics
-Milestone Systems,developer.milestonesys.com,Denmark,software_house,https://github.com/milestonesys
-European Environment Agency,eea.europa.eu,Denmark,software_house,https://github.com/eea
-Playdead,playdead.com,Denmark,software_house,https://github.com/playdeadgames
-Trifork,trifork.com,Denmark,software_house,https://github.com/trifork
-MOSEK ApS,mosek.com,Denmark,software_house,https://github.com/MOSEK
-RasmussenLab,cpr.ku.dk,Denmark,software_house,https://github.com/RasmussenLab
-Transparent Assessment Framework (TAF),taf.ices.dk,Denmark,software_house,https://github.com/ices-taf
-"Linderstrøm-Lang Centre for Protein Science, University of Copenhagen",www1.bio.ku.dk,Denmark,software_house,https://github.com/KULL-Centre
-AtomGraph,atomgraph.com,Denmark,software_house,https://github.com/AtomGraph
-Vivino,vivino.com,Denmark,software_house,https://github.com/Vivino
-Core WCF,corewcf.net,Denmark,software_house,https://github.com/CoreWCF
-Delegate A/S,delegateas.github.io,Denmark,software_house,https://github.com/delegateas
-Worksome,worksome.com,Denmark,software_house,https://github.com/worksome
-ICES Expert Groups,ices.dk,Denmark,software_house,https://github.com/ices-eg
-Corti,corti.ai,Denmark,software_house,https://github.com/corticph
-Copenhagen Research Platform (CARP),carp.dk,Denmark,software_house,https://github.com/carp-dk
-GEUS Glaciology and Climate,eng.geus.dk,Denmark,software_house,https://github.com/GEUS-Glaciology-and-Climate
-GameAnalytics,gameanalytics.com,Denmark,software_house,https://github.com/GameAnalytics
-DeepLearningDTU,deeplearningdtu.github.io,Denmark,software_house,https://github.com/DeepLearningDTU
-Det Kgl. Bibliotek,kb.dk,Denmark,software_house,https://github.com/kb-dk
-Veo,veo.co,Denmark,software_house,https://github.com/recoord
-SimNIBS,simnibs.org,Denmark,software_house,https://github.com/simnibs
-DR - Danish Broadcasting Corporation,dr.dk,Denmark,software_house,https://github.com/drdk
-Framna Denmark,framna.com,Denmark,software_house,https://github.com/framna-dk
-torso electronics,torsoelectronics.com,Denmark,software_house,https://github.com/torsoelectronics
-SKAARHOJ,skaarhoj.com,Denmark,software_house,https://github.com/SKAARHOJ
-Digitaliseringsstyrelsen,arkitektur.digst.dk,Denmark,software_house,https://github.com/digst
-Professor Morten Nielsen's Immunoinformatics and Machine Learning Lab at DTU Bioinformatics,healthtech.dtu.dk,Denmark,software_house,https://github.com/mnielLab
-DFDS,dfds.com,Denmark,software_house,https://github.com/dfds
-Septima,septima.dk,Denmark,software_house,https://github.com/Septima
-Inspari - a valantic company,inspari.dk,Denmark,software_house,https://github.com/Inspari
-Ageras,ageras.com,Denmark,software_house,https://github.com/ageras-com
-Heliconia Labs,heliconialabs.com,Denmark,software_house,https://github.com/heliconialabs
-Karnov Group,karnovgroup.com,Denmark,software_house,https://github.com/karnov
-Factbird,factbird.com,Denmark,software_house,https://github.com/FactbirdHQ
-EasyScience,easyscience.software,Denmark,software_house,https://github.com/easyscience
-TwentyThree,twentythree.com,Denmark,software_house,https://github.com/23
-Dawn Health,dawnhealth.com,Denmark,software_house,https://github.com/DawnHealthGit
-Falcon.io,falcon.io,Denmark,software_house,https://github.com/FalconSocial
-one.com,one.com,Denmark,software_house,https://github.com/One-com
-TeamOcean,nbi.ku.dk,Denmark,software_house,https://github.com/team-ocean
-Copenhagen Ruby Brigade,copenhagenrb.dk,Denmark,software_house,https://github.com/copenhagenrb
-ICE-Tech DK (Nordic Insurance Software),nisportal.com,Denmark,software_house,https://github.com/nisportal
-EyeTribe,dev.theeyetribe.com,Denmark,software_house,https://github.com/EyeTribe
-Labitat,labitat.dk,Denmark,software_house,https://github.com/labitat
-Teton AI,teton.ai,Denmark,software_house,https://github.com/Teton-ai
-Dreamdata,dreamdata.io,Denmark,software_house,https://github.com/dreamdata-io
-Famly,famly.co,Denmark,software_house,https://github.com/famly
-AnalogIO,cafeanalog.dk,Denmark,software_house,https://github.com/AnalogIO
-Signifly,signifly.com,Denmark,software_house,https://github.com/signifly
-CluedIn,cluedin.com,Denmark,software_house,https://github.com/CluedIn-io
-Simply.TV,simply.tv,Denmark,software_house,https://github.com/simplyservices
-AIRTAME,airtame.com,Denmark,software_house,https://github.com/airtame
-Kiosk,kiosk.show,Denmark,software_house,https://github.com/kihosk
-"Centre for Language Technology, University of Copenhagen",cst.ku.dk,Denmark,software_house,https://github.com/kuhumcst
-Andersson lab,anderssonlab.org,Denmark,software_house,https://github.com/anderssonlab
-Analyse & Tal,ogtal.dk,Denmark,software_house,https://github.com/ogtal
-Protwis project,gloriamgroup.org,Denmark,software_house,https://github.com/protwis
-Hovgaard Games,hovgaard.com,Denmark,software_house,https://github.com/hovgaardgames
-youSee ,yousee.dk,Denmark,software_house,https://github.com/YouSee
-Hyperdivision,hyperdivision.dk,Denmark,software_house,https://github.com/hyperdivision
-Inviso,inviso.dk,Denmark,software_house,https://github.com/Invisodk
-Cosmic Dawn Center - KU / DTU-Space,dawn.nbi.ku.dk,Denmark,software_house,https://github.com/dawn-cph
-CITA,royaldanishacademy.com,Denmark,software_house,https://github.com/CITA-cph
-Ekstra Bladet,eb.dk,Denmark,software_house,https://github.com/ebanalyse
-Brickman Lab,renew.ku.dk,Denmark,software_house,https://github.com/brickmanlab
-Iconfinder,iconfinder.com,Denmark,software_house,https://github.com/iconfinder
-Oak Digital,oakdigital.dk,Denmark,software_house,https://github.com/Oak-Digital
-Criipto,criipto.com,Denmark,software_house,https://github.com/criipto
-Clerk.io,clerk.io,Denmark,software_house,https://github.com/clerkio
-Adapt Group,adaptagency.com,Denmark,software_house,https://github.com/adaptdk
-UNOPS,unops.org,Denmark,software_house,https://github.com/UNOPS
-Spirii,spirii.com,Denmark,software_house,https://github.com/spiriidk
-Connected Cars,connectedcars.io,Denmark,software_house,https://github.com/connectedcars
-Charlie Tango,charlietango.dk,Denmark,software_house,https://github.com/charlie-tango
-KOMBIT,kombit.dk,Denmark,software_house,https://github.com/kombit
-Infare Solutions A/S,infare.com,Denmark,software_house,https://github.com/InfareSolutions
-Forecast,forecast.app,Denmark,software_house,https://github.com/Forecast-it
-SMC-AAU-CPH,smc.aau.dk,Denmark,software_house,https://github.com/SMC-AAU-CPH
-Cinemataztic,cinemataztic.com,Denmark,software_house,https://github.com/cinemataztic
- maragu,maragu.dev,Denmark,software_house,https://github.com/maragudk
-Rebus,rebus.fm,Denmark,software_house,https://github.com/rebus-org
-Embodied Computation group,the-ecg.org,Denmark,software_house,https://github.com/embodied-computation-group
-Center for Humanities Computing Aarhus,chc.au.dk,Denmark,software_house,https://github.com/centre-for-humanities-computing
-Logic and Semantics @ Aarhus University,cs.au.dk,Denmark,software_house,https://github.com/logsem
-OpenAIRLab,ece.au.dk,Denmark,software_house,https://github.com/open-airlab
-Dynamicweb Software A/S,dynamicweb.com,Denmark,software_house,https://github.com/dynamicweb
-Steno Diabetes Center Aarhus,steno-aarhus.github.io,Denmark,software_house,https://github.com/steno-aarhus
-ITK Development,itk.aarhus.dk,Denmark,software_house,https://github.com/itk-dev
-ILAB,chrismathys.com,Denmark,software_house,https://github.com/ilabcode
-42futures,42futures.com,Denmark,software_house,https://github.com/42futures
-Cultural Data Science - Aarhus University,bachelor.au.dk,Denmark,software_house,https://github.com/CDS-AU-DK
-Social Dynamics in the Ancient Mediterranean,sdam.au.dk,Denmark,software_house,https://github.com/sdam-au
-Vertica,vertica.dk,Denmark,software_house,https://github.com/vertica-as
-Nabto,nabto.com,Denmark,software_house,https://github.com/nabto
-Enterspeed,enterspeed.com,Denmark,software_house,https://github.com/enterspeedhq
-"PSYCOP, Aarhus Psychiatry Research",psykiatrien.rm.dk,Denmark,software_house,https://github.com/Aarhus-Psychiatry-Research
-"ITK Tech Lab, Aarhus Kommune",iot.aarhus.dk,Denmark,software_house,https://github.com/ITKTechLab
-Open Space Aarhus,osaa.dk,Denmark,software_house,https://github.com/openspaceaarhus
-Aarhus Stadsarkiv,aarhusstadsarkiv.dk,Denmark,software_house,https://github.com/aarhusstadsarkiv
-Makeable ApS,makeable.dk,Denmark,software_house,https://github.com/makeabledk
-Nuntio,nuntio.io,Denmark,software_house,https://github.com/nuntiodev
-Neurospace,neurospace.io,Denmark,software_house,https://github.com/neurospaceio
-Kanpla,kanpla.dk,Denmark,software_house,https://github.com/Kanpla
-GenomeDK,genome.au.dk,Denmark,software_house,https://github.com/GenomeDK
-Plecto,plecto.com,Denmark,software_house,https://github.com/plecto
-Mindway AI,mindway.ai,Denmark,software_house,https://github.com/mindway-ai
-EG BRS,eg.dk,Denmark,software_house,https://github.com/EG-BRS
-TASOC,tasoc.dk,Denmark,software_house,https://github.com/tasoc
-XL-Byg Brejnholt,brejnholt.dk,Denmark,software_house,https://github.com/BrejnholtIT
-Mercura,mercura.io,Denmark,software_house,https://github.com/mercura-aps
-Nobly,nobly.dk,Denmark,software_house,https://github.com/NoblyDk
-Andersen Lab for Biomolecular Design,andersen-lab.dk,Denmark,software_house,https://github.com/esa-lab
-AutoUncle,autouncle.com,Denmark,software_house,https://github.com/AutoUncle
-Aarhus Particle Therapy Group,phys.au.dk,Denmark,software_house,https://github.com/APTG
-Mat/Fys-Tutorforeningen,matfystutor.dk,Denmark,software_house,https://github.com/matfystutor
-iPaper,ipaper.io,Denmark,software_house,https://github.com/iPaper
-webnuts,webnuts.com,Denmark,software_house,https://github.com/webnuts
-WeDoBooks A/S,wedobooks.io,Denmark,software_house,https://github.com/wedobooks
-AarhusBibliotekerne,aakb.dk,Denmark,software_house,https://github.com/aakb
-Sepior,sepior.com,Denmark,software_house,https://github.com/Sepior
-omiics,omiics.com,Denmark,software_house,https://github.com/omiics
-AARHUS TECH,aarhustech.dk,Denmark,software_house,https://github.com/AARHUS-TECH
-M2Film,m2film.dk,Denmark,software_house,https://github.com/m2film
-Academy,academy.beer,Denmark,software_house,https://github.com/beeracademy
-BSides Aarhus,bsidesaarhus.dk,Denmark,software_house,https://github.com/BSides-Aarhus
-Vokseværk,vokseverk.dk,Denmark,software_house,https://github.com/vokseverk
-Orbit Online A/S,orbit.online,Denmark,software_house,https://github.com/orbit-online
-BIM7AA,bim7aa.dk,Denmark,software_house,https://github.com/BIM7AA
-Not Rocket Science™,notrocketscience.dk,Denmark,software_house,https://github.com/not-rocket-science-aps
-No Zebra,nozebra.dk,Denmark,software_house,https://github.com/nozebra
-Reshopper,reshopper.com,Denmark,software_house,https://github.com/reshopper
-Aarhus University Community of Researchers Using Open Software,cru.au.dk,Denmark,software_house,https://github.com/au-cru
-Gejst Studio,gejststudio.com,Denmark,software_house,https://github.com/Gejst-Studio
-Mobaro A/S,app.mobaro.com,Denmark,software_house,https://github.com/MobaroIT
-Tundra,t.undra.org,Denmark,software_house,https://github.com/tundra-archived
-Anyday,anyday.io,Denmark,software_house,https://github.com/anyday-payments
-Stoked,thisisstoked.com,Denmark,software_house,https://github.com/thisisstoked
-src.agency,src.agency,Denmark,software_house,https://github.com/srcagency
-Vokalo,vokalo.io,Denmark,software_house,https://github.com/vokaloio
-SkovNielsen,skov-nielsen.dk,Denmark,software_house,https://github.com/SkovNielsen
-Krifa,krifa.dk,Denmark,software_house,https://github.com/krifa
-Carswip,carswip.com,Denmark,software_house,https://github.com/carswip
-8Kilo,8kilo.dk,Denmark,software_house,https://github.com/8kilo
-Center of Functionally Integrative Neuroscience (CFIN),cfin.au.dk,Denmark,software_house,https://github.com/CFIN
-DeIC National Cultural Heritage Cluster,kulturarvscluster.dk,Denmark,software_house,https://github.com/Kulturarvscluster
-mineisyours,mineisyours.dk,Denmark,software_house,https://github.com/mineisyoursdk
-Boligbesked.dk ApS,boligbesked.com,Denmark,software_house,https://github.com/boligbesked
-Kunsthal Aarhus,kunsthalaarhus.dk,Denmark,software_house,https://github.com/Kunsthal-Aarhus
-Reccoon,reccoon.dk,Denmark,software_house,https://github.com/reccoondk
-Emento A/S,emento.dk,Denmark,software_house,https://github.com/EmentoDev
-Arnsbo Group,arnsbogroup.com,Denmark,software_house,https://github.com/arnsbogroup
-Asklandd,asklandd.dk,Denmark,software_house,https://github.com/asklandd
-Epic on Repeat,epiconrepeat.com,Denmark,software_house,https://github.com/epic-on-repeat
-Pitcherific,pitcherific.com,Denmark,software_house,https://github.com/Pitcherific
-La Luna Studio,laluna.io,Denmark,software_house,https://github.com/lalunastudio
-gaia-astro,silkedainese.github.io,Denmark,software_house,https://github.com/gaia-astro
-Kemipilot,kemipilot.com,Denmark,software_house,https://github.com/kemipilot
-Amero Business,amero.dk,Denmark,software_house,https://github.com/AmeroBusiness
-reQbo ApS,reqbo.com,Denmark,software_house,https://github.com/reqbo
-Pravda ,pravda.dk,Denmark,software_house,https://github.com/PravdaDigital
-Aarhus PHP,aarhusphp.dk,Denmark,software_house,https://github.com/aarhusphp
-Tapp,tapp.dk,Denmark,software_house,https://github.com/tappdk
-Brackeys,brackeys.com,Denmark,software_house,https://github.com/Brackeys
-The LEGO Group,lego.com,Denmark,software_house,https://github.com/LEGO
-SubtitleEdit,nikse.dk,Denmark,software_house,https://github.com/SubtitleEdit
-Universal Robots A/S,docs.universal-robots.com,Denmark,software_house,https://github.com/UniversalRobots
-Elm,elm-lang.org,Denmark,software_house,https://github.com/elm
-Inochi2D,inochi2d.com,Denmark,software_house,https://github.com/Inochi2D
-Umbraco HQ,umbraco.com,Denmark,software_house,https://github.com/umbraco
-Electricity Maps,electricitymaps.com,Denmark,software_house,https://github.com/electricitymaps
-Unfolded Circle,unfoldedcircle.com,Denmark,software_house,https://github.com/unfoldedcircle
-Forged Alliance Forever,faforever.com,Denmark,software_house,https://github.com/FAForever
-OpenIAP ApS,openiap.io,Denmark,software_house,https://github.com/open-rpa
-HackYourFuture Denmark,hackyourfuture.dk,Denmark,software_house,https://github.com/HackYourFuture-CPH
-BESTSELLER,bestseller.tech,Denmark,software_house,https://github.com/BESTSELLER
-VELUX A/S,velux.com,Denmark,software_house,https://github.com/VELUX
-Vestas,vestas.com,Denmark,software_house,https://github.com/vestas
-Klimadatastyrelsen,klimadatastyrelsen.dk,Denmark,software_house,https://github.com/Klimadatastyrelsen
-DOAJ,doaj.org,Denmark,software_house,https://github.com/DOAJ
-RatOS,os.ratrig.com,Denmark,software_house,https://github.com/Rat-OS
-AutoPi.io,autopi.io,Denmark,software_house,https://github.com/autopi-io
-Novonesis Digital,novonesis.com,Denmark,software_house,https://github.com/novozymes-digital
-Trustpilot,trustpilot.com,Denmark,software_house,https://github.com/trustpilot
-DSB,dsb.dk,Denmark,software_house,https://github.com/DanskeStatsbaner
-Nordcraft,nordcraft.com,Denmark,software_house,https://github.com/nordcraftengine
-DTU Biosustain,biosustain.dtu.dk,Denmark,software_house,https://github.com/biosustain
-DTU Wind Energy,vindenergi.dtu.dk,Denmark,software_house,https://github.com/DTUWindEnergy
-Acadia Engineering,acadia.engineering,Denmark,software_house,https://github.com/acadia-engineering
-Rokoko ,rokoko.com,Denmark,software_house,https://github.com/Rokoko
-SKAT,skat.dk,Denmark,software_house,https://github.com/skat
-TV 2 Danmark,tv2.dk,Denmark,software_house,https://github.com/tv2
-Carlsberg GBS,carlsberggroup.com,Denmark,software_house,https://github.com/CarlsbergGBS
-Lunar,lunar.app,Denmark,software_house,https://github.com/lunarway
-Alexandra Institute,alexandra.dk,Denmark,software_house,https://github.com/alexandrainst
-Webhook.site,webhook.site,Denmark,software_house,https://github.com/webhooksite
-Technical University of Denmark,dtu.dk,Denmark,software_house,https://github.com/dtudk
-OSINTer,osinter.dk,Denmark,software_house,https://github.com/OSINTer-Platform
-Nykredit,nykredit.dk,Denmark,software_house,https://github.com/Nykredit-public
-Queue-it,queue-it.com,Denmark,software_house,https://github.com/queueit
-Programmer Network,programmer.network,Denmark,software_house,https://github.com/Programmer-Network
-Monta,monta.com,Denmark,software_house,https://github.com/monta-app
-Siteimprove,siteimprove.com,Denmark,software_house,https://github.com/Siteimprove
-GomSpace,gomspace.com,Denmark,software_house,https://github.com/GomSpace
-Tutu,walt.is,Denmark,software_house,https://github.com/tutu-wallet
-ZeroNorth,zeronorth.com,Denmark,software_house,https://github.com/0north
-Arconia,arconia.io,Denmark,software_house,https://github.com/arconia-io
-Enigmatica Modpacks,wiki.enigmatica.net,Denmark,software_house,https://github.com/EnigmaticaModpacks
-TKJ Electronics,tkjelectronics.com,Denmark,software_house,https://github.com/TKJElectronics
-OneNNIT,nnit.com,Denmark,software_house,https://github.com/oneNNIT
-CAVI,cavi.au.dk,Denmark,software_house,https://github.com/cavi-au
-OS2 – Offentligt Digitaliseringsfællesskab,os2.eu,Denmark,software_house,https://github.com/OS2offdig
-Onomondo,onomondo.com,Denmark,software_house,https://github.com/onomondo
-BioContextAI,biocontext.ai,Denmark,software_house,https://github.com/biocontext-ai
-NERDS,nerds.itu.dk,Denmark,software_house,https://github.com/NERDSITU
-Visma e-conomic a/s,e-conomic.com,Denmark,software_house,https://github.com/e-conomic
-Awesome Panel,awesome-panel.org,Denmark,software_house,https://github.com/awesome-panel
-C Programming,c-programming.aydos.de,Denmark,software_house,https://github.com/dtucprog
-Trackman A/S,trackman.com,Denmark,software_house,https://github.com/TrackMan
-Steinwurf ApS,http:steinwurf.com,Denmark,software_house,https://github.com/steinwurf
-AnyBody Repositories,anybodytech.com,Denmark,software_house,https://github.com/AnyBody
-Obmondo,obmondo.com,Denmark,software_house,https://github.com/Obmondo
-Phishing Club,phishing.club,Denmark,software_house,https://github.com/phishingclub
-Blockchain Help,blockchainhelp.eu,Denmark,software_house,https://github.com/blockchainhelp-eu
-DTU Acoustic Technology Group,act.elektro.dtu.dk,Denmark,software_house,https://github.com/dtu-act
-R for Bio Data Science 2026,r4bds.github.io,Denmark,software_house,https://github.com/rforbiodatascience26
-Statens Serum Institut,ssi.dk,Denmark,software_house,https://github.com/ssi-dk
-DBC,dbc.dk,Denmark,software_house,https://github.com/DBCDK
-SEGES Innovation,seges.dk,Denmark,software_house,https://github.com/segesdk
-Health Data Science Sandbox,hds-sandbox.github.io,Denmark,software_house,https://github.com/hds-sandbox
-Danish Technological Institute,teknologisk.dk,Denmark,software_house,https://github.com/teknologisk-institut
-AAU Satlab,satlab.aau.dk,Denmark,software_house,https://github.com/aausat
-DTU Energy,energy.dtu.dk,Denmark,software_house,https://github.com/dtu-energy
-Digital Biotechnology Lab,digital-biotechnology.com,Denmark,software_house,https://github.com/DigBioLab
-Apex Studios,fivem.apx-studios.com,Denmark,software_house,https://github.com/apx-studios
-Rig.dev,rig.dev,Denmark,software_house,https://github.com/rigdev
-NaviPartner,navipartner.com,Denmark,software_house,https://github.com/navipartner
-McStas and McXtrace (McCode),mccode.org,Denmark,software_house,https://github.com/mccode-dev
-Secomea Dev,secomea.com,Denmark,software_house,https://github.com/secomea-dev
-QPIT,fysik.dtu.dk,Denmark,software_house,https://github.com/qpit
-Scalepoint,scalepoint.com,Denmark,software_house,https://github.com/scalepoint
-Rockwool,rockwool.com,Denmark,software_house,https://github.com/RockwoolDigital
-NobodyWho,nobodywho.ai,Denmark,software_house,https://github.com/nobodywho-ooo
-Kalmarunionen,kalmarunionen.dk,Denmark,software_house,https://github.com/kalmarunionenctf
-Planday Company,planday.com,Denmark,software_house,https://github.com/planday-corp
-Summer - The AI Game Engine,summerengine.com,Denmark,software_house,https://github.com/SummerEngine
-GeoGenetics,globe.ku.dk,Denmark,software_house,https://github.com/GeoGenetics
-Directions For Partners,directionsforpartners.com,Denmark,software_house,https://github.com/directions4partners
-Bitfield Audio,bitfieldaudio.com,Denmark,software_house,https://github.com/bitfieldaudio
-The Tech Collective,thetechcollective.eu,Denmark,software_house,https://github.com/thetechcollective-archived
-Novo Nordisk Foundation Quantum Computing Programme,nqcp.ku.dk,Denmark,software_house,https://github.com/NQCP
-Flatpay ApS,flatpay.com,Denmark,software_house,https://github.com/FLATPAY-DK
-Lundbeck Corporate IT,lundbeck.com,Denmark,software_house,https://github.com/Lundbeck-CorporateIT
-adolphin Org™  ✅,adolphin.ibco.dob.jp,Denmark,software_house,https://github.com/adolphin-org
-WR MEDIA,wrmedia.dk,Denmark,agency,https://digitalagencynetwork.com/agency/wr-media/
-Besa Digital,besadigital.dk,Denmark,agency,https://digitalagencynetwork.com/agency/besa-digital/
-Trigger Growth,triggergrowth.com,Denmark,agency,https://digitalagencynetwork.com/agency/trigger-growth/
-Essencius,essencius.dk,Denmark,agency,https://digitalagencynetwork.com/agency/essencius/
-Crown Tech,crowntech.dk,Denmark,agency,https://digitalagencynetwork.com/agency/crown-tech/
-Kubb&amp;Co,kubbco.com,Denmark,agency,https://digitalagencynetwork.com/agency/kubbco/
-Granyon,granyon.com,Denmark,agency,https://digitalagencynetwork.com/agency/granyon/
-B5 Digital,b5digital.dk,Denmark,agency,https://digitalagencynetwork.com/agency/b5-digital/
-Spinnaker Nordic,spinnakernordic.com,Denmark,agency,https://digitalagencynetwork.com/agency/spinnaker-nordic/
-Kvalifik,kvalifik.dk,Denmark,agency,https://digitalagencynetwork.com/agency/kvalifik/
-Blixt &amp; Dunder,blixtdunder.com,Denmark,agency,https://digitalagencynetwork.com/agency/blixt-dunder/
-WinWin Media,winwinmedia.io,Denmark,agency,https://digitalagencynetwork.com/agency/winwin-media/
-PurpleFire,purplefire.io,Denmark,agency,https://digitalagencynetwork.com/agency/purplefire/
-Morningtrain,morningtrain.dk,Denmark,agency,https://digitalagencynetwork.com/agency/morningtrain/
+name,website,country,city,type,source_url
+Unity Technologies,unity.com,Denmark,,software_house,https://github.com/Unity-Technologies
+Global Biodiversity Information Facility,gbif.org,Denmark,,software_house,https://github.com/gbif
+TDC Brands,tdcbrands.dk,Denmark,,software_house,https://github.com/nuuday
+Jensen Group,molecularmodelingbasics.blogspot.dk,Denmark,,software_house,https://github.com/jensengroup
+Milestone Systems,developer.milestonesys.com,Denmark,,software_house,https://github.com/milestonesys
+European Environment Agency,eea.europa.eu,Denmark,,software_house,https://github.com/eea
+Playdead,playdead.com,Denmark,,software_house,https://github.com/playdeadgames
+Transparent Assessment Framework (TAF),taf.ices.dk,Denmark,,software_house,https://github.com/ices-taf
+AtomGraph,atomgraph.com,Denmark,,software_house,https://github.com/AtomGraph
+Vivino,vivino.com,Denmark,,software_house,https://github.com/Vivino
+Core WCF,corewcf.net,Denmark,,software_house,https://github.com/CoreWCF
+Delegate A/S,delegateas.github.io,Denmark,,software_house,https://github.com/delegateas
+Worksome,worksome.com,Denmark,,software_house,https://github.com/worksome
+ICES Expert Groups,ices.dk,Denmark,,software_house,https://github.com/ices-eg
+Corti,corti.ai,Denmark,,software_house,https://github.com/corticph
+DeepLearningDTU,deeplearningdtu.github.io,Denmark,,software_house,https://github.com/DeepLearningDTU
+SimNIBS,simnibs.org,Denmark,,software_house,https://github.com/simnibs
+torso electronics,torsoelectronics.com,Denmark,,software_house,https://github.com/torsoelectronics
+DFDS,dfds.com,Denmark,,software_house,https://github.com/dfds
+Ageras,ageras.com,Denmark,,software_house,https://github.com/ageras-com
+Heliconia Labs,heliconialabs.com,Denmark,,software_house,https://github.com/heliconialabs
+Factbird,factbird.com,Denmark,,software_house,https://github.com/FactbirdHQ
+Falcon.io,falcon.io,Denmark,,software_house,https://github.com/FalconSocial
+Copenhagen Ruby Brigade,copenhagenrb.dk,Denmark,,software_house,https://github.com/copenhagenrb
+ICE-Tech DK (Nordic Insurance Software),nisportal.com,Denmark,,software_house,https://github.com/nisportal
+EyeTribe,dev.theeyetribe.com,Denmark,,software_house,https://github.com/EyeTribe
+Labitat,labitat.dk,Denmark,,software_house,https://github.com/labitat
+Famly,famly.co,Denmark,,software_house,https://github.com/famly
+CluedIn,cluedin.com,Denmark,,software_house,https://github.com/CluedIn-io
+Kiosk,kiosk.show,Denmark,,software_house,https://github.com/kihosk
+Protwis project,gloriamgroup.org,Denmark,,software_house,https://github.com/protwis
+Hovgaard Games,hovgaard.com,Denmark,,software_house,https://github.com/hovgaardgames
+youSee ,yousee.dk,Denmark,,software_house,https://github.com/YouSee
+Hyperdivision,hyperdivision.dk,Denmark,,software_house,https://github.com/hyperdivision
+Inviso,inviso.dk,Denmark,,software_house,https://github.com/Invisodk
+Iconfinder,iconfinder.com,Denmark,,software_house,https://github.com/iconfinder
+Charlie Tango,charlietango.dk,Denmark,,software_house,https://github.com/charlie-tango
+Infare Solutions A/S,infare.com,Denmark,,software_house,https://github.com/InfareSolutions
+Forecast,forecast.app,Denmark,,software_house,https://github.com/Forecast-it
+SMC-AAU-CPH,smc.aau.dk,Denmark,,software_house,https://github.com/SMC-AAU-CPH
+Cinemataztic,cinemataztic.com,Denmark,,software_house,https://github.com/cinemataztic
+Dynamicweb Software A/S,dynamicweb.com,Denmark,,software_house,https://github.com/dynamicweb
+ILAB,chrismathys.com,Denmark,,software_house,https://github.com/ilabcode
+Cultural Data Science - Aarhus University,bachelor.au.dk,Denmark,,software_house,https://github.com/CDS-AU-DK
+"PSYCOP, Aarhus Psychiatry Research",psykiatrien.rm.dk,Denmark,,software_house,https://github.com/Aarhus-Psychiatry-Research
+Open Space Aarhus,osaa.dk,Denmark,,software_house,https://github.com/openspaceaarhus
+Nuntio,nuntio.io,Denmark,,software_house,https://github.com/nuntiodev
+GenomeDK,genome.au.dk,Denmark,,software_house,https://github.com/GenomeDK
+TASOC,tasoc.dk,Denmark,,software_house,https://github.com/tasoc
+XL-Byg Brejnholt,brejnholt.dk,Denmark,,software_house,https://github.com/BrejnholtIT
+Andersen Lab for Biomolecular Design,andersen-lab.dk,Denmark,,software_house,https://github.com/esa-lab
+AutoUncle,autouncle.com,Denmark,,software_house,https://github.com/AutoUncle
+webnuts,webnuts.com,Denmark,,software_house,https://github.com/webnuts
+Sepior,sepior.com,Denmark,,software_house,https://github.com/Sepior
+BSides Aarhus,bsidesaarhus.dk,Denmark,,software_house,https://github.com/BSides-Aarhus
+BIM7AA,bim7aa.dk,Denmark,,software_house,https://github.com/BIM7AA
+Reshopper,reshopper.com,Denmark,,software_house,https://github.com/reshopper
+Aarhus University Community of Researchers Using Open Software,cru.au.dk,Denmark,,software_house,https://github.com/au-cru
+Mobaro A/S,app.mobaro.com,Denmark,,software_house,https://github.com/MobaroIT
+Tundra,t.undra.org,Denmark,,software_house,https://github.com/tundra-archived
+Vokalo,vokalo.io,Denmark,,software_house,https://github.com/vokaloio
+SkovNielsen,skov-nielsen.dk,Denmark,,software_house,https://github.com/SkovNielsen
+Krifa,krifa.dk,Denmark,,software_house,https://github.com/krifa
+Carswip,carswip.com,Denmark,,software_house,https://github.com/carswip
+8Kilo,8kilo.dk,Denmark,,software_house,https://github.com/8kilo
+DeIC National Cultural Heritage Cluster,kulturarvscluster.dk,Denmark,,software_house,https://github.com/Kulturarvscluster
+mineisyours,mineisyours.dk,Denmark,,software_house,https://github.com/mineisyoursdk
+Boligbesked.dk ApS,boligbesked.com,Denmark,,software_house,https://github.com/boligbesked
+Reccoon,reccoon.dk,Denmark,,software_house,https://github.com/reccoondk
+Asklandd,asklandd.dk,Denmark,,software_house,https://github.com/asklandd
+Epic on Repeat,epiconrepeat.com,Denmark,,software_house,https://github.com/epic-on-repeat
+gaia-astro,silkedainese.github.io,Denmark,,software_house,https://github.com/gaia-astro
+reQbo ApS,reqbo.com,Denmark,,software_house,https://github.com/reqbo
+Aarhus PHP,aarhusphp.dk,Denmark,,software_house,https://github.com/aarhusphp
+Tapp,tapp.dk,Denmark,,software_house,https://github.com/tappdk
+Brackeys,brackeys.com,Denmark,,software_house,https://github.com/Brackeys
+The LEGO Group,lego.com,Denmark,,software_house,https://github.com/LEGO
+SubtitleEdit,nikse.dk,Denmark,,software_house,https://github.com/SubtitleEdit
+Universal Robots A/S,docs.universal-robots.com,Denmark,,software_house,https://github.com/UniversalRobots
+Elm,elm-lang.org,Denmark,,software_house,https://github.com/elm
+Inochi2D,inochi2d.com,Denmark,,software_house,https://github.com/Inochi2D
+Electricity Maps,electricitymaps.com,Denmark,,software_house,https://github.com/electricitymaps
+Forged Alliance Forever,faforever.com,Denmark,,software_house,https://github.com/FAForever
+OpenIAP ApS,openiap.io,Denmark,,software_house,https://github.com/open-rpa
+BESTSELLER,bestseller.tech,Denmark,,software_house,https://github.com/BESTSELLER
+VELUX A/S,velux.com,Denmark,,software_house,https://github.com/VELUX
+Vestas,vestas.com,Denmark,,software_house,https://github.com/vestas
+RatOS,os.ratrig.com,Denmark,,software_house,https://github.com/Rat-OS
+Novonesis Digital,novonesis.com,Denmark,,software_house,https://github.com/novozymes-digital
+Trustpilot,trustpilot.com,Denmark,,software_house,https://github.com/trustpilot
+DSB,dsb.dk,Denmark,,software_house,https://github.com/DanskeStatsbaner
+Nordcraft,nordcraft.com,Denmark,,software_house,https://github.com/nordcraftengine
+DTU Wind Energy,vindenergi.dtu.dk,Denmark,,software_house,https://github.com/DTUWindEnergy
+Acadia Engineering,acadia.engineering,Denmark,,software_house,https://github.com/acadia-engineering
+Rokoko ,rokoko.com,Denmark,,software_house,https://github.com/Rokoko
+SKAT,skat.dk,Denmark,,software_house,https://github.com/skat
+TV 2 Danmark,tv2.dk,Denmark,,software_house,https://github.com/tv2
+Carlsberg GBS,carlsberggroup.com,Denmark,,software_house,https://github.com/CarlsbergGBS
+Alexandra Institute,alexandra.dk,Denmark,,software_house,https://github.com/alexandrainst
+Webhook.site,webhook.site,Denmark,,software_house,https://github.com/webhooksite
+Technical University of Denmark,dtu.dk,Denmark,,software_house,https://github.com/dtudk
+Nykredit,nykredit.dk,Denmark,,software_house,https://github.com/Nykredit-public
+Programmer Network,programmer.network,Denmark,,software_house,https://github.com/Programmer-Network
+Monta,monta.com,Denmark,,software_house,https://github.com/monta-app
+Siteimprove,siteimprove.com,Denmark,,software_house,https://github.com/Siteimprove
+Tutu,walt.is,Denmark,,software_house,https://github.com/tutu-wallet
+Arconia,arconia.io,Denmark,,software_house,https://github.com/arconia-io
+Enigmatica Modpacks,wiki.enigmatica.net,Denmark,,software_house,https://github.com/EnigmaticaModpacks
+TKJ Electronics,tkjelectronics.com,Denmark,,software_house,https://github.com/TKJElectronics
+Onomondo,onomondo.com,Denmark,,software_house,https://github.com/onomondo
+BioContextAI,biocontext.ai,Denmark,,software_house,https://github.com/biocontext-ai
+Awesome Panel,awesome-panel.org,Denmark,,software_house,https://github.com/awesome-panel
+C Programming,c-programming.aydos.de,Denmark,,software_house,https://github.com/dtucprog
+Steinwurf ApS,http:steinwurf.com,Denmark,,software_house,https://github.com/steinwurf
+AnyBody Repositories,anybodytech.com,Denmark,,software_house,https://github.com/AnyBody
+Phishing Club,phishing.club,Denmark,,software_house,https://github.com/phishingclub
+Blockchain Help,blockchainhelp.eu,Denmark,,software_house,https://github.com/blockchainhelp-eu
+DTU Acoustic Technology Group,act.elektro.dtu.dk,Denmark,,software_house,https://github.com/dtu-act
+R for Bio Data Science 2026,r4bds.github.io,Denmark,,software_house,https://github.com/rforbiodatascience26
+Apex Studios,fivem.apx-studios.com,Denmark,,software_house,https://github.com/apx-studios
+Rig.dev,rig.dev,Denmark,,software_house,https://github.com/rigdev
+NaviPartner,navipartner.com,Denmark,,software_house,https://github.com/navipartner
+McStas and McXtrace (McCode),mccode.org,Denmark,,software_house,https://github.com/mccode-dev
+Scalepoint,scalepoint.com,Denmark,,software_house,https://github.com/scalepoint
+Kalmarunionen,kalmarunionen.dk,Denmark,,software_house,https://github.com/kalmarunionenctf
+Bitfield Audio,bitfieldaudio.com,Denmark,,software_house,https://github.com/bitfieldaudio
+Lundbeck Corporate IT,lundbeck.com,Denmark,,software_house,https://github.com/Lundbeck-CorporateIT
+adolphin Org™  ✅,adolphin.ibco.dob.jp,Denmark,,software_house,https://github.com/adolphin-org
+Pixop,pixop.com,Denmark,,software_house,https://github.com/pixop
+Coalescent Mobile Robotics,cm-robotics.com,Denmark,,software_house,https://github.com/cmrobotics
+Habitus,habitus.eu,Denmark,,software_house,https://github.com/habitus-eu
+MadLab,madsen-lab.github.io,Denmark,,software_house,https://github.com/madsen-lab
+LittleGiants,littlegiants.dk,Denmark,,software_house,https://github.com/littlegiants
+The Interdisciplinary Centre on Population Dynamics | CPop,sdu.dk,Denmark,,software_house,https://github.com/CPop-SDU
+Odico,odico.dk,Denmark,,software_house,https://github.com/devOdico
+Ordbogen A/S,ordbogen.com,Denmark,,software_house,https://github.com/ordbogen
+Oxygen A/S,oxygen.dk,Denmark,,software_house,https://github.com/OxygenAS
+Paperturn,paperturn.com,Denmark,,software_house,https://github.com/paperturn
+Shipmondo - PRIVATE,shipmondo.com,Denmark,,software_house,https://github.com/NovitasDK
+Edentic,edentic.dk,Denmark,,software_house,https://github.com/Edentic
+SDU RIO Analytics,sdurioanalytics-lite.sdu.dk,Denmark,,software_house,https://github.com/sdurioanalytics
+KOBOTS Company ApS,kobots.dk,Denmark,,software_house,https://github.com/kobots
+Duon,duon.dk,Denmark,,software_house,https://github.com/DuonDK
+Pentia Mobile,houseofcode.io,Denmark,,software_house,https://github.com/pentia-mobile
+Medieinnovation ApS,medieinnovation.dk,Denmark,,software_house,https://github.com/Medieinnovation
+Jøni A/S,joeni.dk,Denmark,,software_house,https://github.com/JoniCode
+Colourbox Aps,colourbox.com,Denmark,,software_house,https://github.com/ColourboxDevelopment
+Immortal Machines,the-nights.com,Denmark,,software_house,https://github.com/immortal-machines
+Airwallet,airwallet.dk,Denmark,,software_house,https://github.com/AirwalletDev
+This is Odense,thisisodense.dk,Denmark,,software_house,https://github.com/thisisodense
+Comdia ApS,comdia.com,Denmark,,software_house,https://github.com/Processio
+inBIM,inspired.inbim.io,Denmark,,software_house,https://github.com/InspiredBIM
+Tek-Space,tek-space.dk,Denmark,,software_house,https://github.com/Tek-Spaze
+evercall ApS,evercall.dk,Denmark,,software_house,https://github.com/evercall
+Museum Odense,museumodense.dk,Denmark,,software_house,https://github.com/museumodense
+LIFA A/S,lifa.dk,Denmark,,software_house,https://github.com/lifa-denmark
+Bunk.io,bunk.io,Denmark,,software_house,https://github.com/bunkio
+ithought,ithought.tech,Denmark,,software_house,https://github.com/ithoughttech
+Fyntech,fyntech.dk,Denmark,,software_house,https://github.com/fyntech
+Fyggi,fyggi.dk,Denmark,,software_house,https://github.com/fyggi
+VR TRAINER,vrtrainer.dk,Denmark,,software_house,https://github.com/VR-TRAINER
+Muamer Dragovic,coverzone.dk,Denmark,,software_house,https://github.com/muamerdragovic
+Nord Modules,http:\\nord-modules.com,Denmark,,software_house,https://github.com/Nord-Modules
+Raw Power,rawpower.dk,Denmark,,software_house,https://github.com/rawpowerr
+Deviking,deviking.dk,Denmark,,software_house,https://github.com/Deviking
+Dopago ApS,dopago.com,Denmark,,software_house,https://github.com/DopagoApS
+Clai,clai.io,Denmark,,software_house,https://github.com/ClaiLabs
+Pletora,pletora.io,Denmark,,software_house,https://github.com/Pletora
+Bogrobotten,bogrobotten.dk,Denmark,,software_house,https://github.com/bogrobotten
+Sexy Time,getsexytime.co,Denmark,,software_house,https://github.com/getsexytime
+STEP A/S,step.dk,Denmark,,software_house,https://github.com/stepdk
+Alphalyse A/S,ddiadmin@alphalyse.com,Denmark,,software_house,https://github.com/Alphalyse
+Woerk,woerk.dk,Denmark,,software_house,https://github.com/woerk
+Tokeroed Plus,tokeroedplus.com,Denmark,,software_house,https://github.com/tokeroed
+Champ ApS,champ.dk,Denmark,,software_house,https://github.com/TeamChamp
+Ren Remoulade,renremoulade.me,Denmark,,software_house,https://github.com/RenRemoulade
+LAIT,lait.dk,Denmark,,software_house,https://github.com/LAITDK
+Network Security,es.aau.dk,Denmark,,software_house,https://github.com/aau-network-security
+GIRAF,giraf.cs.aau.dk,Denmark,,software_house,https://github.com/aau-giraf
+Ambolt ApS,ambolt.io,Denmark,,software_house,https://github.com/amboltio
+UPPAAL,uppaal.org,Denmark,,software_house,https://github.com/UPPAALModelChecker
+MapsPeople A/S,mapspeople.com,Denmark,,software_house,https://github.com/MapsPeople
+Setono,setono.com,Denmark,,software_house,https://github.com/Setono
+BONSAI,bonsai.uno,Denmark,,software_house,https://github.com/BONSAMURAIS
+DEIS Tools,cs.aau.dk,Denmark,,software_house,https://github.com/DEIS-Tools
+Ecdar,ecdar.net,Denmark,,software_house,https://github.com/Ecdar
+AnyBody-Research-Group,biomechanics.m-tech.aau.dk,Denmark,,software_house,https://github.com/AnyBody-Research-Group
+AAU Robotics & Automation Group,robotics-automation.aau.dk,Denmark,,software_house,https://github.com/AAU-RoboticsAutomationGroup
+Center for Clinical Data Science (CLINDA),clinda.aau.dk,Denmark,,software_house,https://github.com/CLINDA-AAU
+Netic A/S (netic.dk),netic.dk,Denmark,,software_house,https://github.com/neticdk
+Satlab,satlab.com,Denmark,,software_house,https://github.com/satlab
+CALDISS AAU,en.caldiss.aau.dk,Denmark,,software_house,https://github.com/CALDISS-AAU
+Homerunner ApS,homerunner.com,Denmark,,software_house,https://github.com/CoolRunner-dk
+Hal9k,hal9k.dk,Denmark,,software_house,https://github.com/Hal9k-dk
+AAU Social Data Science,sds.aau.dk,Denmark,,software_house,https://github.com/SDS-AAU
+Steinmann Group,steinmanngroup.github.io,Denmark,,software_house,https://github.com/steinmanngroup
+Inventors' Way,inventors.dk,Denmark,,software_house,https://github.com/Inventors-Way
+CompanYoung ApS,companyoung.com,Denmark,,software_house,https://github.com/CompanYoung
+WEXO A/S,wexo.dk,Denmark,,software_house,https://github.com/wexo
+Senti,senti.io,Denmark,,software_house,https://github.com/senti-iot
+Progras ApS,progras.dk,Denmark,,software_house,https://github.com/prograsdk
+University College of Northern Denmark,ucn.dk,Denmark,,software_house,https://github.com/UCNProf
+De Studerendes Erhvervskontakt,studerende.dk,Denmark,,software_house,https://github.com/DeStuderendesErhvervskontakt
+Graitor,graitor.dk,Denmark,,software_house,https://github.com/Graitor
+ClubMaster,clubmaster.org,Denmark,,software_house,https://github.com/clubmaster
+GoodiePack.com,goodiepack.com,Denmark,,software_house,https://github.com/goodiepack
+Hexastate,hexastate.com,Denmark,,software_house,https://github.com/Hexastate
+Venue Manager A/S,venuemanager.net,Denmark,,software_house,https://github.com/Netimage
+Wrist Ship Supply,wrist.com,Denmark,,software_house,https://github.com/wristrpa
+Econta Consulting Group,econta.dk,Denmark,,software_house,https://github.com/Econta-Consulting-Group
+Piranya Software ApS,piranya.dk,Denmark,,software_house,https://github.com/piranya-software
+ODEUM Software,odeum.com,Denmark,,software_house,https://github.com/odeum
+AskCody,askcody.com,Denmark,,software_house,https://github.com/AskCody
+WDN ApS,wdn.dk,Denmark,,software_house,https://github.com/WDN-ApS
+WebHouse,webhouse.net,Denmark,,software_house,https://github.com/webhousecode
+Manniche Labs,mikkelmanniche.dk,Denmark,,software_house,https://github.com/manniche-labs
+Big Video,bigvideo.aau.dk,Denmark,,software_house,https://github.com/Big-Video
+Scandinavian Software Solutions,sssolutions.dk,Denmark,,software_house,https://github.com/ScandinavianSoftwareSolutions
+AppVision ApS,appvision.dk,Denmark,,software_house,https://github.com/appvision-aps
+Homebrew Interactive,homebrewinteractive.com,Denmark,,software_house,https://github.com/HomebrewInteractive
+Enferm,enferm.dk,Denmark,,software_house,https://github.com/enferm
+Yggdrasil,yggdrasilcommodities.com,Denmark,,software_house,https://github.com/YggdrasilCommodities
+Aalborg on Fire,aalborgonfire.dk,Denmark,,software_house,https://github.com/aalborgonfire
+Aspergerforeningen,aspergerforeningen.com,Denmark,,software_house,https://github.com/Aspergerforeningen
+Gotcha - We've got your back!,gotcha.dk,Denmark,,software_house,https://github.com/gotchadk
+Conhea,conhea.dk,Denmark,,software_house,https://github.com/Conhea
+HCC Group,hcc.aau.dk,Denmark,,software_house,https://github.com/hccaau
+Sension,sensionweb.com,Denmark,,software_house,https://github.com/SensionDenmark
+Wiiandi Group Aps,wiiandi.dk,Denmark,,software_house,https://github.com/wiiandigroup
+Bellevue Web Development,bellevue-as.dk,Denmark,,software_house,https://github.com/bellevue
+VeriAal,veriaal.dk,Denmark,,software_house,https://github.com/veriaal
+Digital Partners ApS,digitalpartners.dk,Denmark,,software_house,https://github.com/Digital-Partners
+Pirattogt,pirattogt.dk,Denmark,,software_house,https://github.com/Pirattogt
+OpenOTT Development,futarque.com,Denmark,,software_house,https://github.com/OpenOTT
+Trackunit A/S,trackunit.com,Denmark,,software_house,https://github.com/Safetrack
+Moltsen Advisory,moltsen.com,Denmark,,software_house,https://github.com/moltsen-advisory
+Webset,webset.dk,Denmark,,software_house,https://github.com/Webset-dk
+"Art and Technology, Aalborg University",art.aau.dk,Denmark,,software_house,https://github.com/ArT-Programming
+cloudfirst,cloudfirst.dk,Denmark,,software_house,https://github.com/cloudfrst
+Aalborg University Hospital,aalborguh.rn.dk,Denmark,,software_house,https://github.com/aalborguh
+IOLA ApS,iola.dk,Denmark,,software_house,https://github.com/iolaaps
+Albertsen Lab,albertsenlab.org,Denmark,,software_house,https://github.com/AlbertsenLab
+WR MEDIA,wrmedia.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/wr-media/
+Trigger Growth,triggergrowth.com,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/trigger-growth/
+Essencius,essencius.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/essencius/
+Crown Tech,crowntech.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/crown-tech/
+Kubb&amp;Co,kubbco.com,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/kubbco/
+B5 Digital,b5digital.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/b5-digital/
+Kvalifik,kvalifik.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/kvalifik/
+WinWin Media,winwinmedia.io,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/winwin-media/
+PurpleFire,purplefire.io,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/purplefire/
+Morningtrain,morningtrain.dk,Denmark,Copenhagen,agency,https://digitalagencynetwork.com/agency/morningtrain/

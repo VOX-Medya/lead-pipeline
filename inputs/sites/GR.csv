@@ -1,150 +1,231 @@
-name,website,country,type,source_url
-National Technical University of Athens,ntua.gr,Greece,software_house,https://github.com/ntua
-ENISA - EU Agency for Cybersecurity,enisa.europa.eu,Greece,software_house,https://github.com/enisaeu
-Skroutz,engineering.skroutz.gr,Greece,software_house,https://github.com/skroutz
-Social Hackers Academy,socialhackersacademy.org,Greece,software_house,https://github.com/SocialHackersAcademy
-Twelvesec,twelvesec.com,Greece,software_house,https://github.com/twelvesec
-HeRoLab UGA,hero.uga.edu,Greece,software_house,https://github.com/herolab-uga
-NLP AUEB,nlp.cs.aueb.gr,Greece,software_house,https://github.com/nlpaueb
-Viva.com,viva.com,Greece,software_house,https://github.com/VivaWallet
-Logisek,logisek.com,Greece,software_house,https://github.com/Logisek
-Code.Hub Learn,codehub.gr,Greece,software_house,https://github.com/codehub-learn
-National Infrastructures for Research and Technology,grnet.gr,Greece,software_house,https://github.com/grnet
-Blueground,theblueground.com,Greece,software_house,https://github.com/bluegroundltd
-PLAST,plast-lab.github.io,Greece,software_house,https://github.com/plast-lab
-MGroup,mgroup.ntua.gr,Greece,software_house,https://github.com/mgroupntua
-Center for Computational Quantum Chemistry,ccqc.github.io,Greece,software_house,https://github.com/CCQC
-Desquared,thinkdesquared.com,Greece,software_house,https://github.com/Desquared
-ATHENA RC,athenarc.gr,Greece,software_house,https://github.com/athenarc
-echoCTF,echoctf.com,Greece,software_house,https://github.com/echoCTF
-UniStudents,unistudents.app,Greece,software_house,https://github.com/UniStudents
-Computer Graphics AUEB,graphics.cs.aueb.gr,Greece,software_house,https://github.com/cgaueb
-e-food.gr,e-food.gr,Greece,software_house,https://github.com/efood
-UGAHacks,ugahacks.com,Greece,software_house,https://github.com/ugahacks
-Greek Universities Network,gunet.gr,Greece,software_house,https://github.com/gunet
-Beat,thebeat.co,Greece,software_house,https://github.com/taxibeat
-Indice,indice.gr,Greece,software_house,https://github.com/indice-co
-ACM @ UGA,acm-uga.github.io,Greece,software_house,https://github.com/acm-uga
-NOA: ReACT,react.space.noa.gr,Greece,software_house,https://github.com/NOA-ReACT
-EveryPay S.A.,everypay.gr,Greece,software_house,https://github.com/everypay
-Arrikto,arrikto.com,Greece,software_house,https://github.com/arrikto
-GIZMO APPLICATION MANAGMENT PLATFORM [GAMP],gizmopowered.net,Greece,software_house,https://github.com/GAMP
-AUEB - Business Analytics Laboratory,balab.aueb.gr,Greece,software_house,https://github.com/AUEB-BALab
-EPU NTUA,epu.ntua.gr,Greece,software_house,https://github.com/epu-ntua
-UPCI.NTUA,chemeng.ntua.gr,Greece,software_house,https://github.com/ntua-unit-of-control-and-informatics
-SAE Athens Games,sae.edu,Greece,software_house,https://github.com/SAEAthensGames
-Hardpixel,hardpixel.eu,Greece,software_house,https://github.com/hardpixel
-Ohio University IT,ohio.edu,Greece,software_house,https://github.com/ohioit
-Viva Wallet API,vivawallet.com,Greece,software_house,https://github.com/VivaPayments
-BioASQ,bioasq.org,Greece,software_house,https://github.com/BioASQ
-Information Systems Technology Laboratory @ AUEB,istlab.dmst.aueb.gr,Greece,software_house,https://github.com/istlab
-insighio,insigh.io,Greece,software_house,https://github.com/insighio
-Artificial Intelligence and Learning Systems Laboratory,ails.ece.ntua.gr,Greece,software_house,https://github.com/ails-lab
-Civic Information Office,cvcio.org,Greece,software_house,https://github.com/cvcio
-MediaNetworks Laboratory,medianetlab.gr,Greece,software_house,https://github.com/medianetlab
-Intelligent Computer Systems & Applications ,icsa.hua.gr,Greece,software_house,https://github.com/icsa-hua
-iMEdD Lab,lab.imedd.org,Greece,software_house,https://github.com/iMEdD-Lab
-Kritikos IO,kritikos.io,Greece,software_house,https://github.com/kritikos-io
-Software Engineering Laboratory,softlab.ntua.gr,Greece,software_house,https://github.com/softlab-ntua
-"University of West Attica - Department of Archival, Library and Information Studies",alis.uniwa.gr,Greece,software_house,https://github.com/aLISUWA
-Eden Library AI,edencore.ai,Greece,software_house,https://github.com/Eden-Library-AI
-Quintessential,quintessential.gr,Greece,software_house,https://github.com/Quintessential-SFT
-Mobile Multimedia Laboratory,mm.aueb.gr,Greece,software_house,https://github.com/mmlab-aueb
-Pixelocracy,thepixelocracy.com,Greece,software_house,https://github.com/ThePixelocracy
-Oceanos NTUA,oceanos-ntua.com,Greece,software_house,https://github.com/OceanosTeam
-CORE INNOVATION,core-innovation.com,Greece,software_house,https://github.com/core-innovation
-SourceLair,sourcelair.com,Greece,software_house,https://github.com/sourcelair
-University of Georgia Libraries,libs.uga.edu,Greece,software_house,https://github.com/uga-libraries
-Suite5,suite5.eu,Greece,software_house,https://github.com/Suite5
-Welcome,welcomepickups.com,Greece,software_house,https://github.com/welcome-travel-technologies
-Nessos Information Technologies S.A.,nessos.gr,Greece,software_house,https://github.com/nessos
-DrakeLab,daphnia.ecology.uga.edu,Greece,software_house,https://github.com/DrakeLab
-Phasmatic,phasmatic.com,Greece,software_house,https://github.com/phasmatic3d
-Greece in Figures,greeceinfigures.com,Greece,software_house,https://github.com/GreeceInFigures
-Synthetica ai,synthetica.ai,Greece,software_house,https://github.com/synthetica-ai
-White Noise,whitenoiserocketry.gr,Greece,software_house,https://github.com/white-noise-ntua
-TEDxNTUA,tedxntua.com,Greece,software_house,https://github.com/TEDxNTUA
-Prosperty,theprosperty.com,Greece,software_house,https://github.com/theprosperty
-New Media Institute,nmi.cool,Greece,software_house,https://github.com/nmiuga
-FRC Team 34 • Rockets,team34rockets.com,Greece,software_house,https://github.com/Team-34
-Tripsta,ferryscanner.com,Greece,software_house,https://github.com/tripsta
-Geospatial Enabling Technologies,getmap.eu,Greece,software_house,https://github.com/GeospatialEnablingTechnologies
-MADgIK,madgik.di.uoa.gr,Greece,software_house,https://github.com/madgik
-Parity Platform,parityplatform.com,Greece,software_house,https://github.com/Parity-Platform
-Control Systems Lab - NTUA,csl-ep.mech.ntua.gr,Greece,software_house,https://github.com/ntua-cslep
-CEIDatUGA,ceid.uga.edu,Greece,software_house,https://github.com/CEIDatUGA
-Free and Open Source Software and Hardware community of AUEB,foss.aueb.gr,Greece,software_house,https://github.com/foss-aueb
-Hellenic Technologies,hellenictechnologies.com,Greece,software_house,https://github.com/hellenictechnologies
-National & Kapodistrian University of Athens,uoa.gr,Greece,software_house,https://github.com/nkua
-Seller Labs,sellerlabs.com,Greece,software_house,https://github.com/sellerlabs
-The Bik Lab,biklab.org,Greece,software_house,https://github.com/BikLab
-Wallace Lab,wallacelab.net,Greece,software_house,https://github.com/wallacelab
-FLEXCAR,flexcar.gr,Greece,software_house,https://github.com/flexcar
-Bespot,bespot.com,Greece,software_house,https://github.com/bespot
-Ubuntu-gr community,ubuntu-gr.org,Greece,software_house,https://github.com/ubuntu-gr
-EDS@UGA,eds-uga.github.io,Greece,software_house,https://github.com/eds-uga
-Vuo,vuo.org,Greece,software_house,https://github.com/vuo
-UBITECH,ubitech.eu,Greece,software_house,https://github.com/ubitech
-Carge P.C.,carge.co,Greece,software_house,https://github.com/carge-co
-GreekLUG,greeklug.gr,Greece,software_house,https://github.com/greeklug
-ACM AUTh Student Chapter,auth.acm.org,Greece,software_house,https://github.com/acmauth
-"Visual Computing Lab, Information Technologies Institute, Centre for Reseach and Technology Hellas",vcl.iti.gr,Greece,software_house,https://github.com/VCL3D
-Multimedia Knowledge and Social Analytics Lab,mklab.iti.gr,Greece,software_house,https://github.com/MKLab-ITI
-MeVer group,mever.gr,Greece,software_house,https://github.com/mever-team
-Datalab@AUTH,datalab.csd.auth.gr,Greece,software_house,https://github.com/Datalab-AUTH
-"Lab of R/C and Masonry Structures, AUTh",rclab.civil.auth.gr,Greece,software_house,https://github.com/rclab-auth
-Europass,europass.cedefop.europa.eu,Greece,software_house,https://github.com/europass
-Multimodal Data Fusion and Analytics Group,m4d.iti.gr,Greece,software_house,https://github.com/M4D-MKLab-ITI
-Smartup,smartupweb.com,Greece,software_house,https://github.com/smartup-ike
-Centre for Open Technologies AUTh,opentech.auth.gr,Greece,software_house,https://github.com/CentreForOpenTechnologiesAUTH
-Softwarized & Wireless Networks Research Group ,swn.uom.gr,Greece,software_house,https://github.com/SWNRG
-IT Center - Aristotle University of Thessaloniki,it.auth.gr,Greece,software_house,https://github.com/auth-it-center
-Fiji Solutions,fijisolutions.net,Greece,software_house,https://github.com/fiji-solutions
-Theoretical and Computational Solid State Physics,cossphy.web.auth.gr,Greece,software_house,https://github.com/cossphy
-IEEE Student Branch - International Hellenic University - Thessaloniki,ieeeihuthess.org,Greece,software_house,https://github.com/ieee-ihuthess
-THMMYgr,thmmy.gr,Greece,software_house,https://github.com/THMMYgr
-KissMyButton,kissmybutton.gr,Greece,software_house,https://github.com/kissmybutton
-ISSEL Soft Eng Team,softeng.issel.ee.auth.gr,Greece,software_house,https://github.com/AuthEceSoftEng
-fromScratch Studio,fromscratch.io,Greece,software_house,https://github.com/fromScratchStudioGr
-Growth Of Influence,growthofinfluence.com,Greece,software_house,https://github.com/growthofinfluence
-HERMES Team,hermesteam.eu,Greece,software_house,https://github.com/HERMESTeamEU
-Pandora Robotics Team,pandora.ee.auth.gr,Greece,software_house,https://github.com/pandora-auth-ros-pkg
-CERTH - ITI,iti.gr,Greece,software_house,https://github.com/CERTH-ITI
-SKGTech,skgtech.io,Greece,software_house,https://github.com/skgtech
-"Automation and Robotics Lab, AUTh",arl.ee.auth.gr,Greece,software_house,https://github.com/auth-arl
-Multimedia Understanding Group,mug.ee.auth.gr,Greece,software_house,https://github.com/mug-auth
-interworks.cloud,interworks.cloud,Greece,software_house,https://github.com/interworkscloud
-Logismos SA,logismos.gr,Greece,software_house,https://github.com/logismos-sa
-Digital Challenge,dicha.gr,Greece,software_house,https://github.com/Digital-Challenge
-Upmate,upmate.gr,Greece,software_house,https://github.com/Upmate
-ΣolidarIT,solidarit.gr,Greece,software_house,https://github.com/SolidarIT-gr
-Open Thessaloniki,openthessaloniki.org,Greece,software_house,https://github.com/OpenThessaloniki
-Velticom,velticom.com,Greece,software_house,https://github.com/Velticom
-ITSAUR,itsaur.com,Greece,software_house,https://github.com/itsaur
-18-24 Travel,18-24.gr,Greece,software_house,https://github.com/18-24travel
-0x375,0x375.net,Greece,software_house,https://github.com/0x375
-Tsr74,tsr74.com,Greece,software_house,https://github.com/tsr74
-Polyptychon,polyptychon.gr,Greece,software_house,https://github.com/polyptychon
-Athoos,athoos.gr,Greece,software_house,https://github.com/athoosgr
-OSWINDS,oswinds.csd.auth.gr,Greece,software_house,https://github.com/OSWINDS
-Ergobyte Informatics S.A.,ergobyte.gr,Greece,software_house,https://github.com/ergobyte
-EASYDOT CREATIVE,easydot.gr,Greece,software_house,https://github.com/easydot
-Robots & clutter,robot-clutter.github.io,Greece,software_house,https://github.com/robot-clutter
-Makers ACT,makers.gr,Greece,software_house,https://github.com/MakersACT
-Lambda Space,lambdaspace.gr,Greece,software_house,https://github.com/lambdaspace
-Thessaloniki Ruby Meetup,thessrb.io,Greece,software_house,https://github.com/thessrb
-OlympusOne,olympusone.com,Greece,software_house,https://github.com/olympusone
-ThesSite.gr,thessite.gr,Greece,software_house,https://github.com/ThesSite-gr
-AUTH ECE Projects - Thanos Charisoudis,charisoudis.com,Greece,software_house,https://github.com/auth-ece-projects-charisoudis
-3pi Information Systems,3pi-telematics.com,Greece,software_house,https://github.com/3pi-Dev
-omicro.net,omicro.net,Greece,software_house,https://github.com/omicronet
-Fellow Traveller,fellowtraveller.gr,Greece,software_house,https://github.com/Fellow-Traveller
-BHV Health,bhv.iti.gr,Greece,software_house,https://github.com/eHealthITI
-Mourgos.gr,mourgos.gr,Greece,software_house,https://github.com/MourgosTeam
-GarageBit,garagebit.com,Greece,software_house,https://github.com/GarageBitApps
-Cleancut Advertising Agency,cleancut.gr,Greece,software_house,https://github.com/cleancut-advertising-agency
-Infoscope Hellas,infoscope.gr,Greece,software_house,https://github.com/infoscope-hellas
-Total Eclipse,totaleclipsegames.com,Greece,software_house,https://github.com/TotalEclipse
-ShadowCT,shadowct.eu,Greece,software_house,https://github.com/Shadow-Creation-Team
-noris M.I.K.E.,noris.gr,Greece,software_house,https://github.com/norisMIKE
-Panorama IT Services,panoramait.gr,Greece,software_house,https://github.com/panorama-it
+name,website,country,city,type,source_url
+National Technical University of Athens,ntua.gr,Greece,,software_house,https://github.com/ntua
+Skroutz,engineering.skroutz.gr,Greece,,software_house,https://github.com/skroutz
+Social Hackers Academy,socialhackersacademy.org,Greece,,software_house,https://github.com/SocialHackersAcademy
+Twelvesec,twelvesec.com,Greece,,software_house,https://github.com/twelvesec
+HeRoLab UGA,hero.uga.edu,Greece,,software_house,https://github.com/herolab-uga
+NLP AUEB,nlp.cs.aueb.gr,Greece,,software_house,https://github.com/nlpaueb
+Viva.com,viva.com,Greece,,software_house,https://github.com/VivaWallet
+Logisek,logisek.com,Greece,,software_house,https://github.com/Logisek
+National Infrastructures for Research and Technology,grnet.gr,Greece,,software_house,https://github.com/grnet
+Blueground,theblueground.com,Greece,,software_house,https://github.com/bluegroundltd
+PLAST,plast-lab.github.io,Greece,,software_house,https://github.com/plast-lab
+MGroup,mgroup.ntua.gr,Greece,,software_house,https://github.com/mgroupntua
+Center for Computational Quantum Chemistry,ccqc.github.io,Greece,,software_house,https://github.com/CCQC
+Desquared,thinkdesquared.com,Greece,,software_house,https://github.com/Desquared
+echoCTF,echoctf.com,Greece,,software_house,https://github.com/echoCTF
+Computer Graphics AUEB,graphics.cs.aueb.gr,Greece,,software_house,https://github.com/cgaueb
+e-food.gr,e-food.gr,Greece,,software_house,https://github.com/efood
+Greek Universities Network,gunet.gr,Greece,,software_house,https://github.com/gunet
+Beat,thebeat.co,Greece,,software_house,https://github.com/taxibeat
+Arrikto,arrikto.com,Greece,,software_house,https://github.com/arrikto
+AUEB - Business Analytics Laboratory,balab.aueb.gr,Greece,,software_house,https://github.com/AUEB-BALab
+EPU NTUA,epu.ntua.gr,Greece,,software_house,https://github.com/epu-ntua
+SAE Athens Games,sae.edu,Greece,,software_house,https://github.com/SAEAthensGames
+Viva Wallet API,vivawallet.com,Greece,,software_house,https://github.com/VivaPayments
+Information Systems Technology Laboratory @ AUEB,istlab.dmst.aueb.gr,Greece,,software_house,https://github.com/istlab
+Artificial Intelligence and Learning Systems Laboratory,ails.ece.ntua.gr,Greece,,software_house,https://github.com/ails-lab
+Civic Information Office,cvcio.org,Greece,,software_house,https://github.com/cvcio
+MediaNetworks Laboratory,medianetlab.gr,Greece,,software_house,https://github.com/medianetlab
+Kritikos IO,kritikos.io,Greece,,software_house,https://github.com/kritikos-io
+Software Engineering Laboratory,softlab.ntua.gr,Greece,,software_house,https://github.com/softlab-ntua
+Quintessential,quintessential.gr,Greece,,software_house,https://github.com/Quintessential-SFT
+Mobile Multimedia Laboratory,mm.aueb.gr,Greece,,software_house,https://github.com/mmlab-aueb
+Oceanos NTUA,oceanos-ntua.com,Greece,,software_house,https://github.com/OceanosTeam
+Welcome,welcomepickups.com,Greece,,software_house,https://github.com/welcome-travel-technologies
+DrakeLab,daphnia.ecology.uga.edu,Greece,,software_house,https://github.com/DrakeLab
+Greece in Figures,greeceinfigures.com,Greece,,software_house,https://github.com/GreeceInFigures
+White Noise,whitenoiserocketry.gr,Greece,,software_house,https://github.com/white-noise-ntua
+TEDxNTUA,tedxntua.com,Greece,,software_house,https://github.com/TEDxNTUA
+Tripsta,ferryscanner.com,Greece,,software_house,https://github.com/tripsta
+Geospatial Enabling Technologies,getmap.eu,Greece,,software_house,https://github.com/GeospatialEnablingTechnologies
+CEIDatUGA,ceid.uga.edu,Greece,,software_house,https://github.com/CEIDatUGA
+Free and Open Source Software and Hardware community of AUEB,foss.aueb.gr,Greece,,software_house,https://github.com/foss-aueb
+Hellenic Technologies,hellenictechnologies.com,Greece,,software_house,https://github.com/hellenictechnologies
+National & Kapodistrian University of Athens,uoa.gr,Greece,,software_house,https://github.com/nkua
+Seller Labs,sellerlabs.com,Greece,,software_house,https://github.com/sellerlabs
+The Bik Lab,biklab.org,Greece,,software_house,https://github.com/BikLab
+Wallace Lab,wallacelab.net,Greece,,software_house,https://github.com/wallacelab
+FLEXCAR,flexcar.gr,Greece,,software_house,https://github.com/flexcar
+Bespot,bespot.com,Greece,,software_house,https://github.com/bespot
+Ubuntu-gr community,ubuntu-gr.org,Greece,,software_house,https://github.com/ubuntu-gr
+UBITECH,ubitech.eu,Greece,,software_house,https://github.com/ubitech
+Carge P.C.,carge.co,Greece,,software_house,https://github.com/carge-co
+GreekLUG,greeklug.gr,Greece,,software_house,https://github.com/greeklug
+MeVer group,mever.gr,Greece,,software_house,https://github.com/mever-team
+Europass,europass.cedefop.europa.eu,Greece,,software_house,https://github.com/europass
+Smartup,smartupweb.com,Greece,,software_house,https://github.com/smartup-ike
+Softwarized & Wireless Networks Research Group ,swn.uom.gr,Greece,,software_house,https://github.com/SWNRG
+IEEE Student Branch - International Hellenic University - Thessaloniki,ieeeihuthess.org,Greece,,software_house,https://github.com/ieee-ihuthess
+THMMYgr,thmmy.gr,Greece,,software_house,https://github.com/THMMYgr
+KissMyButton,kissmybutton.gr,Greece,,software_house,https://github.com/kissmybutton
+ISSEL Soft Eng Team,softeng.issel.ee.auth.gr,Greece,,software_house,https://github.com/AuthEceSoftEng
+Growth Of Influence,growthofinfluence.com,Greece,,software_house,https://github.com/growthofinfluence
+Pandora Robotics Team,pandora.ee.auth.gr,Greece,,software_house,https://github.com/pandora-auth-ros-pkg
+SKGTech,skgtech.io,Greece,,software_house,https://github.com/skgtech
+Multimedia Understanding Group,mug.ee.auth.gr,Greece,,software_house,https://github.com/mug-auth
+interworks.cloud,interworks.cloud,Greece,,software_house,https://github.com/interworkscloud
+Digital Challenge,dicha.gr,Greece,,software_house,https://github.com/Digital-Challenge
+Upmate,upmate.gr,Greece,,software_house,https://github.com/Upmate
+ITSAUR,itsaur.com,Greece,,software_house,https://github.com/itsaur
+18-24 Travel,18-24.gr,Greece,,software_house,https://github.com/18-24travel
+0x375,0x375.net,Greece,,software_house,https://github.com/0x375
+Tsr74,tsr74.com,Greece,,software_house,https://github.com/tsr74
+Polyptychon,polyptychon.gr,Greece,,software_house,https://github.com/polyptychon
+Athoos,athoos.gr,Greece,,software_house,https://github.com/athoosgr
+EASYDOT CREATIVE,easydot.gr,Greece,,software_house,https://github.com/easydot
+Robots & clutter,robot-clutter.github.io,Greece,,software_house,https://github.com/robot-clutter
+Makers ACT,makers.gr,Greece,,software_house,https://github.com/MakersACT
+Lambda Space,lambdaspace.gr,Greece,,software_house,https://github.com/lambdaspace
+Thessaloniki Ruby Meetup,thessrb.io,Greece,,software_house,https://github.com/thessrb
+Fellow Traveller,fellowtraveller.gr,Greece,,software_house,https://github.com/Fellow-Traveller
+Mourgos.gr,mourgos.gr,Greece,,software_house,https://github.com/MourgosTeam
+GarageBit,garagebit.com,Greece,,software_house,https://github.com/GarageBitApps
+Cleancut Advertising Agency,cleancut.gr,Greece,,software_house,https://github.com/cleancut-advertising-agency
+Total Eclipse,totaleclipsegames.com,Greece,,software_house,https://github.com/TotalEclipse
+ShadowCT,shadowct.eu,Greece,,software_house,https://github.com/Shadow-Creation-Team
+codebb,codebb.gr,Greece,,software_house,https://github.com/codebbgr
+SoftConf,softconf.eu,Greece,,software_house,https://github.com/SoftConf
+ARI S.A.,arifoods.gr,Greece,,software_house,https://github.com/ARI-S-A
+Blindstudio,blindstudio.gr,Greece,,software_house,https://github.com/blindstudio
+Anamo,bitbucket.org,Greece,,software_house,https://github.com/anamo-company
+Internet Technology Solutions,htp:,Greece,,software_house,https://github.com/its4you
+European School Radio,europeanschoolradio.eu,Greece,,software_house,https://github.com/European-School-Radio
+TEDxAUTH,tedxauth.com,Greece,,software_house,https://github.com/TEDxAUTH
+OK!Thess,okthess.gr,Greece,,software_house,https://github.com/OKThess
+MINT @ Aristotle University of Thessaloniki,intelligence.csd.auth.gr,Greece,,software_house,https://github.com/AUTH-MINT
+Bubbling tech,bubbling.eu,Greece,,software_house,https://github.com/bubbling-eu
+Omnicliq Digital Agency,omnicliq.com,Greece,,software_house,https://github.com/Omnicliq-Digital-Agency
+Evil Window Dog,evilwindowdog.com,Greece,,software_house,https://github.com/evilwindowdog
+Social Mind,socialmind.gr,Greece,,software_house,https://github.com/socialmind
+Buddhatec,buddhatec.gr,Greece,,software_house,https://github.com/Buddhatec
+Appside,appside.gr,Greece,,software_house,https://github.com/appsidegr-dev
+EIA (CCP6720),citycollege.sheffield.eu,Greece,,software_house,https://github.com/city-eia
+Institute of Engineering Seismology and Earthquake Engineering,itsak.gr,Greece,,software_house,https://github.com/itsak
+Point Blank,pointblank.gr,Greece,,software_house,https://github.com/pointblank-gr
+Plexers,plexers.biz,Greece,,software_house,https://github.com/plexers
+Griffin Gaming Studuios,griffingaming.com,Greece,,software_house,https://github.com/Griffin-Gaming-Studios
+Goodvidio,goodvid.io,Greece,,software_house,https://github.com/goodvidio
+30 seconds of code,30secondsofcode.org,Greece,,software_house,https://github.com/30-seconds
+Fileverse,fileverse.io,Greece,,software_house,https://github.com/fileverse
+GFOSS - Open Technologies Alliance (Οργανισμός Ανοιχτών Τεχνολογιών - EEΛΛΑΚ),gfoss.eu,Greece,,software_house,https://github.com/eellak
+Orama Interactive,oramainteractive.com,Greece,,software_house,https://github.com/Orama-Interactive
+Computer Architecture course at cse.uoi.gr,ecourse.uoi.gr,Greece,,software_house,https://github.com/UoI-CSE-MYY505
+Orion Lab,orion-ai-lab.github.io,Greece,,software_house,https://github.com/Orion-AI-Lab
+Pluto,plutojl.org,Greece,,software_house,https://github.com/JuliaPluto
+Agile Actors ,agileactors.com,Greece,,software_house,https://github.com/agileactors
+Datalabs ΚΔΒΜ,datalabs.edu.gr,Greece,,software_house,https://github.com/DatalabsEducation
+Eurobank,eurobank.gr,Greece,,software_house,https://github.com/eurobank-gr
+Motionlayer,motionlayer.company,Greece,,software_house,https://github.com/motionlayer
+Lovely Sim Racing,lsr.gg,Greece,,software_house,https://github.com/Lovely-Sim-Racing
+CENSUS,census-labs.com,Greece,,software_house,https://github.com/CENSUS
+Entersoftone S.A.,soft1.eu,Greece,,software_house,https://github.com/Softone-Technologies-S-A
+Bitloops,bitloops.com,Greece,,software_house,https://github.com/bitloops
+Tinyauth,tinyauth.app,Greece,,software_house,https://github.com/tinyauthapp
+Poirazi Lab,dendrites.gr,Greece,,software_house,https://github.com/Poirazi-Lab
+Iris,iris-go.com,Greece,,software_house,https://github.com/iris-contrib
+Skroutz S.A.,skroutz.gr,Greece,,software_house,https://github.com/skroutz-internal
+Laboratory of Automation and Robotics,lar.upatras.gr,Greece,,software_house,https://github.com/upatras-lar
+Agri-Hub,beyond-eocenter.eu,Greece,,software_house,https://github.com/Agri-Hub
+AI Team - University of Athens,ai.di.uoa.gr,Greece,,software_house,https://github.com/AI-team-UoA
+Natech Banking Solutions,natechbanking.com,Greece,,software_house,https://github.com/natechbanking
+Beyond Robotics,beyond-orbit.org,Greece,,software_house,https://github.com/Beyond-Robotics
+Critical Scripts,criticalscripts.shop,Greece,,software_house,https://github.com/criticalscripts-shop
+Computer Architecture and VLSI Systems (CARV) Laboratory,ics.forth.gr,Greece,,software_house,https://github.com/CARV-ICS-FORTH
+Open Source UoM,opensource.uom.gr,Greece,,software_house,https://github.com/open-source-uom
+LOGIC,withlogic.co,Greece,,software_house,https://github.com/withlogicco
+Humanbound,humanbound.ai,Greece,,software_house,https://github.com/humanbound
+Jetin AI,jetinai.com,Greece,,software_house,https://github.com/JetinAI
+Satori Analytics,satorianalytics.com,Greece,,software_house,https://github.com/Satori-Analytics
+Waldiez,waldiez.io,Greece,,software_house,https://github.com/waldiez
+PyGreece,pygreece.org,Greece,,software_house,https://github.com/pygreece
+DevStaff,devstaff.gr,Greece,,software_house,https://github.com/devstaff-crete
+Conduit,getconduit.dev,Greece,,software_house,https://github.com/ConduitPlatform
+Hellenic Cyber Security Team,ecsc.gr,Greece,,software_house,https://github.com/ECSCTeamGreece
+free-greek-iptv,greektv.app,Greece,,software_house,https://github.com/free-greek-iptv
+VROOM,vroom.web.auth.gr,Greece,,software_house,https://github.com/VROOM-AUTH
+SCNR,ecsypno.com,Greece,,software_house,https://github.com/scnr
+SciFY Not-for-profit Company,scify.org,Greece,,software_house,https://github.com/scify
+Hackcraft,hackcraft.gr,Greece,,software_house,https://github.com/Hackcraft-Labs
+ARPA Hellenic Logical Systems,arpacorp.net,Greece,,software_house,https://github.com/ARPAHLS
+Mellon Technologies,mellongroup.com,Greece,,software_house,https://github.com/Mellon-Technologies
+"Department of Informatics, Ionian University",di.ionio.gr,Greece,,software_house,https://github.com/courses-ionio
+VectorCamp,vectorcamp.gr,Greece,,software_house,https://github.com/VectorCamp
+WhiteNoise Ntua,whitenoisentua.gr,Greece,,software_house,https://github.com/WhiteNoise-Ntua
+Laboratory for Manufacturing Systems & Automation (LMS),lms.mech.upatras.gr,Greece,,software_house,https://github.com/LMS-Robotics-VR
+Data Science Lab (DataStories) @ Univ. Piraeus,datastories.org,Greece,,software_house,https://github.com/DataStories-UniPi
+athena ilsp,ilsp.gr,Greece,,software_house,https://github.com/athena-ilsp
+RfastOfficial,rfastofficial.github.io,Greece,,software_house,https://github.com/RfastOfficial
+Materials Modeling & Design Group,chemistry.uoc.gr,Greece,,software_house,https://github.com/frudakis-research-group
+Schema Labs,schemalabs.gr,Greece,,software_house,https://github.com/schemalabz
+Robotics Group University Of Patras,robotics.mech.upatras.gr,Greece,,software_house,https://github.com/roboticsgroup
+HORIZON-COBALT,horizon-cobalt.eu,Greece,,software_house,https://github.com/COBALT-PROJECT
+OpenSourceDUTH,opensource.cs.duth.gr,Greece,,software_house,https://github.com/OpenSourceDUTH
+Beryllium,beryllium.gr,Greece,,software_house,https://github.com/beryllium-org
+Kaizen Gaming,kaizengaming.com,Greece,,software_house,https://github.com/Kaizen-Gaming
+NOSALRO,nosalro.github.io,Greece,,software_house,https://github.com/NOSALRO
+IEEE University of Piraeus Student Branch,ieee.unipi.gr,Greece,,software_house,https://github.com/ieee-unipi-sb
+Athens Tech College,athtech.gr,Greece,,software_house,https://github.com/Athens-Tech-College
+Rewind-UI,rewind-ui.dev,Greece,,software_house,https://github.com/rewindui
+Hellenic Mediterranean University Robotics Club,robotics-club.hmu.gr,Greece,,software_house,https://github.com/HMU-Robotics
+Hellenic Republic Digital Service,gov.gr,Greece,,software_house,https://github.com/govgr
+System Security Laboratory (SSL),ssl.ds.unipi.gr,Greece,,software_house,https://github.com/UniPiSSL
+In-tech-gration Cohort 0x04,in-tech-gration.github.io,Greece,,software_house,https://github.com/In-tech-gration-Cohort-0x04
+ASPiRE UoWM,aspire.uowm.gr,Greece,,software_house,https://github.com/aspire-uowm
+IEEE SB UoWM - Kastoria,ieee.cs.uowm.gr,Greece,,software_house,https://github.com/ieeesbkastoria
+SourceRabbit,sourcerabbit.com,Greece,,software_house,https://github.com/SourceRabbit
+Reporters United,reportersunited.gr,Greece,,software_house,https://github.com/reportersunited
+Multimedia Analysis Group of the Computational Intelligence Lab (MagCIL),magcil.github.io,Greece,,software_house,https://github.com/magcil
+JCrete,jcrete.org,Greece,,software_house,https://github.com/JCrete
+RID@Netcompany-Intrasoft,netcompany-intrasoft.com,Greece,,software_house,https://github.com/netcompany-intrasoft-rid
+Computer Science Research Team - NTUA,csrt.ieee.ntua.gr,Greece,,software_house,https://github.com/CSRT-NTUA
+"IIT @ NCSR ""Demokritos""",iit.demokritos.gr,Greece,,software_house,https://github.com/iit-Demokritos
+Cytech,cytechmobile.com,Greece,,software_house,https://github.com/cytechmobile
+MOVERSE,moverse.ai,Greece,,software_house,https://github.com/moverseai
+novelcore,novelcore.eu,Greece,,software_house,https://github.com/novelcore
+Anodos,anodos.finance,Greece,,software_house,https://github.com/Anodos-Finance
+Robotics Club University of Patras,robotics-club.upatras.gr,Greece,,software_house,https://github.com/RoboticsClubUpatras
+Laboratory of Atmospheric Physics (LAP.AUTh),lapweb.physics.auth.gr,Greece,,software_house,https://github.com/gitlapauth
+Muses,museslabs.org,Greece,,software_house,https://github.com/museslabs
+SynergOps,synergops.gr,Greece,,software_house,https://github.com/SynergOps
+Stackdrop,stackdrop.co,Greece,,software_house,https://github.com/StackdropCO
+Serres Technology Community,serrestech.gr,Greece,,software_house,https://github.com/serrestech
+instacar,instacar.gr,Greece,,software_house,https://github.com/myinstacar
+Helvia.ai,helvia.ai,Greece,,software_house,https://github.com/Helvia
+Μονάδες Αριστείας Ανοιχτού Λογισμικού,ma.ellak.gr,Greece,,software_house,https://github.com/ellak-monades-aristeias
+Medoid AI,medoid.ai,Greece,,software_house,https://github.com/medoidai
+Zoomicon,zoomicon.com,Greece,,software_house,https://github.com/Zoomicon
+eNVy softworks,envysoftworks.com,Greece,,software_house,https://github.com/eNVy-softworks
+ECSA Lab,ecsalab.ece.uop.gr,Greece,,software_house,https://github.com/ECSAlab
+DSIP Lab UPatras,dsip.ece.upatras.gr,Greece,,software_house,https://github.com/DSIP-UPatras
+Think Silicon S.A.,think-silicon.com,Greece,,software_house,https://github.com/Think-Silicon
+EUROAVIA AS Patras,patras.euroavia.eu,Greece,,software_house,https://github.com/EUROAVIA-AS-Patras
+IEEE SB University of Patras,ieee.upatras.gr,Greece,,software_house,https://github.com/IEEE-SB-Univ-of-Patras
+P-Space,p-space.gr,Greece,,software_house,https://github.com/P-Space
+citiwave,citiwave.net,Greece,,software_house,https://github.com/citiwave
+LEMEC,lemec.ece.upatras.gr,Greece,,software_house,https://github.com/LEMEC-UP
+Semantic Web and Interoperability Group,swig.hpclab.ceid.upatras.gr,Greece,,software_house,https://github.com/swigroup
+iridalabs,iridalabs.com,Greece,,software_house,https://github.com/iridalabs
+TournouaTichu.gr,tournouatichu.gr,Greece,,software_house,https://github.com/TournouaTichu
+"Computer Technology Institute & Press ""Diophantus"", Research Unit 1",ru1.cti.gr,Greece,,software_house,https://github.com/CTI-ru1
+CILab,cilab.math.upatras.gr,Greece,,software_house,https://github.com/computational-intelligence-laboratory
+Fibair Broadband,fibair.gr,Greece,,software_house,https://github.com/fibair
+demiurge digital agency,demiurge.gr,Greece,,software_house,https://github.com/demiurgegr
+CoderDojo Patras,coderdojopatras.ml,Greece,,software_house,https://github.com/CoderDojo-Patras
+INSPIRE Group @FORTH-ICS,inspire.edu.gr,Greece,,software_house,https://github.com/FORTH-ICS-INSPIRE
+ORamaVR,oramavr.com,Greece,,software_house,https://github.com/ovidVR
+Code BGP,codebgp.com,Greece,,software_house,https://github.com/codebgp
+iWorx - Web & Interactive Services,iworx.gr,Greece,,software_house,https://github.com/iworx-greece
+commons | lab,commonslab.gr,Greece,,software_house,https://github.com/commonslabgr
+HWMN,hwmn.org,Greece,,software_house,https://github.com/hwmn
+NetMechanics S.A.,netmechanics.gr,Greece,,software_house,https://github.com/Netmechanics
+Regional Directorate of Primary and Secondary Education of Crete,pdekritis.gr,Greece,,software_house,https://github.com/pdecrete
+Διεύθυνση Πρωτοβάθμιας Εκπαίδευσης Ηρακλείου / Directorate of Primary Education of Heraklion,dipeira.gov.gr,Greece,,software_house,https://github.com/dipeira
+Enhance Digital Agency,enhance.gr,Greece,,software_house,https://github.com/enhancegr
+ZEUSTECH P.C.,zeustech.gr,Greece,,software_house,https://github.com/zeustechgr
+NOGK - Sailing Team,nogk.github.io,Greece,,software_house,https://github.com/nogksailing
+Ultraweb4u,ultraweb4u.com,Greece,,software_house,https://github.com/Ultraweb4u
+TalosAvionics,talosavionics.com,Greece,,software_house,https://github.com/talosavionics
+Gooda P.C.,gooda.gr,Greece,,software_house,https://github.com/gooda-gr
+ITBox,itbox.gr,Greece,,software_house,https://github.com/itboxgr
+LinuxTeam TEI of Larissa,linuxteam.teilar.gr,Greece,,software_house,https://github.com/LinuxTeam-teilar

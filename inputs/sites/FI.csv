@@ -1,269 +1,280 @@
-name,website,country,type,source_url
-Aiven,aiven.io,Finland,software_house,https://github.com/aiven
-Language Technology at the University of Helsinki,blogs.helsinki.fi,Finland,software_house,https://github.com/Helsinki-NLP
-Buttercup,buttercup.pw,Finland,software_house,https://github.com/buttercup
-Metosin,metosin.fi,Finland,software_house,https://github.com/metosin
-UpCloud,upcloud.com,Finland,software_house,https://github.com/UpCloudLtd
-Hive Helsinki,hive.fi,Finland,software_house,https://github.com/hivehelsinki
-FMI Open Development,ilmatieteenlaitos.fi,Finland,software_house,https://github.com/fmidev
-Smartly,smartly.io,Finland,software_house,https://github.com/smartlyio
-"Department of Computer Science, University of Helsinki",cs.helsinki.fi,Finland,software_house,https://github.com/UniversityOfHelsinkiCS
-HSL Developer Community,dev.hsl.fi,Finland,software_house,https://github.com/HSLdevcom
-City of Helsinki,hel.fi,Finland,software_house,https://github.com/City-of-Helsinki
-Surfaces and Interfaces at the Nanoscale,physics.aalto.fi,Finland,software_house,https://github.com/SINGROUP
-National Library of Finland,nationallibrary.fi,Finland,software_house,https://github.com/NatLibFi
-Nitor,nitor.com,Finland,software_house,https://github.com/NitorCreations
-Algorithmic Bioinformatics Lab @ University of Helsinki,helsinki.fi,Finland,software_house,https://github.com/algbio
-Sharetribe,sharetribe.com,Finland,software_house,https://github.com/sharetribe
-Immersal Ltd.,immersal.com,Finland,software_house,https://github.com/immersal
-Mearra,mearra.com,Finland,software_house,https://github.com/wunderio
-Statistics Finland,stat.fi,Finland,software_house,https://github.com/StatisticsFinland
-Loupedeck,loupedeck.com,Finland,software_house,https://github.com/Loupedeck
-Solibri,solibri.com,Finland,software_house,https://github.com/Solibri
-Ultimate.,ultimate.ai,Finland,software_house,https://github.com/ultimateai
-Codership,galeracluster.com,Finland,software_house,https://github.com/codership
-Opetushallitus - Finnish National Agency for Education,oph.fi,Finland,software_house,https://github.com/Opetushallitus
-Helcom Secretariat,helcom.fi,Finland,software_house,https://github.com/helcomsecretariat
-Helsinki Type Studio,helsinkitypestudio.com,Finland,software_house,https://github.com/HelsinkiTypeStudio
-Polar Squad,polarsquad.com,Finland,software_house,https://github.com/polarsquad
-Supermetrics Oy,supermetrics.com,Finland,software_house,https://github.com/supermetrics
-Unity Technologies Oy,unity3d.com,Finland,software_house,https://github.com/Applifier
-FMI HPC tools and space weather models,space.fmi.fi,Finland,software_house,https://github.com/fmihpc
-Helsinki Hacklab,helsinki.hacklab.fi,Finland,software_house,https://github.com/HelsinkiHacklab
-Hoxhunt,hoxhunt.com,Finland,software_house,https://github.com/hoxhunt
-Quantastica,quantastica.com,Finland,software_house,https://github.com/quantastica
-Leadfeeder,leadfeeder.com,Finland,software_house,https://github.com/Leadfeeder
-GEP Solutions Sp. z o. o.,opuscapita.com,Finland,software_house,https://github.com/OpusCapita
-Digia,digia.com,Finland,software_house,https://github.com/digiaonline
-ACTRIS Cloudnet,cloudnet.fmi.fi,Finland,software_house,https://github.com/actris-cloudnet
-Nosto,nosto.com,Finland,software_house,https://github.com/Nosto
-Computational Behavior Lab @ Aalto University,cbl.aalto.fi,Finland,software_house,https://github.com/aalto-ui
-Alvar Carto,alvarcarto.com,Finland,software_house,https://github.com/alvarcarto
-Sports Tracking Technologies Ltd.,sports-tracker.com,Finland,software_house,https://github.com/SportsTrackingTechnologies
-Evermade Oy,evermade.fi,Finland,software_house,https://github.com/evermade
-Kausal Tech,kausal.tech,Finland,software_house,https://github.com/kausaltech
-SwappieHQ,swappie.com,Finland,software_house,https://github.com/swappiehq
-IPRally,iprally.com,Finland,software_house,https://github.com/iprally
-Junction,hackjunction.com,Finland,software_house,https://github.com/hackjunction
-The Finnish Innovation Fund Sitra,sitra.fi,Finland,software_house,https://github.com/sitrafund
-Virittämö Helsinki,virittamohelsinki.fi,Finland,software_house,https://github.com/VirittamoHelsinki
-callstats.io,callstats.io,Finland,software_house,https://github.com/callstats-io
-Mainframe Industries,themainframe.com,Finland,software_house,https://github.com/mainframeindustries
-Genero Digital Agency,genero.fi,Finland,software_house,https://github.com/generoi
-Druid,druid.fi,Finland,software_house,https://github.com/druidfi
-Holvi Payment Services Ltd,holvi.com,Finland,software_house,https://github.com/holvi
-Forum Virium Helsinki,forumvirium.fi,Finland,software_house,https://github.com/ForumViriumHelsinki
-DNA Plc (Online Services),dna.fi,Finland,software_house,https://github.com/DNA-Online-Services
-Veikkaus,veikkaus.fi,Finland,software_house,https://github.com/veikkaus
-Helsinki Finite-State Technology,hfst.github.io,Finland,software_house,https://github.com/hfst
-Wunderdog,wunderdog.io,Finland,software_house,https://github.com/wunderdogsw
-Crasman,crasman.fi,Finland,software_house,https://github.com/crasman
-Luomus,laji.fi,Finland,software_house,https://github.com/luomus
-Meemoo hackable web apps,meemoo.org,Finland,software_house,https://github.com/meemoo
-SSH Communications Security Oyj,ssh.com,Finland,software_house,https://github.com/SSHcom
-PHZ.fi Full Stack,phz.fi,Finland,software_house,https://github.com/phzfi
-noice-com,noice.com,Finland,software_house,https://github.com/noice-com
-HypeHype,hypehype.com,Finland,software_house,https://github.com/Frogmind
-Kisko Labs,kiskolabs.com,Finland,software_house,https://github.com/kiskolabs
-Meeshkan,meeshkan.com,Finland,software_house,https://github.com/meeshkan
-mehackit,mehackit.org,Finland,software_house,https://github.com/mehackit
-Fraktal,fraktal.fi,Finland,software_house,https://github.com/fraktalcyber
-Fraktio,fraktio.fi,Finland,software_house,https://github.com/fraktio
-Finnplay Technologies Oy,finnplay.com,Finland,software_house,https://github.com/finnplay
-ALM Partners,almpartners.fi,Finland,software_house,https://github.com/ALMPartners
-Human Sciences – Computing Interaction Research Group,heldig.fi,Finland,software_house,https://github.com/hsci-r
-Entropy,entropy.fi,Finland,software_house,https://github.com/EntropyRy
-ReactFinland,react-finland.fi,Finland,software_house,https://github.com/ReactFinland
-Mainio Tech,mainiotech.fi,Finland,software_house,https://github.com/mainio
-Corrsy,corrsy.com,Finland,software_house,https://github.com/corrsy-digital
-Pellervo Economic Research PTT,ptt.fi,Finland,software_house,https://github.com/pttry
-Hyvän mielen pelit ry,hyvanmielenpelit.fi,Finland,software_house,https://github.com/hyvanmielenpelit
-three.consulting,three.consulting,Finland,software_house,https://github.com/three-consulting
-Recon AI,edgeai.eu,Finland,software_house,https://github.com/ReconAI
-Wirepas,wirepas.com,Finland,software_house,https://github.com/wirepas
-Ultra Video Group,ultravideo.fi,Finland,software_house,https://github.com/ultravideo
-Tampere Hacklab,tampere.hacklab.fi,Finland,software_house,https://github.com/TampereHacklab
-Hion Digital Oy,hiondigital.com,Finland,software_house,https://github.com/devgeniem
-kactus2,funbase.cs.tut.fi,Finland,software_house,https://github.com/kactus2
-Customized Parallel Computing group,tuni.fi,Finland,software_house,https://github.com/cpc
-function61.com,function61.com,Finland,software_house,https://github.com/function61
-Inverse Tampere,webpages.tuni.fi,Finland,software_house,https://github.com/InverseTampere
-Vilkas Group Oy,vilkas.fi,Finland,software_house,https://github.com/vilkasgroup
-City of Tampere,data.tampere.fi,Finland,software_house,https://github.com/Tampere
-Haltu,haltu.fi,Finland,software_house,https://github.com/haltu
-Sensotrend Oy,sensotrend.com,Finland,software_house,https://github.com/Sensotrend
-FHAIVE,fhaive.fi,Finland,software_house,https://github.com/fhaive
-Conifer Productions,coniferproductions.com,Finland,software_house,https://github.com/coniferprod
-ReceiptHero,getreceipthero.com,Finland,software_house,https://github.com/ReceiptHero
-Cirit,cirit.fi,Finland,software_house,https://github.com/leonidas
-Code::Stats,codestats.net,Finland,software_house,https://github.com/code-stats
-TampereJS,tamperejs.com,Finland,software_house,https://github.com/TampereJS
-IndustoAI,industoai.com,Finland,software_house,https://github.com/industoai
-Cloudpermit,cloudpermit.com,Finland,software_house,https://github.com/cloudpermit
-GeriLife,geri.life,Finland,software_house,https://github.com/GeriLife
-CLOWEE - CLoud and Web Engineering,research.tuni.fi,Finland,software_house,https://github.com/clowee
-HappyOrNot,happy-or-not.com,Finland,software_house,https://github.com/happyornot
-Con²,con2.fi,Finland,software_house,https://github.com/con2
-Redicom,redicom.fi,Finland,software_house,https://github.com/RedicomOy
-FabricAI,fabricai.fi,Finland,software_house,https://github.com/fabricai
-iDiD digital signage.,idid.fi,Finland,software_house,https://github.com/connectingtalents
-Kodan,kodan.fi,Finland,software_house,https://github.com/kodanbce
-Codemenders Oy,codemenders.com,Finland,software_house,https://github.com/codemenders-oy
-SWÄG,swaeg.net,Finland,software_house,https://github.com/Swaeg
-Nobody Engineering,nobody.engineering,Finland,software_house,https://github.com/valaatech
-sendanor,sendanor.fi,Finland,software_house,https://github.com/sendanor
-Tampere University - Pervasive Computing Laboratory,pervasive.cs.tut.fi,Finland,software_house,https://github.com/pervcomp
-Padio Ltd,padio.fi,Finland,software_house,https://github.com/PadioLtd
-Futurable Oy,futurable.fi,Finland,software_house,https://github.com/futurable
-Tappara.co,tappara.co,Finland,software_house,https://github.com/TapparaCo
-Aiso,aiso.fi,Finland,software_house,https://github.com/aiso-oy
-Combinostics Oy,combinostics.com,Finland,software_house,https://github.com/Combinostics
-amabit-oy,amabit.fi,Finland,software_house,https://github.com/amabit-oy
-Markku.ai,markku.ai,Finland,software_house,https://github.com/markku-ai
-Owl Forestry,owlforestry.com,Finland,software_house,https://github.com/owlforestry
-Keksi Labs,keksi.io,Finland,software_house,https://github.com/KeksiLabs
-TeacherGaming LLC,teachergaming.com,Finland,software_house,https://github.com/TeacherGaming
-Fiftyseven,breachent.com,Finland,software_house,https://github.com/Fiftyseven
-Vexlum Ltd.,vexlum.com,Finland,software_house,https://github.com/vexlum
-Toriverkosto Oy,toriverkosto.fi,Finland,software_house,https://github.com/Toriverkosto
-VAU Company,vau.company,Finland,software_house,https://github.com/VauCompany
-Bescom,bescom.fi,Finland,software_house,https://github.com/bescom
-ITS Factory,wiki.itsfactory.fi,Finland,software_house,https://github.com/ITSFactory
-Ebax Oy,ebax.fi,Finland,software_house,https://github.com/ebax
-Soiva Technology,soiva.fi,Finland,software_house,https://github.com/soiva
-RefleKron Ltd.,reflekron.com,Finland,software_house,https://github.com/reflekron
-Realin Oy,realin.fi,Finland,software_house,https://github.com/Realin-Oy
-SOURCE ry,source.club,Finland,software_house,https://github.com/SOURCE-ry
-Lupapiste,lupapiste.fi,Finland,software_house,https://github.com/lupapiste
-Modeemi ry,modeemi.fi,Finland,software_house,https://github.com/modeemi
-Web Dev & Sausages,webdevandsausages.org,Finland,software_house,https://github.com/webDevAndSausages
-rxions,rxions.com,Finland,software_house,https://github.com/rxions
-RARE,rare.fi,Finland,software_house,https://github.com/rareagency
-Mindfindr,mindfindr.com,Finland,software_house,https://github.com/Mindfindr
-Buildlink Oy,buildlink.fi,Finland,software_house,https://github.com/Buildlink
-Conikuvat.fi,conikuvat.fi,Finland,software_house,https://github.com/conikuvat
-T3 Smart Campus,tampere3.fi,Finland,software_house,https://github.com/T3SC
-Fonsia,fonsia.com,Finland,software_house,https://github.com/fonsia
-APInf,apinf.com,Finland,software_house,https://github.com/apinf
-Tallessa,tallessa.eu,Finland,software_house,https://github.com/tallessa
-Tampereen Teekkarikamerat,ttkamerat.fi,Finland,software_house,https://github.com/TT-kamerat
-Bananas (Brawo),brawo.fi,Finland,software_house,https://github.com/bananas-oy
-FitWood of Scandinavia,fitwood.com,Finland,software_house,https://github.com/FitWood
-SuperHelio Oy,superhelio.com,Finland,software_house,https://github.com/superhelio
-Quva Oy,quva.fi,Finland,software_house,https://github.com/Quva
-Akateeminen Kynäriliiga,akl.tite.fi,Finland,software_house,https://github.com/kynarilaarnio
-KirjApp - A book review app made with React,kirjapp.github.io,Finland,software_house,https://github.com/KirjApp
-Trackinno Oy,trackinno.com,Finland,software_house,https://github.com/Trackinno
-Etteplan MORE,etteplanmore.com,Finland,software_house,https://github.com/etteplanmore
-AgiSol Ltd,agisol.fi,Finland,software_house,https://github.com/AgiSol
-Pihvi.io,pihvi.io,Finland,software_house,https://github.com/pihvi-io
-Kaski Studios,kaskistudios.fi,Finland,software_house,https://github.com/KaskiStudios
-Tampereen Suomi-Romania Yhdistys,suomi-romania.fi,Finland,software_house,https://github.com/tamsuro
-Mowhi,mowhi.com,Finland,software_house,https://github.com/MowhiCorp
-Infant Cognition Laboratory Tampere,uta.fi,Finland,software_house,https://github.com/infant-cognition-tampere
-ZEALBOTS,zealbots.com,Finland,software_house,https://github.com/zealbots
-Exafore Oy,exafore.com,Finland,software_house,https://github.com/exafore
-Vanced,vancedapp.com,Finland,software_house,https://github.com/TeamVanced
-Sailfish OS,sailfishos.org,Finland,software_house,https://github.com/sailfishos
-Wolt,wolt.com,Finland,software_house,https://github.com/creditornot
-Nue,nuejs.org,Finland,software_house,https://github.com/nuejs
-KONE International Oyj,kone.com,Finland,software_house,https://github.com/konecorp
-devChallenges.io | Real-life Coding Projects to become a Software Engineer,devchallenges.io,Finland,software_house,https://github.com/devchallenges-io
-Integrify,integrify.io,Finland,software_house,https://github.com/Integrify-Finland
-ICEYE Ltd,iceye.com,Finland,software_house,https://github.com/iceye-ltd
-Trimble Tekla,tekla.com,Finland,software_house,https://github.com/TrimbleSolutionsCorporation
-Flow AI,flow-ai.com,Finland,software_house,https://github.com/flowaicom
-Google Tag Manager Templates by Simo Ahava,simoahava.com,Finland,software_house,https://github.com/gtm-templates-simo-ahava
-Spectacular AI,spectacularai.com,Finland,software_house,https://github.com/SpectacularAI
-Sens Wear,sens-wear.com,Finland,software_house,https://github.com/Sens-Wear
-Hexlet Basics,code-basics.com,Finland,software_house,https://github.com/hexlet-basics
-WeKan,wekan.fi,Finland,software_house,https://github.com/wekan
-Reaktor,reaktor.com,Finland,software_house,https://github.com/reaktor
-Solita,solita.fi,Finland,software_house,https://github.com/solita
-ETS2LA,ets2la.com,Finland,software_house,https://github.com/ETS2LA
-Automating GIS processes,autogis-site.readthedocs.io,Finland,software_house,https://github.com/Automating-GIS-processes
-Ahmia,ahmia.fi,Finland,software_house,https://github.com/ahmia
-TIERS,tiers.utu.fi,Finland,software_house,https://github.com/TIERS
-Gurux Ltd,gurux.org,Finland,software_house,https://github.com/Gurux
-Open-Xchange Oy,open-xchange.com,Finland,software_house,https://github.com/dovecot
-Yleisradio Oy,yle.fi,Finland,software_house,https://github.com/Yleisradio
-IQM,meetiqm.com,Finland,software_house,https://github.com/iqm-finland
-Testausserveri ry,testausserveri.fi,Finland,software_house,https://github.com/Testausserveri
-Remedy Entertainment,remedygames.com,Finland,software_house,https://github.com/Remedy-Entertainment
-AaltoML,arno.solin.fi,Finland,software_house,https://github.com/AaltoML
-PostiDigital,posti.com,Finland,software_house,https://github.com/PostiDigital
-Henki Robotics,henkirobotics.com,Finland,software_house,https://github.com/henki-robotics
-rOpenGov,ropengov.org,Finland,software_house,https://github.com/rOpenGov
-TurkuNLP Group - IT Department - University of Turku,turkunlp.org,Finland,software_house,https://github.com/TurkuNLP
-Eficode,eficode.com,Finland,software_house,https://github.com/eficode
-Eiger,eiger.co,Finland,software_house,https://github.com/eigerco
-Ruuvi,ruuvi.com,Finland,software_house,https://github.com/ruuvi
-KTS,kts.tech,Finland,software_house,https://github.com/ktsstudio
-JuliaFEM,juliafem.github.io,Finland,software_house,https://github.com/JuliaFEM
-Rightware,rightware.com,Finland,software_house,https://github.com/rightware
-Koodiklinikka,koodiklinikka.fi,Finland,software_house,https://github.com/koodiklinikka
-Psyche's Royale Gaming ry,altzone.fi,Finland,software_house,https://github.com/Alt-Org
-Xamk Gamelab,gamelab.fi,Finland,software_house,https://github.com/XamkGamelab
-Aalto-CFD,aalto.fi,Finland,software_house,https://github.com/Aalto-CFD
-Gispo Ltd,gispo.fi,Finland,software_house,https://github.com/GispoCoding
-National Land Survey of Finland (Maanmittauslaitos),maanmittauslaitos.fi,Finland,software_house,https://github.com/nlsfi
-And Bible,andbible.org,Finland,software_house,https://github.com/AndBible
-Innofactor Plc,innofactor.com,Finland,software_house,https://github.com/innofactororg
-Nordic Giant,nordicgiant2.github.io,Finland,software_house,https://github.com/nordicgiant2
-Tuxera,tuxera.com,Finland,software_house,https://github.com/tuxera
-Digitoimisto Dude Oy,dude.fi,Finland,software_house,https://github.com/digitoimistodude
-Sailfish OS Adaptation Repositories,docs.sailfishos.org,Finland,software_house,https://github.com/mer-hybris
-Frends EiPaaS,frends.com,Finland,software_house,https://github.com/FrendsPlatform
-DIGImend,digimend.github.io,Finland,software_house,https://github.com/DIGImend
-Pinja,pinja.com,Finland,software_house,https://github.com/by-pinja
-Hexlet Boilerplates,hexlet.io,Finland,software_house,https://github.com/hexlet-boilerplates
-To Data & Beyond,todatabeyond.com,Finland,software_house,https://github.com/To-Data-Beyond
-Gofore,gofore.com,Finland,software_house,https://github.com/gofore
-GPT-Lab,gpt-lab.eu,Finland,software_house,https://github.com/GPT-Laboratory
-Aalto Scientific Computing,scicomp.aalto.fi,Finland,software_house,https://github.com/AaltoSciComp
-Algorithmiq,algorithmiq.fi,Finland,software_house,https://github.com/Algorithmiq
-"Fork, Commit, Merge",forkcommitmerge.dev,Finland,software_house,https://github.com/fork-commit-merge
-Aalto Probabilistic Machine Learning group,research.cs.aalto.fi,Finland,software_house,https://github.com/AaltoPML
-Solteq,solteq.com,Finland,software_house,https://github.com/Solteq
-Cell Migration Lab,cellmig.org,Finland,software_house,https://github.com/CellMigrationLab
-Enable Banking,enablebanking.com,Finland,software_house,https://github.com/enablebanking
-Loiste Interactive,loisteinteractive.com,Finland,software_house,https://github.com/loiste-interactive
-Vaisala,vaisala.com,Finland,software_house,https://github.com/vaisala-oss
-Raision seudun koulutuskuntayhtymä,raseko.fi,Finland,software_house,https://github.com/Raision-seudun-koulutuskuntayhtyma
-Gamma-Opt,gamma-opt.aalto.fi,Finland,software_house,https://github.com/gamma-opt
-Karelics Oy,karelics.fi,Finland,software_house,https://github.com/Karelics
-FakeFish,fakefishgames.com,Finland,software_house,https://github.com/FakeFishGames
-Valohai,valohai.com,Finland,software_house,https://github.com/valohai
-Maunium,mau.fi,Finland,software_house,https://github.com/maunium
-Check First,checkfirst.network,Finland,software_house,https://github.com/CheckFirstHQ
-VR Group Ltd,vrgroup.fi,Finland,software_house,https://github.com/FinnishRail
-Väylävirasto - Trafikledsverket - Finnish Transport Infrastructure Agency,vayla.fi,Finland,software_house,https://github.com/finnishtransportagency
-Finnish Digital Agency,dvv.fi,Finland,software_house,https://github.com/vrk-kpa
-DigitalWaters-fi,digitalwaters.fi,Finland,software_house,https://github.com/DigitalWaters-fi
-VTT Technical Research Centre of Finland Ltd,vttresearch.com,Finland,software_house,https://github.com/vttresearch
-Health Intelligence Lab,jiancheng-yang.com,Finland,software_house,https://github.com/HINTLab
-Aaltoes,aaltoes.com,Finland,software_house,https://github.com/aaltoes-tech
-Doctave,doctave.com,Finland,software_house,https://github.com/Doctave
-Swashdata tech oy,swashapp.io,Finland,software_house,https://github.com/swashapp
-LightningChart,lightningchart.com,Finland,software_house,https://github.com/Lightning-Chart
-Geo-Python-2023,geo-python.github.io,Finland,software_house,https://github.com/Geo-Python-2023
-BoilingData,boilingdata.com,Finland,software_house,https://github.com/boilingdata
-Geo-Python 2022,geo-python-site.readthedocs.io,Finland,software_house,https://github.com/Geo-Python-2022
-Softlandia,softlandia.com,Finland,software_house,https://github.com/Softlandia-Ltd
-Syke Open Development,syke.fi,Finland,software_house,https://github.com/sykefi
-Fish Pond Studio,fishpondstudio.com,Finland,software_house,https://github.com/fishpondstudio
-Simucube,simucube.com,Finland,software_house,https://github.com/Simucube
-Kalapaja,kampe.la,Finland,software_house,https://github.com/Kalapaja
-Geological Survey of Finland (Geologian tutkimuskeskus),gtk.fi,Finland,software_house,https://github.com/gtkfi
-The Multiobjective Optimization Group,optgroup.it.jyu.fi,Finland,software_house,https://github.com/industrial-optimization-group
-Flowplayer,flowplayer.com,Finland,software_house,https://github.com/flowplayer
-Koha-Suomi,koha-suomi.fi,Finland,software_house,https://github.com/KohaSuomi
-Cauldron Development,cauldrondevelopment.com,Finland,software_house,https://github.com/CauldronDevelopmentLLC
-GenomeSpy,genomespy.app,Finland,software_house,https://github.com/genome-spy
-Double Open,doubleopen.io,Finland,software_house,https://github.com/doubleopen-io
-Aalto University Intelligent Robotics,irobotics.aalto.fi,Finland,software_house,https://github.com/aalto-intelligent-robotics
-Visilean Ltd,visilean.com,Finland,software_house,https://github.com/Visilean-Ltd
-Diploi,diploi.com,Finland,software_house,https://github.com/diploi
-F-Secure Corporation,f-secure.com,Finland,software_house,https://github.com/F-Secure-web
-Elisa Polystar,elisapolystar.com,Finland,software_house,https://github.com/elisapolystar
-Findy Agency,findy-network.github.io,Finland,software_house,https://github.com/findy-network
+name,website,country,city,type,source_url
+Aiven,aiven.io,Finland,,software_house,https://github.com/aiven
+Buttercup,buttercup.pw,Finland,,software_house,https://github.com/buttercup
+FMI Open Development,ilmatieteenlaitos.fi,Finland,,software_house,https://github.com/fmidev
+Smartly,smartly.io,Finland,,software_house,https://github.com/smartlyio
+"Department of Computer Science, University of Helsinki",cs.helsinki.fi,Finland,,software_house,https://github.com/UniversityOfHelsinkiCS
+HSL Developer Community,dev.hsl.fi,Finland,,software_house,https://github.com/HSLdevcom
+City of Helsinki,hel.fi,Finland,,software_house,https://github.com/City-of-Helsinki
+Surfaces and Interfaces at the Nanoscale,physics.aalto.fi,Finland,,software_house,https://github.com/SINGROUP
+National Library of Finland,nationallibrary.fi,Finland,,software_house,https://github.com/NatLibFi
+Nitor,nitor.com,Finland,,software_house,https://github.com/NitorCreations
+Algorithmic Bioinformatics Lab @ University of Helsinki,helsinki.fi,Finland,,software_house,https://github.com/algbio
+Loupedeck,loupedeck.com,Finland,,software_house,https://github.com/Loupedeck
+Solibri,solibri.com,Finland,,software_house,https://github.com/Solibri
+Ultimate.,ultimate.ai,Finland,,software_house,https://github.com/ultimateai
+Codership,galeracluster.com,Finland,,software_house,https://github.com/codership
+Opetushallitus - Finnish National Agency for Education,oph.fi,Finland,,software_house,https://github.com/Opetushallitus
+Unity Technologies Oy,unity3d.com,Finland,,software_house,https://github.com/Applifier
+Helsinki Hacklab,helsinki.hacklab.fi,Finland,,software_house,https://github.com/HelsinkiHacklab
+Hoxhunt,hoxhunt.com,Finland,,software_house,https://github.com/hoxhunt
+GEP Solutions Sp. z o. o.,opuscapita.com,Finland,,software_house,https://github.com/OpusCapita
+ACTRIS Cloudnet,cloudnet.fmi.fi,Finland,,software_house,https://github.com/actris-cloudnet
+Nosto,nosto.com,Finland,,software_house,https://github.com/Nosto
+Computational Behavior Lab @ Aalto University,cbl.aalto.fi,Finland,,software_house,https://github.com/aalto-ui
+Alvar Carto,alvarcarto.com,Finland,,software_house,https://github.com/alvarcarto
+Sports Tracking Technologies Ltd.,sports-tracker.com,Finland,,software_house,https://github.com/SportsTrackingTechnologies
+SwappieHQ,swappie.com,Finland,,software_house,https://github.com/swappiehq
+IPRally,iprally.com,Finland,,software_house,https://github.com/iprally
+Junction,hackjunction.com,Finland,,software_house,https://github.com/hackjunction
+Virittämö Helsinki,virittamohelsinki.fi,Finland,,software_house,https://github.com/VirittamoHelsinki
+callstats.io,callstats.io,Finland,,software_house,https://github.com/callstats-io
+Mainframe Industries,themainframe.com,Finland,,software_house,https://github.com/mainframeindustries
+Holvi Payment Services Ltd,holvi.com,Finland,,software_house,https://github.com/holvi
+Forum Virium Helsinki,forumvirium.fi,Finland,,software_house,https://github.com/ForumViriumHelsinki
+DNA Plc (Online Services),dna.fi,Finland,,software_house,https://github.com/DNA-Online-Services
+Helsinki Finite-State Technology,hfst.github.io,Finland,,software_house,https://github.com/hfst
+Wunderdog,wunderdog.io,Finland,,software_house,https://github.com/wunderdogsw
+Crasman,crasman.fi,Finland,,software_house,https://github.com/crasman
+Luomus,laji.fi,Finland,,software_house,https://github.com/luomus
+Meemoo hackable web apps,meemoo.org,Finland,,software_house,https://github.com/meemoo
+PHZ.fi Full Stack,phz.fi,Finland,,software_house,https://github.com/phzfi
+noice-com,noice.com,Finland,,software_house,https://github.com/noice-com
+HypeHype,hypehype.com,Finland,,software_house,https://github.com/Frogmind
+Meeshkan,meeshkan.com,Finland,,software_house,https://github.com/meeshkan
+Fraktio,fraktio.fi,Finland,,software_house,https://github.com/fraktio
+Finnplay Technologies Oy,finnplay.com,Finland,,software_house,https://github.com/finnplay
+Human Sciences – Computing Interaction Research Group,heldig.fi,Finland,,software_house,https://github.com/hsci-r
+Entropy,entropy.fi,Finland,,software_house,https://github.com/EntropyRy
+ReactFinland,react-finland.fi,Finland,,software_house,https://github.com/ReactFinland
+Corrsy,corrsy.com,Finland,,software_house,https://github.com/corrsy-digital
+Pellervo Economic Research PTT,ptt.fi,Finland,,software_house,https://github.com/pttry
+Hyvän mielen pelit ry,hyvanmielenpelit.fi,Finland,,software_house,https://github.com/hyvanmielenpelit
+three.consulting,three.consulting,Finland,,software_house,https://github.com/three-consulting
+Recon AI,edgeai.eu,Finland,,software_house,https://github.com/ReconAI
+Ultra Video Group,ultravideo.fi,Finland,,software_house,https://github.com/ultravideo
+kactus2,funbase.cs.tut.fi,Finland,,software_house,https://github.com/kactus2
+Customized Parallel Computing group,tuni.fi,Finland,,software_house,https://github.com/cpc
+function61.com,function61.com,Finland,,software_house,https://github.com/function61
+Inverse Tampere,webpages.tuni.fi,Finland,,software_house,https://github.com/InverseTampere
+City of Tampere,data.tampere.fi,Finland,,software_house,https://github.com/Tampere
+FHAIVE,fhaive.fi,Finland,,software_house,https://github.com/fhaive
+Conifer Productions,coniferproductions.com,Finland,,software_house,https://github.com/coniferprod
+Code::Stats,codestats.net,Finland,,software_house,https://github.com/code-stats
+TampereJS,tamperejs.com,Finland,,software_house,https://github.com/TampereJS
+Cloudpermit,cloudpermit.com,Finland,,software_house,https://github.com/cloudpermit
+GeriLife,geri.life,Finland,,software_house,https://github.com/GeriLife
+CLOWEE - CLoud and Web Engineering,research.tuni.fi,Finland,,software_house,https://github.com/clowee
+HappyOrNot,happy-or-not.com,Finland,,software_house,https://github.com/happyornot
+Con²,con2.fi,Finland,,software_house,https://github.com/con2
+Redicom,redicom.fi,Finland,,software_house,https://github.com/RedicomOy
+FabricAI,fabricai.fi,Finland,,software_house,https://github.com/fabricai
+iDiD digital signage.,idid.fi,Finland,,software_house,https://github.com/connectingtalents
+Codemenders Oy,codemenders.com,Finland,,software_house,https://github.com/codemenders-oy
+SWÄG,swaeg.net,Finland,,software_house,https://github.com/Swaeg
+Tampere University - Pervasive Computing Laboratory,pervasive.cs.tut.fi,Finland,,software_house,https://github.com/pervcomp
+Padio Ltd,padio.fi,Finland,,software_house,https://github.com/PadioLtd
+Futurable Oy,futurable.fi,Finland,,software_house,https://github.com/futurable
+Tappara.co,tappara.co,Finland,,software_house,https://github.com/TapparaCo
+Markku.ai,markku.ai,Finland,,software_house,https://github.com/markku-ai
+Owl Forestry,owlforestry.com,Finland,,software_house,https://github.com/owlforestry
+Keksi Labs,keksi.io,Finland,,software_house,https://github.com/KeksiLabs
+TeacherGaming LLC,teachergaming.com,Finland,,software_house,https://github.com/TeacherGaming
+Fiftyseven,breachent.com,Finland,,software_house,https://github.com/Fiftyseven
+Toriverkosto Oy,toriverkosto.fi,Finland,,software_house,https://github.com/Toriverkosto
+Bescom,bescom.fi,Finland,,software_house,https://github.com/bescom
+ITS Factory,wiki.itsfactory.fi,Finland,,software_house,https://github.com/ITSFactory
+RefleKron Ltd.,reflekron.com,Finland,,software_house,https://github.com/reflekron
+SOURCE ry,source.club,Finland,,software_house,https://github.com/SOURCE-ry
+Lupapiste,lupapiste.fi,Finland,,software_house,https://github.com/lupapiste
+Modeemi ry,modeemi.fi,Finland,,software_house,https://github.com/modeemi
+Web Dev & Sausages,webdevandsausages.org,Finland,,software_house,https://github.com/webDevAndSausages
+rxions,rxions.com,Finland,,software_house,https://github.com/rxions
+RARE,rare.fi,Finland,,software_house,https://github.com/rareagency
+Conikuvat.fi,conikuvat.fi,Finland,,software_house,https://github.com/conikuvat
+T3 Smart Campus,tampere3.fi,Finland,,software_house,https://github.com/T3SC
+APInf,apinf.com,Finland,,software_house,https://github.com/apinf
+Tallessa,tallessa.eu,Finland,,software_house,https://github.com/tallessa
+SuperHelio Oy,superhelio.com,Finland,,software_house,https://github.com/superhelio
+Akateeminen Kynäriliiga,akl.tite.fi,Finland,,software_house,https://github.com/kynarilaarnio
+KirjApp - A book review app made with React,kirjapp.github.io,Finland,,software_house,https://github.com/KirjApp
+Trackinno Oy,trackinno.com,Finland,,software_house,https://github.com/Trackinno
+Pihvi.io,pihvi.io,Finland,,software_house,https://github.com/pihvi-io
+Kaski Studios,kaskistudios.fi,Finland,,software_house,https://github.com/KaskiStudios
+Tampereen Suomi-Romania Yhdistys,suomi-romania.fi,Finland,,software_house,https://github.com/tamsuro
+Mowhi,mowhi.com,Finland,,software_house,https://github.com/MowhiCorp
+Infant Cognition Laboratory Tampere,uta.fi,Finland,,software_house,https://github.com/infant-cognition-tampere
+ZEALBOTS,zealbots.com,Finland,,software_house,https://github.com/zealbots
+Vanced,vancedapp.com,Finland,,software_house,https://github.com/TeamVanced
+Wolt,wolt.com,Finland,,software_house,https://github.com/creditornot
+Nue,nuejs.org,Finland,,software_house,https://github.com/nuejs
+KONE International Oyj,kone.com,Finland,,software_house,https://github.com/konecorp
+devChallenges.io | Real-life Coding Projects to become a Software Engineer,devchallenges.io,Finland,,software_house,https://github.com/devchallenges-io
+Integrify,integrify.io,Finland,,software_house,https://github.com/Integrify-Finland
+Flow AI,flow-ai.com,Finland,,software_house,https://github.com/flowaicom
+Google Tag Manager Templates by Simo Ahava,simoahava.com,Finland,,software_house,https://github.com/gtm-templates-simo-ahava
+Spectacular AI,spectacularai.com,Finland,,software_house,https://github.com/SpectacularAI
+Sens Wear,sens-wear.com,Finland,,software_house,https://github.com/Sens-Wear
+WeKan,wekan.fi,Finland,,software_house,https://github.com/wekan
+Solita,solita.fi,Finland,,software_house,https://github.com/solita
+ETS2LA,ets2la.com,Finland,,software_house,https://github.com/ETS2LA
+Automating GIS processes,autogis-site.readthedocs.io,Finland,,software_house,https://github.com/Automating-GIS-processes
+TIERS,tiers.utu.fi,Finland,,software_house,https://github.com/TIERS
+Gurux Ltd,gurux.org,Finland,,software_house,https://github.com/Gurux
+Open-Xchange Oy,open-xchange.com,Finland,,software_house,https://github.com/dovecot
+Yleisradio Oy,yle.fi,Finland,,software_house,https://github.com/Yleisradio
+IQM,meetiqm.com,Finland,,software_house,https://github.com/iqm-finland
+AaltoML,arno.solin.fi,Finland,,software_house,https://github.com/AaltoML
+PostiDigital,posti.com,Finland,,software_house,https://github.com/PostiDigital
+rOpenGov,ropengov.org,Finland,,software_house,https://github.com/rOpenGov
+TurkuNLP Group - IT Department - University of Turku,turkunlp.org,Finland,,software_house,https://github.com/TurkuNLP
+Eiger,eiger.co,Finland,,software_house,https://github.com/eigerco
+JuliaFEM,juliafem.github.io,Finland,,software_house,https://github.com/JuliaFEM
+Rightware,rightware.com,Finland,,software_house,https://github.com/rightware
+Psyche's Royale Gaming ry,altzone.fi,Finland,,software_house,https://github.com/Alt-Org
+Xamk Gamelab,gamelab.fi,Finland,,software_house,https://github.com/XamkGamelab
+Aalto-CFD,aalto.fi,Finland,,software_house,https://github.com/Aalto-CFD
+National Land Survey of Finland (Maanmittauslaitos),maanmittauslaitos.fi,Finland,,software_house,https://github.com/nlsfi
+And Bible,andbible.org,Finland,,software_house,https://github.com/AndBible
+Innofactor Plc,innofactor.com,Finland,,software_house,https://github.com/innofactororg
+Nordic Giant,nordicgiant2.github.io,Finland,,software_house,https://github.com/nordicgiant2
+Tuxera,tuxera.com,Finland,,software_house,https://github.com/tuxera
+Sailfish OS Adaptation Repositories,docs.sailfishos.org,Finland,,software_house,https://github.com/mer-hybris
+DIGImend,digimend.github.io,Finland,,software_house,https://github.com/DIGImend
+Hexlet Boilerplates,hexlet.io,Finland,,software_house,https://github.com/hexlet-boilerplates
+"Fork, Commit, Merge",forkcommitmerge.dev,Finland,,software_house,https://github.com/fork-commit-merge
+Aalto Probabilistic Machine Learning group,research.cs.aalto.fi,Finland,,software_house,https://github.com/AaltoPML
+Solteq,solteq.com,Finland,,software_house,https://github.com/Solteq
+Enable Banking,enablebanking.com,Finland,,software_house,https://github.com/enablebanking
+Loiste Interactive,loisteinteractive.com,Finland,,software_house,https://github.com/loiste-interactive
+Vaisala,vaisala.com,Finland,,software_house,https://github.com/vaisala-oss
+Gamma-Opt,gamma-opt.aalto.fi,Finland,,software_house,https://github.com/gamma-opt
+Väylävirasto - Trafikledsverket - Finnish Transport Infrastructure Agency,vayla.fi,Finland,,software_house,https://github.com/finnishtransportagency
+Finnish Digital Agency,dvv.fi,Finland,,software_house,https://github.com/vrk-kpa
+VTT Technical Research Centre of Finland Ltd,vttresearch.com,Finland,,software_house,https://github.com/vttresearch
+Health Intelligence Lab,jiancheng-yang.com,Finland,,software_house,https://github.com/HINTLab
+Swashdata tech oy,swashapp.io,Finland,,software_house,https://github.com/swashapp
+LightningChart,lightningchart.com,Finland,,software_house,https://github.com/Lightning-Chart
+Geo-Python-2023,geo-python.github.io,Finland,,software_house,https://github.com/Geo-Python-2023
+Geo-Python 2022,geo-python-site.readthedocs.io,Finland,,software_house,https://github.com/Geo-Python-2022
+Softlandia,softlandia.com,Finland,,software_house,https://github.com/Softlandia-Ltd
+Syke Open Development,syke.fi,Finland,,software_house,https://github.com/sykefi
+Fish Pond Studio,fishpondstudio.com,Finland,,software_house,https://github.com/fishpondstudio
+Simucube,simucube.com,Finland,,software_house,https://github.com/Simucube
+Kalapaja,kampe.la,Finland,,software_house,https://github.com/Kalapaja
+Flowplayer,flowplayer.com,Finland,,software_house,https://github.com/flowplayer
+Koha-Suomi,koha-suomi.fi,Finland,,software_house,https://github.com/KohaSuomi
+Double Open,doubleopen.io,Finland,,software_house,https://github.com/doubleopen-io
+Visilean Ltd,visilean.com,Finland,,software_house,https://github.com/Visilean-Ltd
+F-Secure Corporation,f-secure.com,Finland,,software_house,https://github.com/F-Secure-web
+Findy Agency,findy-network.github.io,Finland,,software_house,https://github.com/findy-network
+Datateknologerna vid Åbo Akademi rf,datateknologerna.org,Finland,,software_house,https://github.com/Datateknologerna-vid-Abo-Akademi
+Identio,identio.fi,Finland,,software_house,https://github.com/Identiofi
+University of Turku,utu.fi,Finland,,software_house,https://github.com/utu
+Taiste Oy,taiste.fi,Finland,,software_house,https://github.com/taiste
+Turku Hacklab,turku.hacklab.fi,Finland,,software_house,https://github.com/hacklab-turku
+Kvanttori,kvanttori.com,Finland,,software_house,https://github.com/KvanttoriOy
+Asteriski Ry,asteriski.fi,Finland,,software_house,https://github.com/asteriskiry
+Anders Innovations,andersinnovations.com,Finland,,software_house,https://github.com/andersinno
+Digit ry,digit.fi,Finland,,software_house,https://github.com/DigitKoodit
+Aucor Oy,aucor.fi,Finland,,software_house,https://github.com/aucor
+AradoLabs,arado.fi,Finland,,software_house,https://github.com/AradoLabs
+Nordic Venture Family - Code Distillery,nvf.fi,Finland,,software_house,https://github.com/CodeDistillery
+SGEO,sgeo.fi,Finland,,software_house,https://github.com/StructuralGeologyCompany
+Turku Centre for Computer Science – TUCS,tucs.fi,Finland,,software_house,https://github.com/TUCS-Finland
+Aktual Oy,aktual.fi,Finland,,software_house,https://github.com/Aktual-Oy
+Software Engineering Laboratory at Åbo Akademi University,abo.fi,Finland,,software_house,https://github.com/SELAB-AA
+Hidex Oy,hidex.com,Finland,,software_house,https://github.com/hidex-oy
+BeanBakers,beanbakers.fi,Finland,,software_house,https://github.com/beanbakers
+Turku Forge,turkuforge.fi,Finland,,software_house,https://github.com/TurkuForge
+Hyvinvoinnin Tavaratalo Oy,hyvinvoinnin.fi,Finland,,software_house,https://github.com/hyvinvoinnin
+Eduten,eduten.com,Finland,,software_house,https://github.com/edutencom
+Unforgiven.pl,unforgiven.pl,Finland,,software_house,https://github.com/UnforgivenPL
+Poutapilvi web design,poutapilvi.fi,Finland,,software_house,https://github.com/poutapilvi
+Drontti Oy,drontti.fi,Finland,,software_house,https://github.com/Drontti
+Auria Clinical Informatics,auria.fi,Finland,,software_house,https://github.com/auriadih
+Triopak Oy,triopak.fi,Finland,,software_house,https://github.com/Triopak
+Embedded Systems Laboratory at Åbo Akademi University,research.it.abo.fi,Finland,,software_house,https://github.com/ESLab
+Tiny Villain,tinyvillain.com,Finland,,software_house,https://github.com/tinyvillain
+MAF Solutions,mafsolutions.fi,Finland,,software_house,https://github.com/maf-solutions
+IT-mies,itmies.fi,Finland,,software_house,https://github.com/it-mies
+BIGDATAPUMP,bigdatapump.com,Finland,,software_house,https://github.com/bigdatapump
+HUB Turku,hubturku.com,Finland,,software_house,https://github.com/hub-turku
+Viversion Ltd,viversion.com,Finland,,software_house,https://github.com/Viversion
+Kanava.to,kanava.to,Finland,,software_house,https://github.com/Kanava
+peelonet,peelo.net,Finland,,software_house,https://github.com/peelonet
+Node Solutions,node.solutions,Finland,,software_house,https://github.com/nodesolutions
+Logitrail Oy,logitrail.com,Finland,,software_house,https://github.com/logitrail
+Ahremaa Oy,ahremaa.fi,Finland,,software_house,https://github.com/ahremaa
+UBC SCC,ubc-sustainable.net,Finland,,software_house,https://github.com/ubcenvcom
+Nosto Consulting Oy,nostoconsulting.fi,Finland,,software_house,https://github.com/Nosto-Consulting-Oy
+Groke Technologies,groke-tech.com,Finland,,software_house,https://github.com/groke-technologies
+Snowfall,snowfall.fi,Finland,,software_house,https://github.com/SnowfallGames
+Lounaistieto,lounaistieto.fi,Finland,,software_house,https://github.com/Lounaispaikka
+Technology Research Center,trc.utu.fi,Finland,,software_house,https://github.com/ututrc
+ExtraVerd Oy,extraverd.com,Finland,,software_house,https://github.com/ExtraVerd
+Partiopoikalippukunta Turun Sinikotkat ry,sinikotkat.fi,Finland,,software_house,https://github.com/sinikotkat
+EM Systems Oy,emsystems.fi,Finland,,software_house,https://github.com/EMSystemsOy
+Revire Perintä Oy,revire.fi,Finland,,software_house,https://github.com/kuntaperinta
+Bittinosturi Oy,bittinosturi.fi,Finland,,software_house,https://github.com/bittinosturi
+Indium Games,indiumgames.fi,Finland,,software_house,https://github.com/IndiumGames
+Kannettavatietokone.fi,kannettavatietokone.fi,Finland,,software_house,https://github.com/LapTechOy
+Sovector Oy,sovector.fi,Finland,,software_house,https://github.com/sovector
+Ecom Oy,ecom.fi,Finland,,software_house,https://github.com/ecomfi
+Ahco,ahco.fi,Finland,,software_house,https://github.com/AhcoOy
+Indium Technology Oy,indium.fi,Finland,,software_house,https://github.com/IndiumTechnology
+Mellowsoft,mellowsoft.fi,Finland,,software_house,https://github.com/mellowsoft
+Punomo,punomo.fi,Finland,,software_house,https://github.com/Punomo
+Walkbase,walkbase.com,Finland,,software_house,https://github.com/Walkbase
+Hydrohex,hydrohex.com,Finland,,software_house,https://github.com/hydrohex
+Aboa Mare,aboamare.fi,Finland,,software_house,https://github.com/aboamare
+Oulu University Secure Programming Group,ouspg.org,Finland,,software_house,https://github.com/ouspg
+ZEF Oy,zef.fi,Finland,,software_house,https://github.com/zefoy
+badrap.io,badrap.io,Finland,,software_house,https://github.com/badrap
+"Empirical Software Engineering in Software, Systems and Services Research Group",oulu.fi,Finland,,software_house,https://github.com/M3SOulu
+Cadapi,cadapi.fi,Finland,,software_house,https://github.com/HopiaEngineering
+Mystery Islands Music,mysteryislands-music.com,Finland,,software_house,https://github.com/Mystery-Islands-Music
+Cloudamite,cloudamite.com,Finland,,software_house,https://github.com/Cloudamite
+Offcode,offcode.fi,Finland,,software_house,https://github.com/offcode-oy
+Vauhtijuoksu,vauhtijuoksu.fi,Finland,,software_house,https://github.com/Vauhtijuoksu
+Blanko ry,blanko.fi,Finland,,software_house,https://github.com/blankory
+Remod Oy,remod.fi,Finland,,software_house,https://github.com/remodoy
+Sensapex Oy,sensapex.com,Finland,,software_house,https://github.com/sensapex
+GBuilder,gbuilder.com,Finland,,software_house,https://github.com/GroupBuilderOy
+Adminotech Ltd,meshmoon.com,Finland,,software_house,https://github.com/Adminotech
+Buutti,buutti.com,Finland,,software_house,https://github.com/Buutti
+Smilee,smilee.ai,Finland,,software_house,https://github.com/smileeio
+Timegate Instruments Oy,timegate.com,Finland,,software_house,https://github.com/tgioy
+Sysart,sysart.fi,Finland,,software_house,https://github.com/sysart
+RepoKeto Oy,repoketo.fi,Finland,,software_house,https://github.com/RepoKeto
+Nucu Oy,nucubaby.com,Finland,,software_house,https://github.com/NucuOy
+Aimosti,aimosti.com,Finland,,software_house,https://github.com/Aimosti
+Eeku Oy,eeku.fi,Finland,,software_house,https://github.com/eeku-oy
+Digitoimisto Speciaali,speciaali.fi,Finland,,software_house,https://github.com/Digitoimisto-Speciaali
+Sivututka,sivututka.fi,Finland,,software_house,https://github.com/Sivututka
+Finwe Ltd.,finwe.fi,Finland,,software_house,https://github.com/FinweLtd
+Prove Expertise,ohjelmistotestaus.fi,Finland,,software_house,https://github.com/prove
+Oima,oima.fi,Finland,,software_house,https://github.com/OimaFi
+Maxtech Ltd,maxtech.fi,Finland,,software_house,https://github.com/MaxtechLtd
+Frontend Friday,ouluweb.github.io,Finland,,software_house,https://github.com/ouluweb
+Dynimlabs,dynimlabs.com,Finland,,software_house,https://github.com/Dynimlabs
+OAMK Smart Kitchen,oamk.fi,Finland,,software_house,https://github.com/OAMK-Smart-Kitchen
+Oulun Kaupunki - City of Oulu,ouka.fi,Finland,,software_house,https://github.com/Oulunkaupunki
+MediaTeam Oulu,mediateam.oulu.fi,Finland,,software_house,https://github.com/MediaTeamOulu
+The Tidhr Team,tidhr.com,Finland,,software_house,https://github.com/tidhr
+Tui Lab,tuilab.github.io,Finland,,software_house,https://github.com/tuilab
+Luckyfox,luckyfox.fi,Finland,,software_house,https://github.com/luckyfox-fi
+STMR Group,stmr-group.com,Finland,,software_house,https://github.com/STMR-Group
+Thingsee,thingsee.com,Finland,,software_house,https://github.com/thingsee
+Zemeho Ltd,zemeho.com,Finland,,software_house,https://github.com/Zemeho
+Augumenta,augumenta.com,Finland,,software_house,https://github.com/Augumenta
+CodeByte Oy,codebyte.fi,Finland,,software_house,https://github.com/codebyte-oy
+Osuuskunta A. Vipunen,avipunen.fi,Finland,,software_house,https://github.com/avipunen
+Ruby Sauna,rubysauna.org,Finland,,software_house,https://github.com/rubysauna
+TactoTek Group,tactotek.com,Finland,,software_house,https://github.com/tactotek
+LudoCraft Ltd.,ludocraft.com,Finland,,software_house,https://github.com/LudoCraft
+Coresine,coresine.com,Finland,,software_house,https://github.com/coresine
+EnglishScript,englishscript.com,Finland,,software_house,https://github.com/EnglishScript
+Iggo Software Oy,iggosoftware.fi,Finland,,software_house,https://github.com/Iggo-Software-Oy
+Koodikärpät,koodikarpat.com,Finland,,software_house,https://github.com/Koodikarpat
+F-Solutions Oy,f-solutions.fi,Finland,,software_house,https://github.com/f-solutions

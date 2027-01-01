@@ -1,681 +1,1300 @@
-name,website,country,type,source_url
-Cloudflare,cloudflare.com,United Kingdom,software_house,https://github.com/cloudflare
-The App Brewery,appbrewery.com,United Kingdom,software_house,https://github.com/appbrewery
-London App Brewery,appbrewery.co,United Kingdom,software_house,https://github.com/londonappbrewery
-Flutter Community,patreon.com,United Kingdom,software_house,https://github.com/fluttercommunity
-Snyk,snyk.io,United Kingdom,software_house,https://github.com/snyk
-Aztec Network,aztec.network,United Kingdom,software_house,https://github.com/AztecProtocol
-The Economist,economist.com,United Kingdom,software_house,https://github.com/TheEconomist
-Essential Developer,essentialdeveloper.com,United Kingdom,software_house,https://github.com/essentialdevelopercom
-Monzo,monzo.com,United Kingdom,software_house,https://github.com/monzo
-Ministry of Justice,justice.gov.uk,United Kingdom,software_house,https://github.com/ministryofjustice
-OpenFaaS,openfaas.com,United Kingdom,software_house,https://github.com/openfaas
-Hudson and Thames Quantitative Research,hudsonthames.org,United Kingdom,software_house,https://github.com/hudson-and-thames
-Chronicle Software : Open Source,chronicle.software,United Kingdom,software_house,https://github.com/OpenHFT
-M&S Digital Innovation,marksandspencer.com,United Kingdom,software_house,https://github.com/DigitalInnovation
-InstaDeep Ltd,instadeep.com,United Kingdom,software_house,https://github.com/instadeepai
-Gensyn,gensyn.ai,United Kingdom,software_house,https://github.com/gensyn-ai
-Joplin,joplinapp.org,United Kingdom,software_house,https://github.com/joplin
-The Guardian,theguardian.com,United Kingdom,software_house,https://github.com/guardian
-Deliveroo,deliveroo.co.uk,United Kingdom,software_house,https://github.com/deliveroo
-thi.ng,thi.ng,United Kingdom,software_house,https://github.com/thi-ng
-App Ideas,myworkspace.info,United Kingdom,software_house,https://github.com/app-ideas
-BoxyHQ (acquired by Ory),boxyhq.com,United Kingdom,software_house,https://github.com/boxyhq
-Snyk Labs,labs.snyk.io,United Kingdom,software_house,https://github.com/snyk-labs
-Seldon,seldon.io,United Kingdom,software_house,https://github.com/SeldonIO
-Kill Bill,killbill.io,United Kingdom,software_house,https://github.com/killbill
-EDF Energy ltd,edfenergy.com,United Kingdom,software_house,https://github.com/edfenergy
-TypeDB,typedb.com,United Kingdom,software_house,https://github.com/typedb
-Oasis Loss Modelling Framework,oasislmf.github.io,United Kingdom,software_house,https://github.com/OasisLMF
-Materials Design Group,wmd-group.github.io,United Kingdom,software_house,https://github.com/WMD-group
-Tyk Technologies,tyk.io,United Kingdom,software_house,https://github.com/TykTechnologies
-"Ministry of Housing, Communities and Local Government",gov.uk,United Kingdom,software_house,https://github.com/communitiesuk
-Deep Learning Indaba,deeplearningindaba.com,United Kingdom,software_house,https://github.com/deep-learning-indaba
-F-Secure LABS,labs.f-secure.com,United Kingdom,software_house,https://github.com/FSecureLABS
-ASOS,asos.com,United Kingdom,software_house,https://github.com/ASOS
-Gitter,gitter.im,United Kingdom,software_house,https://github.com/gitterHQ
-Collibra,collibra.com,United Kingdom,software_house,https://github.com/collibra
-SPM,fil.ion.ucl.ac.uk,United Kingdom,software_house,https://github.com/spm
-Paddle,paddle.com,United Kingdom,software_house,https://github.com/PaddleHQ
-Html Stream,htmlstream.com,United Kingdom,software_house,https://github.com/htmlstreamofficial
-Reuters Graphics,reuters.com,United Kingdom,software_house,https://github.com/reuters-graphics
-Just Eat,tech.just-eat.com,United Kingdom,software_house,https://github.com/justeat
-GateHub,gatehub.net,United Kingdom,software_house,https://github.com/GateHubNet
-OptiML PSE Lab,imperial.ac.uk,United Kingdom,software_house,https://github.com/OptiMaL-PSE-Lab
-Legal & General Asset Management,am.landg.com,United Kingdom,software_house,https://github.com/LGIM
-AP Signals,apsignals.com,United Kingdom,software_house,https://github.com/APSignals
-C⚙G - Imperial College London,optimisation.doc.ic.ac.uk,United Kingdom,software_house,https://github.com/cog-imperial
-LSE MY470 Computer Programming,webstaging.lse.ac.uk,United Kingdom,software_house,https://github.com/lse-my470
-MoonPay,moonpay.com,United Kingdom,software_house,https://github.com/moonpay
-codecourse,codecourse.com,United Kingdom,software_house,https://github.com/codecourse
-UCL Data Science Society,ucldss.co.uk,United Kingdom,software_house,https://github.com/UCL-DSS
-ICL Rocketry,imperialrocketry.com,United Kingdom,software_house,https://github.com/icl-rocketry
-Nuxeo,nuxeo.com,United Kingdom,software_house,https://github.com/nuxeo
-Sweatcoin,sweatco.in,United Kingdom,software_house,https://github.com/sweatco
-UW - Utility Warehouse,uw.co.uk,United Kingdom,software_house,https://github.com/utilitywarehouse
-Northcoders Students,northcoders.com,United Kingdom,software_house,https://github.com/northcoders
-FIRST Tech Challenge,firstinspires.org,United Kingdom,software_house,https://github.com/FIRST-Tech-Challenge
-THG,thg.com,United Kingdom,software_house,https://github.com/TheHutGroup
-Kraken Technologies,kraken.tech,United Kingdom,software_house,https://github.com/upside-energy
-SpiNNaker - University of Manchester,spinnakermanchester.github.io,United Kingdom,software_house,https://github.com/SpiNNakerManchester
-Peppermint Labs,peppermint.sh,United Kingdom,software_house,https://github.com/Peppermint-Lab
-"Research IT, University of Manchester, UK",itservices.manchester.ac.uk,United Kingdom,software_house,https://github.com/UoMResearchIT
-Geeks for Social Change,gfsc.community,United Kingdom,software_house,https://github.com/geeksforsocialchange
-CLARI,clari.org.uk,United Kingdom,software_house,https://github.com/LightForm-group
-"owl.cs code, everything OWL related",owl.cs.manchester.ac.uk,United Kingdom,software_house,https://github.com/owlcs
-Newforma,newforma.com,United Kingdom,software_house,https://github.com/Newforma
-knownorigin,knownorigin.io,United Kingdom,software_house,https://github.com/knownorigin
-School of Social Sciences - The University of Manchester,socialsciences.manchester.ac.uk,United Kingdom,software_house,https://github.com/SoSS-UoM
-Cloud Technology Solutions,cts.co,United Kingdom,software_house,https://github.com/Cloud-Technology-Solutions
-Wedge lab,wedge-group.netlify.app,United Kingdom,software_house,https://github.com/Wedge-lab
-ANS,ans.co.uk,United Kingdom,software_house,https://github.com/ans-group
-Fanatics,fanaticsinc.com,United Kingdom,software_house,https://github.com/Fanatics
-Ace Centre,acecentre.org.uk,United Kingdom,software_house,https://github.com/AceCentre
-Gear4music,gear4music.com,United Kingdom,software_house,https://github.com/Gear4music
-PiFace,piface.org.uk,United Kingdom,software_house,https://github.com/piface
-University of Manchester Department of Computer Science,cs.manchester.ac.uk,United Kingdom,software_house,https://github.com/UoMCS
-MirrorWeb,mirrorweb.com,United Kingdom,software_house,https://github.com/mirrorweb
-BankiFi,bankifi.com,United Kingdom,software_house,https://github.com/BankiFi
-York IE Labs,york.ie,United Kingdom,software_house,https://github.com/York-IE-Labs
-Popelier Group,qct.manchester.ac.uk,United Kingdom,software_house,https://github.com/popelier-group
-Zucchi,zucchi.co.uk,United Kingdom,software_house,https://github.com/zucchi
-ZERO-1 Ltd,zero1.co.uk,United Kingdom,software_house,https://github.com/zero1limited
-Zuto,zuto.com,United Kingdom,software_house,https://github.com/zuto
-Nimble Approach,nimbleapproach.com,United Kingdom,software_house,https://github.com/nimbleapproach
-Aptacode,aptacode.com,United Kingdom,software_house,https://github.com/Aptacode
-INEVITABLE,inevitableinnovations.com,United Kingdom,software_house,https://github.com/inevitable-team
-Python North West,pynw.org,United Kingdom,software_house,https://github.com/pythonnorthwestengland
-Code Nation,wearecodenation.com,United Kingdom,software_house,https://github.com/wearecodenation
-Plugin.IO,plugin.io,United Kingdom,software_house,https://github.com/pluginio
-ELIXIR TeSS,tess.elixir-europe.org,United Kingdom,software_house,https://github.com/ElixirTeSS
-UKFast.net Limited,ukfast.co.uk,United Kingdom,software_house,https://github.com/ukfast
-PRiSM,rncm.ac.uk,United Kingdom,software_house,https://github.com/rncm-prism
-Stardotstar,stardotstar.com,United Kingdom,software_house,https://github.com/stardotstar
-MATERiA codes,materia.team,United Kingdom,software_house,https://github.com/PRISBteam
-Manchester Institute of Biotechnology,mib.ac.uk,United Kingdom,software_house,https://github.com/UoMMIB
-Digital Identity Labs,digitalidentitylabs.com,United Kingdom,software_house,https://github.com/Digital-Identity-Labs
-Cake Solutions Limited,cakesolutions.net,United Kingdom,software_house,https://github.com/cakesolutions
-Biorelate,biorelate.com,United Kingdom,software_house,https://github.com/biorelate
-On the Beach,onthebeach.co.uk,United Kingdom,software_house,https://github.com/onthebeach
-Horwich Farrelly,h-f.co.uk,United Kingdom,software_house,https://github.com/Horwich-Farrelly
-Wavestreaming.com,wavestreaming.com,United Kingdom,software_house,https://github.com/Wavestreaming
-Fuse FM,fusefm.co.uk,United Kingdom,software_house,https://github.com/fusefm
-Fatsoma,fatsoma.com,United Kingdom,software_house,https://github.com/Fatsoma
-Shaping Cloud,shapingcloud.com,United Kingdom,software_house,https://github.com/shapingcloud
-NSManchester,nsmanchester.github.io,United Kingdom,software_house,https://github.com/NSManchester
-Manchester Makerspace,manchestermakerspace.org,United Kingdom,software_house,https://github.com/ManchesterMakerspace
-LADbible Group,medium.com,United Kingdom,software_house,https://github.com/TheLADbibleGroup
-Melbourne Server Hosting Ltd,melbourne.co.uk,United Kingdom,software_house,https://github.com/melbourne
-Alumni Ventures,av.vc,United Kingdom,software_house,https://github.com/alumni-ventures-group
-Packt,packtpub.com,United Kingdom,software_house,https://github.com/PacktPublishing
-Packt Workshops,courses.packtpub.com,United Kingdom,software_house,https://github.com/PacktWorkshops
-BBC England Data Unit & BBC Shared Data Unit,uk.pinterest.com,United Kingdom,software_house,https://github.com/BBC-Data-Unit
-BACnet Stack,bacnet.sourceforge.net,United Kingdom,software_house,https://github.com/bacnet-stack
-Packt Publishing Developers,engineering.packtpub.com,United Kingdom,software_house,https://github.com/PacktDev
-Fleetio,fleetio.com,United Kingdom,software_house,https://github.com/fleetio
-WhiskLabs,whisk.com,United Kingdom,software_house,https://github.com/whisklabs
-majestic.com,developer-support.majestic.com,United Kingdom,software_house,https://github.com/majestic
-Webhooks.io,webhooks.io,United Kingdom,software_house,https://github.com/webhooks
-UAB IT Research Computing,uabrc.github.io,United Kingdom,software_house,https://github.com/uabrc
-D4 Software,d4software.co.uk,United Kingdom,software_house,https://github.com/d4software
-Viant-Metabolomics,biosciences-labs.bham.ac.uk,United Kingdom,software_house,https://github.com/Viant-Metabolomics
-Out of our Minds,outofourminds.bham.ac.uk,United Kingdom,software_house,https://github.com/ooominds
-Intelligent Robotics Lab,cs.bham.ac.uk,United Kingdom,software_house,https://github.com/IRLabUoB
-Amigo,amigotechnology.com,United Kingdom,software_house,https://github.com/digitalanimal
-University of Alabama at Birmingham Information Technology,uab.edu,United Kingdom,software_house,https://github.com/UAB-IT
-Church of the Highlands,churchofthehighlands.com,United Kingdom,software_house,https://github.com/highlands
-Conserv,conserv.io,United Kingdom,software_house,https://github.com/conservhq
-StreetMetrics,streetmetrics.com,United Kingdom,software_house,https://github.com/streetmetrics
-Integra Lab,integra.io,United Kingdom,software_house,https://github.com/BirminghamConservatoire
-BTCert Lab,btcert.org,United Kingdom,software_house,https://github.com/BlockTechCert
-WMCA Digital and Data,wmca.org.uk,United Kingdom,software_house,https://github.com/wmcadigital
-Enveloop,enveloop.com,United Kingdom,software_house,https://github.com/enveloophq
-Untyped,untyped.com,United Kingdom,software_house,https://github.com/untyped
-Solid Logic Technology Inc.,solidlogic.com,United Kingdom,software_house,https://github.com/solidlogictech
-383 Project,383project.com,United Kingdom,software_house,https://github.com/383Project
-Code for Birmingham,codeforbirmingham.org,United Kingdom,software_house,https://github.com/codeforbirmingham
-Black Radley Limited,blackradley.com,United Kingdom,software_house,https://github.com/blackradley
-tep.io,tep.io,United Kingdom,software_house,https://github.com/tepio
-adaptable,weareadaptable.com,United Kingdom,software_house,https://github.com/weareadaptable
-"Diamond Fortress Technologies, Inc.",diamondfortress.com,United Kingdom,software_house,https://github.com/DFTinc
-Martin Retail Group,martinretail.com,United Kingdom,software_house,https://github.com/martinretailgroup
-Taran3D,taran3d.com,United Kingdom,software_house,https://github.com/taran3d
-HackTheMidlands,hackthemidlands.com,United Kingdom,software_house,https://github.com/HackTheMidlands
-Click Travel,clicktravel.com,United Kingdom,software_house,https://github.com/travel-cloud
-Rotaract Club of Birmingham,rotaractbhm.org,United Kingdom,software_house,https://github.com/rotaractbhm
-Redcore Linux Project,redcorelinux.org,United Kingdom,software_house,https://github.com/redcorelinux
-School Stickers,schoolstickers.co.uk,United Kingdom,software_house,https://github.com/SchoolStickers
-Clearabee,clearabee.co.uk,United Kingdom,software_house,https://github.com/Clearabee
-IE Digital,iedigital.co.uk,United Kingdom,software_house,https://github.com/IE-Digital
-Association for Computing Machinery at UAB,acm.cis.uab.edu,United Kingdom,software_house,https://github.com/UAB-ACM
-Jellywall,jellywall.co.uk,United Kingdom,software_house,https://github.com/jellywall
-Sunnie Thompson Lab,scholars.uab.edu,United Kingdom,software_house,https://github.com/SThompsonLab
-GivePenny,givepenny.com,United Kingdom,software_house,https://github.com/GivePenny
-NRCT,nrct.co,United Kingdom,software_house,https://github.com/NRCT
-Vanti,vanti.co.uk,United Kingdom,software_house,https://github.com/vanti-dev
-Constology,constology.com,United Kingdom,software_house,https://github.com/Constology
-Class,class.agency,United Kingdom,software_house,https://github.com/ClassCreative
-Edinburgh NLP,groups.inf.ed.ac.uk,United Kingdom,software_house,https://github.com/EdinburghNLP
-Edinburgh Genome Foundry,edinburgh-genome-foundry.github.io,United Kingdom,software_house,https://github.com/Edinburgh-Genome-Foundry
-QuPath,qupath.github.io,United Kingdom,software_house,https://github.com/qupath
-Bayesian and Neural Systems Group,bayeswatch.com,United Kingdom,software_house,https://github.com/BayesWatch
-CompSoc Edinburgh,comp-soc.com,United Kingdom,software_house,https://github.com/compsoc-edinburgh
-Surgical Informatics,surgicalinformatics.org,United Kingdom,software_house,https://github.com/SurgicalInformatics
-Wells Wood Research Group,wellswoodresearchgroup.com,United Kingdom,software_house,https://github.com/wells-wood-research
-Snap40,currenthealth.com,United Kingdom,software_house,https://github.com/snap40
-Edinburgh Architecture and Systems (EASE) Lab @ University of Edinburgh,easelab.inf.ed.ac.uk,United Kingdom,software_house,https://github.com/ease-lab
-Rappsilber Laboratory,rappsilberlab.org,United Kingdom,software_house,https://github.com/Rappsilber-Laboratory
-Stracquadanio Lab,stracquadaniolab.org,United Kingdom,software_house,https://github.com/stracquadaniolab
-Baillie lab,baillielab.net,United Kingdom,software_house,https://github.com/baillielab
-Robust Autonomy and Decisions,rad.inf.ed.ac.uk,United Kingdom,software_house,https://github.com/ipab-rad
-CSTR-Edinburgh,cstr.ed.ac.uk,United Kingdom,software_house,https://github.com/CSTR-Edinburgh
-MAST,mast-group.github.io,United Kingdom,software_house,https://github.com/mast-group
-"Insect Robotics Group, University of Edinburgh",blog.inf.ed.ac.uk,United Kingdom,software_house,https://github.com/InsectRobotics
-Cyberbuild Lab,cyberbuild.eng.ed.ac.uk,United Kingdom,software_house,https://github.com/CyberbuildLab
-BioGRID,thebiogrid.org,United Kingdom,software_house,https://github.com/BioGRID
-Edinburgh University Programming Society,ediprogsoc.co.uk,United Kingdom,software_house,https://github.com/ediprogsoc
-Introduction to Data Science - 2020 - Semester 1,introds.org,United Kingdom,software_house,https://github.com/ids-s1-20
-Ecometrica,ecometrica.com,United Kingdom,software_house,https://github.com/ecometrica
-Heads Up Development,headsupdev.com,United Kingdom,software_house,https://github.com/headsupdev
-NES Digital Service,nds.nes.digital,United Kingdom,software_house,https://github.com/NES-Digital-Service
-Cloudsoft,cloudsoft.io,United Kingdom,software_house,https://github.com/cloudsoft
-evotools,research.ed.ac.uk,United Kingdom,software_house,https://github.com/evotools
-LiveFlight Limited,liveflightapp.com,United Kingdom,software_house,https://github.com/LiveFlightApp
-Global Change Ecology Lab,gcel.geos.ed.ac.uk,United Kingdom,software_house,https://github.com/GCEL
-CARE Group,care.hw.ac.uk,United Kingdom,software_house,https://github.com/care-group
-Rubaidh Ltd,rubaidh.com,United Kingdom,software_house,https://github.com/rubaidh
-Bramley Computational Cognitive Science Lab,bramleylab.ppls.ed.ac.uk,United Kingdom,software_house,https://github.com/bramleyccslab
-Mobile Intelligence Lab,mi.inf.ed.ac.uk,United Kingdom,software_house,https://github.com/Mobile-Intelligence-Lab
-EMBEDDIA Project,embeddia.eu,United Kingdom,software_house,https://github.com/EMBEDDIA
-Pasabi,pasabi.com,United Kingdom,software_house,https://github.com/Pasabi
-rochefort-lab,ed.ac.uk,United Kingdom,software_house,https://github.com/rochefort-lab
-Tomorrow's Cities,tomorrowscities.org,United Kingdom,software_house,https://github.com/TomorrowsCities
-Protect Our Winters UK,protectourwinters.uk,United Kingdom,software_house,https://github.com/protectourwintersuk
-Ivy Labs,ivy-is.co.uk,United Kingdom,software_house,https://github.com/ivylabs
-CreatED - Hardware Hackathon,createdhack.com,United Kingdom,software_house,https://github.com/CreatEDHack
-Prewired,prewired.org,United Kingdom,software_house,https://github.com/prewired
-SIRGLab,blogs.ed.ac.uk,United Kingdom,software_house,https://github.com/SIRGLab
-Edinburgh Single-Molecule Biophysics Group,smbiophysics.org,United Kingdom,software_house,https://github.com/ESMB
-STRADL/MHDSS,mhdss.ac.uk,United Kingdom,software_house,https://github.com/ccbs-stradl
-Continuum Industries,continuum.industries,United Kingdom,software_house,https://github.com/continuum-industries
-UK Astronomy Technology Centre,ukatc.stfc.ac.uk,United Kingdom,software_house,https://github.com/ukatc
-SCVO,scvo.scot,United Kingdom,software_house,https://github.com/scvodigital
-Siccar,siccar.net,United Kingdom,software_house,https://github.com/siccar
-GenSim,gensim.org,United Kingdom,software_house,https://github.com/gensim-project
-IGC Advanced Imaging Resource,igmmimaging.com,United Kingdom,software_house,https://github.com/IGC-Advanced-Imaging-Resource
-Robotical,robotical.io,United Kingdom,software_house,https://github.com/robotical
-Happyworm Ltd,happyworm.com,United Kingdom,software_house,https://github.com/happyworm
-EdinbR,edinbr.org,United Kingdom,software_house,https://github.com/EdinbR
-Bright Network,brightnetwork.co.uk,United Kingdom,software_house,https://github.com/brightnetwork
-Computer Science: Class Representatives,myhwu.com,United Kingdom,software_house,https://github.com/hw-cs-reps
-MRC Integrative Epidemiology Unit,bristol.ac.uk,United Kingdom,software_house,https://github.com/MRCIEU
-Cookpad,info.cookpad.com,United Kingdom,software_house,https://github.com/cookpad
-StackHPC Ltd,stackhpc.com,United Kingdom,software_house,https://github.com/stackhpc
-CubeCoders Limited,cubecoders.com,United Kingdom,software_house,https://github.com/CubeCoders
-EPIC KITCHENS,epic-kitchens.github.io,United Kingdom,software_house,https://github.com/epic-kitchens
-SN Systems,sonyinteractive.com,United Kingdom,software_house,https://github.com/SNSystems
-Cloudant,cloudant.com,United Kingdom,software_house,https://github.com/cloudant
-Biocompute Lab,biocomputelab.org,United Kingdom,software_house,https://github.com/BiocomputeLab
-Woolfson Group,chm.bris.ac.uk,United Kingdom,software_house,https://github.com/woolfson-group
-FlingOS™,flingos.co.uk,United Kingdom,software_house,https://github.com/FlingOS
-Bristol Hackspace,bristolhackspace.org,United Kingdom,software_house,https://github.com/bristolhackspace
-University of Bristol: Design Verification,uobdv.github.io,United Kingdom,software_house,https://github.com/uobdv
-ESPN,developer.espn.com,United Kingdom,software_house,https://github.com/espn
-Kudan,kudan.eu,United Kingdom,software_house,https://github.com/kudan-eu
-UWE Creative Technology MSc,uwecreativetechnology.com,United Kingdom,software_house,https://github.com/uwe-creative-technology
-PLRG @ Bristol,plrg-bristol.github.io,United Kingdom,software_house,https://github.com/plrg-bristol
-COMS30117 - Deep Learning,coms30117-deep-learning.github.io,United Kingdom,software_house,https://github.com/COMS30117-Deep-Learning
-Saikō Technology,saiko.tech,United Kingdom,software_house,https://github.com/saiko-tech
-CodeHub (OpenTechSchool Bristol),codehub.org.uk,United Kingdom,software_house,https://github.com/CodeHubOrg
-UK Kidney Association,ukkidney.org,United Kingdom,software_house,https://github.com/renalreg
-Bristol Silicon Society (BriSS),bristol-silicon.github.io,United Kingdom,software_house,https://github.com/bristol-silicon
-CircuitSim,circuitsim.github.io,United Kingdom,software_house,https://github.com/circuitsim
-Fellten,fellten.com,United Kingdom,software_house,https://github.com/Fellten-ltd
-UoB-OOP,ole.bris.ac.uk,United Kingdom,software_house,https://github.com/UoB-OOP
-Eight,weareeight.com,United Kingdom,software_house,https://github.com/weareeight
-Blu Wireless,bluwireless.com,United Kingdom,software_house,https://github.com/bluwireless
-"Health Data Science for Omics, Sensing and Antimicrobial Resistance",biospi.org,United Kingdom,software_house,https://github.com/biospi
-Reclaim Your Privacy (Cloak),reclaim-your-privacy.com,United Kingdom,software_house,https://github.com/ReclaimYourPrivacy
-Condense,condense.live,United Kingdom,software_house,https://github.com/condensereality
-Bristol Climate Dynamics Group,climatebristol.org,United Kingdom,software_house,https://github.com/BrisClimate
-Jisc,jisc.ac.uk,United Kingdom,software_house,https://github.com/Eduserv
-CHAMPS Project,champsproject.com,United Kingdom,software_house,https://github.com/champsproject
-Unfold,madebyunfold.co,United Kingdom,software_house,https://github.com/madebyunfold
-Newicon,newicon.net,United Kingdom,software_house,https://github.com/newicon
-Perch,grabaperch.com,United Kingdom,software_house,https://github.com/PerchCMS
-Fresh8,fresh8gaming.com,United Kingdom,software_house,https://github.com/fresh8
-FARG Bristol,bris.ac.uk,United Kingdom,software_house,https://github.com/farg-bristol
-Bristol Ruby User Group,bristolrb.org,United Kingdom,software_house,https://github.com/brug
-Goram & Vincent,goramandvincent.com,United Kingdom,software_house,https://github.com/enable
-The SMS Works,thesmsworks.co.uk,United Kingdom,software_house,https://github.com/TheSMSWorks
-Zone,zonedigital.com,United Kingdom,software_house,https://github.com/zone
-TravelLocal,travellocal.com,United Kingdom,software_house,https://github.com/travellocal
-Design Manufacturing Futures Lab,dmf-lab.co.uk,United Kingdom,software_house,https://github.com/dmf-lab
-"Research IT (formerly ILRT), University of Bristol",ilrt.bris.ac.uk,United Kingdom,software_house,https://github.com/ilrt
-SI Bytes,yetl.io,United Kingdom,software_house,https://github.com/sibytes
-Economics Observatory,economicsobservatory.com,United Kingdom,software_house,https://github.com/EconomicsObservatory
-Sopra Steria,cxpartners.co.uk,United Kingdom,software_house,https://github.com/cxpartners
-Dynamic Genetics Lab,dynamicgenetics.org,United Kingdom,software_house,https://github.com/DynamicGenetics
-Bristol Robotics Laboratory,brl.ac.uk,United Kingdom,software_house,https://github.com/bristolroboticslab
-Lionheart Applications,lionheartapplications.com,United Kingdom,software_house,https://github.com/LionheartApplications
-draw.io,drawio.com,United Kingdom,software_house,https://github.com/jgraph
-Parity Technologies,parity.io,United Kingdom,software_house,https://github.com/paritytech
-Imperial College London,servicemgt.imperial.ac.uk,United Kingdom,software_house,https://github.com/ImperialCollegeLondon
-Blockchain.com / Blockchain.info,blockchain.com,United Kingdom,software_house,https://github.com/blockchain
-tldraw,tldraw.com,United Kingdom,software_house,https://github.com/tldraw
-SurrealDB,surrealdb.com,United Kingdom,software_house,https://github.com/surrealdb
-BBC,bbc.co.uk,United Kingdom,software_house,https://github.com/bbc
-satellite-image-deep-learning,satellite-image-deep-learning.com,United Kingdom,software_house,https://github.com/satellite-image-deep-learning
-Evolution X,evolution-x.org,United Kingdom,software_house,https://github.com/Evolution-X
-Invertase,invertase.io,United Kingdom,software_house,https://github.com/invertase
-5ire,5ire.org,United Kingdom,software_house,https://github.com/5ire-org
-DevOps Hobbies,devopshobbies.com,United Kingdom,software_house,https://github.com/devopshobbies
-European Centre for Medium-Range Weather Forecasts,ecmwf.int,United Kingdom,software_house,https://github.com/ecmwf
-devkitPro,devkitpro.org,United Kingdom,software_house,https://github.com/devkitPro
-eunomia-bpf,eunomia.dev,United Kingdom,software_house,https://github.com/eunomia-bpf
-GameMaker,gamemaker.io,United Kingdom,software_house,https://github.com/YoYoGames
-Nexus Mods,nexusmods.com,United Kingdom,software_house,https://github.com/Nexus-Mods
-PageIndex,pageindex.ai,United Kingdom,software_house,https://github.com/VectifyAI
-7TV,7tv.app,United Kingdom,software_house,https://github.com/SevenTV
-Trigger.dev,trigger.dev,United Kingdom,software_house,https://github.com/triggerdotdev
-KPMG UK,kpmg.com,United Kingdom,software_house,https://github.com/KPMG-UK
-Home University | 家里蹲大学,hmu.ac.cn,United Kingdom,software_house,https://github.com/HMUniversity
-atomic14,atomic14.com,United Kingdom,software_house,https://github.com/atomic14
-SeaQL,sea-ql.org,United Kingdom,software_house,https://github.com/SeaQL
-VTEX,vtex.com,United Kingdom,software_house,https://github.com/vtex
-LRQA Cyber,lrqa.com,United Kingdom,software_house,https://github.com/nettitude
-giscus,giscus.app,United Kingdom,software_house,https://github.com/giscus
-Civo,civo.com,United Kingdom,software_house,https://github.com/civo
-Wayve,wayve.ai,United Kingdom,software_house,https://github.com/wayveai
-BookStackApp,bookstackapp.com,United Kingdom,software_house,https://github.com/BookStackApp
-Sileo,getsileo.app,United Kingdom,software_house,https://github.com/Sileo
-GeyserMC,geysermc.org,United Kingdom,software_house,https://github.com/GeyserMC
-Superfluid Finance,superfluid.finance,United Kingdom,software_house,https://github.com/superfluid-finance
-UKHomeOffice,homeoffice.gov.uk,United Kingdom,software_house,https://github.com/UKHomeOffice
-EA31337,ea31337.github.io,United Kingdom,software_house,https://github.com/EA31337
-shuttle,shuttle.dev,United Kingdom,software_house,https://github.com/shuttle-hq
-Secret Intelligence Service (MI6),sis.gov.uk,United Kingdom,software_house,https://github.com/mi6
-University College London,ucl.ac.uk,United Kingdom,software_house,https://github.com/UCL
-Kainos Software Ltd,kainos.com,United Kingdom,software_house,https://github.com/KainosSoftwareLtd
-Oxford Protein Informatics Group,opig.stats.ox.ac.uk,United Kingdom,software_house,https://github.com/oxpig
-UK Biobank,ukbiobank.ac.uk,United Kingdom,software_house,https://github.com/UK-Biobank
-BrowserWorks,browser.works,United Kingdom,software_house,https://github.com/BrowserWorks
-e18e,e18e.dev,United Kingdom,software_house,https://github.com/e18e
-Beazley Group,beazley.com,United Kingdom,software_house,https://github.com/beazley
-UWE School of Computing and Creative Technologies,uwe.ac.uk,United Kingdom,software_house,https://github.com/uwe-scct
-ecosyste.ms,ecosyste.ms,United Kingdom,software_house,https://github.com/ecosyste-ms
-Alfred,alfredapp.com,United Kingdom,software_house,https://github.com/alfredapp
-Wimpy's World,wimpys.world,United Kingdom,software_house,https://github.com/wimpysworld
-Z-Shell,zshell.dev,United Kingdom,software_house,https://github.com/z-shell
-open-wa,openwa.dev,United Kingdom,software_house,https://github.com/open-wa
-TicketsBot,ticketsbot.net,United Kingdom,software_house,https://github.com/TicketsBot
-Training By Packt,packt.com,United Kingdom,software_house,https://github.com/TrainingByPackt
-Instill AI,instill-ai.com,United Kingdom,software_house,https://github.com/instill-ai
-s&box,sbox.facepunch.com,United Kingdom,software_house,https://github.com/sboxgame
-RA2WEB,ra2web.com,United Kingdom,software_house,https://github.com/ra2web
-D3VL,d3vl.com,United Kingdom,software_house,https://github.com/D3VL
-WPP Internal,wpp.com,United Kingdom,software_house,https://github.com/WPP-Internal
-Devtiro,devtiro.com,United Kingdom,software_house,https://github.com/devtiro
-Feed The Beast,feed-the-beast.com,United Kingdom,software_house,https://github.com/FTBTeam
-OpenEnergyMonitor,openenergymonitor.org,United Kingdom,software_house,https://github.com/openenergymonitor
-Cachet,cachethq.io,United Kingdom,software_house,https://github.com/cachethq
-HugoBlox,hugoblox.com,United Kingdom,software_house,https://github.com/HugoBlox
-Revolut,revolut.com,United Kingdom,software_house,https://github.com/revolut-engineering
-Starling Bank,developer.starlingbank.com,United Kingdom,software_house,https://github.com/starlingbank
-University of Strathclyde - Software Defined Radio Research Laboratory,sdr.eee.strath.ac.uk,United Kingdom,software_house,https://github.com/strath-sdr
-Load Network (prev. WeaveVM),load.network,United Kingdom,software_house,https://github.com/weaveVM
-Xibo Digital Signage,xibosignage.com,United Kingdom,software_house,https://github.com/xibosignage
-Public Health Scotland,publichealthscotland.scot,United Kingdom,software_house,https://github.com/Public-Health-Scotland
-Aeron,aeron.io,United Kingdom,software_house,https://github.com/aeron-io
-Karakeep App,karakeep.com,United Kingdom,software_house,https://github.com/karakeep-app
-BrainGlobe,brainglobe.info,United Kingdom,software_house,https://github.com/brainglobe
-DHSC Data Science,datas-dhsc.github.io,United Kingdom,software_house,https://github.com/DataS-DHSC
-NHS.UK,nhs.uk,United Kingdom,software_house,https://github.com/nhsuk
-Enlivio Health,enliviohealth.com,United Kingdom,software_house,https://github.com/emisgroup
-Cambridge Centre for Earth Observation,eo.conservation.cam.ac.uk,United Kingdom,software_house,https://github.com/ucam-eo
-University of Greenwich,gre.ac.uk,United Kingdom,software_house,https://github.com/UniOfGreenwich
-Strawberry GraphQL,strawberry.rocks,United Kingdom,software_house,https://github.com/strawberry-graphql
-Bruin Data,getbruin.com,United Kingdom,software_house,https://github.com/bruin-data
-Game Server Managers,linuxgsm.com,United Kingdom,software_house,https://github.com/GameServerManagers
-The Audio Programmer,theaudioprogrammer.com,United Kingdom,software_house,https://github.com/TheAudioProgrammer
-Arc53,arc53.com,United Kingdom,software_house,https://github.com/arc53
-ControlPlane,control-plane.io,United Kingdom,software_house,https://github.com/controlplaneio
-Sablier Labs,sablier.com,United Kingdom,software_house,https://github.com/sablier-labs
-PikaOS,pika-os.com,United Kingdom,software_house,https://github.com/PikaOS-Linux
-CUATS,cuats.co.uk,United Kingdom,software_house,https://github.com/CUATS
-ReactVision,reactvision.xyz,United Kingdom,software_house,https://github.com/ReactVision
-Ramp Network,ramp.network,United Kingdom,software_house,https://github.com/RampNetwork
-Pimlico,pimlico.io,United Kingdom,software_house,https://github.com/pimlicolabs
-Ubuntu Budgie,ubuntubudgie.org,United Kingdom,software_house,https://github.com/UbuntuBudgie
-veraPDF,verapdf.org,United Kingdom,software_house,https://github.com/veraPDF
-Web Tonic,webtonic.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/web-tonic/
-Series Eight,serieseight.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/series-eight/
-SOHO Creative Group,sohocreativegroup.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/soho-creative-group/
-Glush,glush.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/glush/
-Rise Digital Product Studio,rise.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/rise-studio/
-Uprated,uprated.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/uprated/
-Directive,directiveconsulting.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/directive/
-Harrison Carloss,harrisoncarloss.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/harrison-carloss/
-The Charles,thecharlesnyc.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-charles/
-Olifant Digital,olifantdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/olifant-digital/
-GA Agency,ga.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/ga-agency/
-Social Chameleon,socialchameleon.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/social-chameleon/
-DBETA,dbeta.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/dbeta/
-Timberyard,timberyardcommerce.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/timberyard/
-SAGE Marketing,sagemarketing.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/sage-marketing/
-Discover Digital,discoverdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/discover-digital/
-Frost Creative,frostcreative.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/frost-creative/
-Chilliapple,chilliapple.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/chilliapple/
-Team 4,team4.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/team-4/
-Republic Marketing,republicmarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/republic-marketing/
-Giant Leap Digital,giantleapdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/giant-leap-digital/
-Bird Marketing,bird.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/bird-marketing/
-DCP Web Designers,dcpweb.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/dcp-web-designers/
-Webheads,webheads.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/webheads/
-Distinction,distinction.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/distinction/
-Incisive Edge,hubs.li,United Kingdom,agency,https://digitalagencynetwork.com/agency/incisive-edge/
-Rostrum,rostrum.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/rostrum/
-Kitty,wearekitty.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/kitty/
-This is Undefined,thisisundefined.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/this-is-undefined/
-Xplore Digital,xploremarketing.eu,United Kingdom,agency,https://digitalagencynetwork.com/agency/xplore-digital/
-chillicommerce,chillicommerce.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/chillicommerce/
-Heavyweight Digital,heavyweightdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/heavyweight-digital/
-Growth Division,growth-division.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/growth-division/
-Reactive,web-designlondon.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/reactive/
-Novi.Digital,novi.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/novi-digital/
-Prox Digital Agency,proxdigitalagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/prox-digital-agency/
-Rozee Digital,rozeedigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/rozee-digital/
-Together,together.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/together/
-Charley SIGNATURE,charleysignature.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/charley-signature/
-CreativeWeb,cbwebsitedesign.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/creativeweb/
-Bold x Collective,boldxcollective.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/bold-x-collective/
-Polar,polar.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/polar/
-Make Agency,makeagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/make-agency/
-Found.,found.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/found/
-Studio Graphene,studiographene.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/studio-graphene/
-ID Studio Web Design,idstudio.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/id-studio/
-PLAN A Technology,plana.tech,United Kingdom,agency,https://digitalagencynetwork.com/agency/plan-a-technology/
-Fixate,fixate.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fixate/
-Gosling Creative,goslingcreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/gosling-creative/
-ROAST,weareroast.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/roast/
-Disturb Digital,disturbdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/disturb-digital/
-Damteq,damteq.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/damteq/
-Kooba,kooba.ie,United Kingdom,agency,https://digitalagencynetwork.com/agency/kooba/
-KOTA,kota.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/kota/
-Socially Powerful Agency,sociallypowerful.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/socially-powerful-agency/
-Hallam,hallaminternet.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/hallam/
-Mobikasa,mobikasa.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/mobikasa/
-NinjaPromo,ninjapromo.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/ninjapromo/
-Rudo,rudo.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/rudo/
-Favoured,favoured.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/favoured/
-N0BS Agency,n0bsagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/n0bs-agency/
-Influence Digital,influence.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/influence-digital/
-NU Creative,nucreative.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/nu-creative/
-Eskimoz,eskimoz.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/eskimoz/
-M3.Agency,m3.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/m3-agency/
-Re:signal,resignal.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/resignal/
-MagnifyLab,magnifylab.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/magnifylab/
-MEEDEA,meedea.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/meedea/
-tmp,tmpb2b.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/tmp/
-Sniro,sniro.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/sniro/
-FirstMotion,firstmotion.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/firstmotion/
-Luxid,luxidgroup.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/luxid/
-SMT Digital,smtdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/smt-digital/
-mr.h,mrh.london,United Kingdom,agency,https://digitalagencynetwork.com/agency/mr-h/
-Wonderly,wonderly.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/wonderly/
-How&amp;How,how.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/howhow/
-Gusto Film,gusto.film,United Kingdom,agency,https://digitalagencynetwork.com/agency/gusto-film/
-Contra Agency,contra.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/contra-agency/
-serendipity2,serendipity2.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/serendipity2/
-wonderwork,wonderwork.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/wonderwork/
-Metamindz,metamindz.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/metamindz/
-Times One Hundred,digitalmarketingspecialist.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/times-one-hundred/
-HeadChannel,headchannel.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/headchannel/
-Submerge,submerge.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/submerge/
-Pulse Advertising,pulse-advertising.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/pulse-advertising/
-Audiencly,audiencly.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/audiencly/
-That Product Studio,thatproductstudio.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/that-product-studio/
-Cubaka,cubaka.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/cubaka/
-Passion Digital,passion.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/passion-digital/
-ConsultMyApp,consultmyapp.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/consultmyapp/
-Blake Mark Productions,blakemarkproductions.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/blake-mark-productions/
-Kinsman &amp; Co,kinsmanco.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/kinsman-co/
-OnBrand,onbrand.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/onbrand/
-Dialogue Content Marketing,dialogue.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/dialogue-content-marketing/
-Lambda Films London,lambdafilms.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/lambda-films-london/
-Skywire,skywire.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/skywire/
-Fourmeta,fourmeta.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fourmeta/
-Drool Design Studio,drooldesignstudio.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/drool-design-studio/
-Venture Videos,venturevideos.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/venture-videos/
-Adapt Digital,adapt.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/adapt-digital/
-Ink Digital,ink-digital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/ink-digital/
-Design &amp; Build Co,designandbuild.co,United Kingdom,agency,https://digitalagencynetwork.com/agency/design-build-co/
-Sweans,sweans.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/sweans/
-Lightflows,lightflows.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/lightflows/
-The Commerce Team Global,thecommerceteam.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-commerce-team-global/
-Figment Agency,figmentagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/figment-agency/
-Brandteliers,brandteliers.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/brandteliers/
-Justified Studio,justified.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/justified-studio/
-Burst Digital,burstdgtl.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/burst-digital/
-Key Element,keyelement.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/key-element/
-Subism,subism.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/subism/
-Groove Jones,groovejones.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/groove-jones/
-Boulder Group,wearebouldergroup.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/boulder-group/
-Bing Digital,bingdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/bing-digital/
-Here Now Films,herenow.film,United Kingdom,agency,https://digitalagencynetwork.com/agency/here-now-films/
-Articulate Marketing,articulatemarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/articulate-marketing/
-Drewl,drewl.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/drewl/
-Buttermilk Agency,buttermilk.co,United Kingdom,agency,https://digitalagencynetwork.com/agency/buttermilk-agency/
-Breakline,breaklineagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/breakline/
-Fit Design,fitdesignldn.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/fit-design/
-Sennep,sennep.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/sennep/
-Effra Digital,effra.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/effra-digital/
-Madano,madano.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/madano/
-Passionate,passionates.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/passionate/
-Crucible,crucible.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/crucible/
-UX Connections,uxconnections.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/ux-connections/
-Lighthouse Studio,lighthousestudio.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/lighthouse-studio/
-Super User Studio,superuserstudio.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/super-user-studio/
-Spinach Branding,spinachbranding.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/spinach-branding/
-Candyspace,candyspace.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/candyspace/
-Zephyr Digital Agency,zephyr.ai,United Kingdom,agency,https://digitalagencynetwork.com/agency/zephyr/
-Blazon Agency,blazonagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/blazon-agency/
-The House London,thehouselondon.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-house-london/
-Collective,collectiveworld.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/collective/
-Brave Bison,bravebison.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/brave-bison/
-Spin Brands,spinbrands.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/spin-brands/
-Crowdform,crowdform.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/crowdform/
-One Day Agency,oneday.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/one-day-agency/
-Digital Media Team,digitalmediateam.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/digital-media-team/
-Digitaloft,digitaloft.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/digitaloft/
-Open Partners,open.partners,United Kingdom,agency,https://digitalagencynetwork.com/agency/open-partners/
-Modal Digital,modal.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/modal-digital/
-The Comedy Crowd,thecomedycrowd.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-comedy-crowd/
-D&amp;M Creative,dandmcreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/dm-creative/
-Atomic Digital Labs,atomicdigitallabs.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/atomic-digital-labs/
-Refinery Group,refinerygroup.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/refinery-group/
-Surefire Media,surefiremedia.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/surefire-media/
-Visions Design,visionsdesign.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/visions-design/
-I-COM,i-com.net,United Kingdom,agency,https://digitalagencynetwork.com/agency/i-com/
-Aware Digital,awaredigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/aware-digital/
-Design Cloud,designcloud.app,United Kingdom,agency,https://digitalagencynetwork.com/agency/design-cloud/
-FireCask,firecask.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/firecask/
-Made By Factory,madebyfactory.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/made-by-factory/
-BGN Agency,bgn.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/bgn-agency/
-Actuate Digital,actuate.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/actuate-digital/
-Statuo,statuo.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/statuo/
-SocialChain,socialchain.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/socialchain/
-Socialtrend,socialtrend.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/socialtrend/
-Embryo,embryo.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/embryo/
-Love &amp; Logic,loveandlogic.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/love-logic/
-K2L,k2l.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/k2l/
-Tempt Marketing,temptmarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/tempt-marketing/
-Candidsky,candidsky.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/candidsky/
-Bearded Fellows,beardedfellows.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/bearded-fellows/
-First Internet Marketing,firstinternet.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/first-internet-marketing/
-Soap Media,soapmedia.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/soap-media/
-Nexa,digitalnexa.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/nexa/
-Distribute Digital,distributedigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/distribute-digital/
-JudeLuxe,judeluxe.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/judeluxe/
-Leopard Co,leopardco.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/leopard-co/
-WPR,wpragency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/wpr/
-Cognition,cognitionagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/cognition/
-Jask Creative,jaskcreative.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/jask-creative/
-Kanuka Digital,kanukadigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/kanuka-digital/
-eSterling,esterling.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/esterling/
-Creative Ideaz,creativeideaz.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/creative-ideaz/
-KIJO,kijo.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/kijo/
-Fireworx,fwx.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fireworx/
-Little White House Marketing,littlewhitehousemarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/little-white-house-marketing/
-The Coconut Studio,coconuts.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-coconut-studio/
-Walker Agency,walkeragency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/walker-agency/
-Onefeed,onefeed.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/onefeed/
-Orbital,orbital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/orbital/
-UKB Marketing,ukbmarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/ukb-marketing/
-Salo Creative,salo.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/salo-creative/
-Created by Arc,createdbyarc.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/created-by-arc/
-3 Sided Cube,3sidedcube.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/3-sided-cube/
-Sweet Gen Media,sweetgenmedia.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/sweet-gen-media/
-The Human Tech Agency,thehumantech.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-human-tech-agency/
-Appius,appius.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/appius/
-ORB3D,orb3d.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/orb3d/
-Top Cat Media Group,topcatmediagroup.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/top-cat-media-group/
-Real Agency,realagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/real-agency/
-South Coast Social,southcoastsocial.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/south-coast-social/
-Upperdog,upperdog.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/upperdog/
-Seed - Search &amp; Social Agency,helloseed.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/seed-search-marketing/
-Klatch,klatch.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/klatch/
-Net Natives,netnatives.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/net-natives/
-Be The Fox,bethefox.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/be-the-fox/
-Conquer The Internet,conquertheinternet.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/conquer-the-internet/
-Bear Creative,bear-creative.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/bear-creative/
-Catalyst Creative Marketing,catalystcreativemarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/catalyst-creative-marketing/
-Pipeline Digital,pipelinedigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/pipeline-digital/
-CRKLR,crklr.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/crklr/
-Liquid Light,liquidlight.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/liquid-light/
-Creative Bloom,creativebloomrocks.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/creative-bloom/
-Search Solved,searchsolved.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/search-solved/
-Somnowell Marketing,somnowellmarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/somnowell-marketing/
-Brainiac Media,brainiacmedia.net,United Kingdom,agency,https://digitalagencynetwork.com/agency/brainiac-media/
-Eighth Day Design,eighthday.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/eighth-day-design/
-GOAT,workwithgoat.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/goat/
-Carden Digital,carden.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/carden-digital/
-Vixen Digital,vixendigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/vixen-digital/
-The Drop Digital,thedropdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-drop-digital/
-Digital Republic,digital-republic.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/digital-republic/
-Hive19,hive19.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/hive19/
-Graphite,graphitedigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/graphite-digital/
-Diony,diony.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/diony/
-HUB,thisishub.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/hub/
-Pixelbuilders,pixelbuilders.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/pixelbuilders/
-Netzoll,netzoll.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/netzoll/
-Eyeweb,eyeweb.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/eyeweb/
-Broadwise Solutions,broadwisesolutions.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/broadwise-solutions/
-Feel Created,feelcreated.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/feel-created/
-Bee Social Marketing,beesocialmarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/beesocialmarketing/
-Holler Marketing,hollermarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/holler-marketing/
-Exceed,exceed.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/exceed/
-Splitpixel,splitpixel.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/splitpixel/
-Another Concept,anotherconcept.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/another-concept/
-Design Junkie,designjunkie.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/design-junkie/
-Loud Digital,louddigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/loud-digital/
-Techomatic Web Services,techomatic.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/techomatic-web-services/
-LION+MASON,lionandmason.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/lionmason/
-Swype® Creative Digital Agency,swypecreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/swype-creative-digital-agency/
-Motion 12,motion12.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/motion-12/
-Dream Big Digital,dream-big-digital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/dream-big-digital/
-Cefar,cefar.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/cefar/
-Creode,creode.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/creode/
-Search Buddy,search-buddy.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/search-buddy/
-Unbranded Digital,unbranded.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/unbranded-digital/
-SOS Marketing,sosmarketing.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/sos-marketing/
-Discovery,digital-discovery.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/discovery/
-Modo25,modo25.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/modo25/
-Circus PPC Agency,circusppc.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/circus-ppc-agency/
-Fyber Agency,fyber.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fyber-agency/
-The Marketing Optimist,marketingoptimist.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-marketing-optimist/
-Prohibition PR,prohibitionpr.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/prohibition-pr/
-Climb &amp; Conquer,climbconquer.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/climb-conquer/
-Phonetic Digital,phoneticdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/phonetic-digital/
-Seller Presto,sellerpresto.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/seller-presto/
-TAC Design,tac.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/tac-design/
-Everything,everything-studio.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/everything/
-Venture Stream,venturestream.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/venture-stream/
-Shout Digital,shoutdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/shout-digital/
-MIRA Marketing,miramarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/mira-marketing/
-Harvey &amp; Hugo,harveyandhugo.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/harvey-hugo/
-cbsocial,cbsocial.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/cbsocial/
-WISTL,wistlmarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/wistl/
-Radial Path,radialpath.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/radial-path/
-Clickzilla,clickzilla.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/clickzilla/
-Cal Partners,calpartners.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/cal-partners/
-Hedgehog,hedgehoglab.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/hedgehog/
-Lingua Communication Services,linguakey.co,United Kingdom,agency,https://digitalagencynetwork.com/agency/lingua-communication-services/
-Woods &amp; Walker,woodsandwalker.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/woods-walker/
-Aspire Digital Marketing,aspiredigitalmarketing.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/aspire-digital-marketing/
-madison/miles media,madisonmilesmedia.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/madison-miles-media/
-Codesky,codesky.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/codesky/
-Imaginaire,imaginaire.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/imaginaire/
-Credo,credoagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/credo/
-JDR Group,jdrgroup.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/jdr-group/
-Clever Clicks Digital,clever-clicks.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/clever-clicks-digital/
-Growthack,growthack.io,United Kingdom,agency,https://digitalagencynetwork.com/agency/growthack/
-We Are Marketable,wearemarketable.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/we-are-marketable/
-Abstrakt,weareabstrakt.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/abstrakt/
-Kumo,kumodigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/kumo/
-Framework,weareframework.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/framework/
-Fifteen,fifteendesign.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fifteen/
-Rusty Monkey,rustymonkey.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/rusty-monkey/
-HeyYou! Digital,heyyou.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/heyyou-digital/
-Visibility Agency,visibility-agency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/visibility-agency/
-atomicboost,atomicboost.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/atomicboost/
-Turbine Creative,turbinecreative.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/turbine-creative/
-Finsbury Media,finsburymedia.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/finsbury-media/
-Repeat Digital,repeatdigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/repeat-digital/
-Frogspark,frogspark.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/frogspark/
-Simpkin Burley,simpkinburley.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/simpkin-burley/
-Impression,impressiondigital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/impression/
-Motion Marketing,motion-marketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/motion-marketing/
-Invanity,invanity.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/invanity/
-RAW Pictures,rawpictures.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/raw-pictures/
-Revolve,revolveagency.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/revolve/
-h2o creative,h2o-creative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/h2o-creative/
-Red Technology,redtechnology.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/red-technology/
-Octave Agency,octaveagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/octave-agency/
-Fruto,frutostudio.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fruto/
-Blue Snapper,bluesnapper.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/blue-snapper/
-Versantus,versantus.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/versantus/
-YellowFin,yellowfin.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/yellowfin/
-Common Ground,commonground.digital,United Kingdom,agency,https://digitalagencynetwork.com/agency/common-ground/
-BLUE Communications,blue-comms.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/blue-communications/
-Digital Gearbox,digitalgearbox.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/digital-gearbox/
-Peligital,peligital.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/peligital/
-Electric Studio,electricstudio.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/electric-studio/
-Urban Element,urbanelement.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/urban-element/
-Beyond Your Brand,beyondyourbrand.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/beyond-your-brand/
-Technique Web,techniqueweb.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/technique-web/
-VUMO,vumo.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/vumo/
-GrowCreate,growcreate.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/growcreate/
-The SEO Works,seoworks.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/the-seo-works/
-Fenti Marketing,fenti.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/fenti/
-Objective Creative,objectivecreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/objective-creative/
-Ayup Creative,ayupcreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/ayup-creative/
-Arise Hotel Marketing,arisehotelmarketing.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/arise-hotel-marketing/
-Ledgard Jepson,ledgardjepson.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/ledgard-jepson/
-Bubble Design,bubbledesign.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/bubble-design/
-Beyond Agency,beyond.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/beyond-agency/
-Avant Digital,avantdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/avant-digital/
-awesome.,wemakethingsawesome.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/awesome-2/
-Unit Digital,unitdigital.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/unit-digital/
-Edge Studio,edge.studio,United Kingdom,agency,https://digitalagencynetwork.com/agency/edge-studio/
-Castus Web Design,castus.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/castus-web-design/
-Grey Matter,usegreymatter.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/grey-matter/
-SEO Leaders,seoleaders.co.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/seo-leaders/
-Web Butler,webbutler.uk,United Kingdom,agency,https://digitalagencynetwork.com/agency/web-butler/
-Red Route North,redrouteagency.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/red-route-north/
-Arise,wearearise.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/arise/
-Foster &amp; Scott,fosterandscott.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/foster-scott/
-Vivid Creative,vividcreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/vivid-creative/
-Hydra Creative,hydracreative.com,United Kingdom,agency,https://digitalagencynetwork.com/agency/hydra-creative/
-Evoluted,evoluted.net,United Kingdom,agency,https://digitalagencynetwork.com/agency/evoluted/
-Herron,herron.agency,United Kingdom,agency,https://digitalagencynetwork.com/agency/herron-co/
+name,website,country,city,type,source_url
+Cloudflare,cloudflare.com,United Kingdom,,software_house,https://github.com/cloudflare
+The App Brewery,appbrewery.com,United Kingdom,,software_house,https://github.com/appbrewery
+London App Brewery,appbrewery.co,United Kingdom,,software_house,https://github.com/londonappbrewery
+Snyk,snyk.io,United Kingdom,,software_house,https://github.com/snyk
+Aztec Network,aztec.network,United Kingdom,,software_house,https://github.com/AztecProtocol
+The Economist,economist.com,United Kingdom,,software_house,https://github.com/TheEconomist
+Essential Developer,essentialdeveloper.com,United Kingdom,,software_house,https://github.com/essentialdevelopercom
+Monzo,monzo.com,United Kingdom,,software_house,https://github.com/monzo
+Ministry of Justice,justice.gov.uk,United Kingdom,,software_house,https://github.com/ministryofjustice
+OpenFaaS,openfaas.com,United Kingdom,,software_house,https://github.com/openfaas
+Hudson and Thames Quantitative Research,hudsonthames.org,United Kingdom,,software_house,https://github.com/hudson-and-thames
+Chronicle Software : Open Source,chronicle.software,United Kingdom,,software_house,https://github.com/OpenHFT
+M&S Digital Innovation,marksandspencer.com,United Kingdom,,software_house,https://github.com/DigitalInnovation
+InstaDeep Ltd,instadeep.com,United Kingdom,,software_house,https://github.com/instadeepai
+Gensyn,gensyn.ai,United Kingdom,,software_house,https://github.com/gensyn-ai
+Joplin,joplinapp.org,United Kingdom,,software_house,https://github.com/joplin
+The Guardian,theguardian.com,United Kingdom,,software_house,https://github.com/guardian
+Deliveroo,deliveroo.co.uk,United Kingdom,,software_house,https://github.com/deliveroo
+thi.ng,thi.ng,United Kingdom,,software_house,https://github.com/thi-ng
+App Ideas,myworkspace.info,United Kingdom,,software_house,https://github.com/app-ideas
+BoxyHQ (acquired by Ory),boxyhq.com,United Kingdom,,software_house,https://github.com/boxyhq
+Snyk Labs,labs.snyk.io,United Kingdom,,software_house,https://github.com/snyk-labs
+Seldon,seldon.io,United Kingdom,,software_house,https://github.com/SeldonIO
+Kill Bill,killbill.io,United Kingdom,,software_house,https://github.com/killbill
+EDF Energy ltd,edfenergy.com,United Kingdom,,software_house,https://github.com/edfenergy
+TypeDB,typedb.com,United Kingdom,,software_house,https://github.com/typedb
+Oasis Loss Modelling Framework,oasislmf.github.io,United Kingdom,,software_house,https://github.com/OasisLMF
+Materials Design Group,wmd-group.github.io,United Kingdom,,software_house,https://github.com/WMD-group
+Tyk Technologies,tyk.io,United Kingdom,,software_house,https://github.com/TykTechnologies
+"Ministry of Housing, Communities and Local Government",gov.uk,United Kingdom,,software_house,https://github.com/communitiesuk
+Deep Learning Indaba,deeplearningindaba.com,United Kingdom,,software_house,https://github.com/deep-learning-indaba
+F-Secure LABS,labs.f-secure.com,United Kingdom,,software_house,https://github.com/FSecureLABS
+ASOS,asos.com,United Kingdom,,software_house,https://github.com/ASOS
+Gitter,gitter.im,United Kingdom,,software_house,https://github.com/gitterHQ
+Collibra,collibra.com,United Kingdom,,software_house,https://github.com/collibra
+SPM,fil.ion.ucl.ac.uk,United Kingdom,,software_house,https://github.com/spm
+Paddle,paddle.com,United Kingdom,,software_house,https://github.com/PaddleHQ
+Html Stream,htmlstream.com,United Kingdom,,software_house,https://github.com/htmlstreamofficial
+Reuters Graphics,reuters.com,United Kingdom,,software_house,https://github.com/reuters-graphics
+Just Eat,tech.just-eat.com,United Kingdom,,software_house,https://github.com/justeat
+GateHub,gatehub.net,United Kingdom,,software_house,https://github.com/GateHubNet
+OptiML PSE Lab,imperial.ac.uk,United Kingdom,,software_house,https://github.com/OptiMaL-PSE-Lab
+Legal & General Asset Management,am.landg.com,United Kingdom,,software_house,https://github.com/LGIM
+AP Signals,apsignals.com,United Kingdom,,software_house,https://github.com/APSignals
+C⚙G - Imperial College London,optimisation.doc.ic.ac.uk,United Kingdom,,software_house,https://github.com/cog-imperial
+LSE MY470 Computer Programming,webstaging.lse.ac.uk,United Kingdom,,software_house,https://github.com/lse-my470
+MoonPay,moonpay.com,United Kingdom,,software_house,https://github.com/moonpay
+codecourse,codecourse.com,United Kingdom,,software_house,https://github.com/codecourse
+UCL Data Science Society,ucldss.co.uk,United Kingdom,,software_house,https://github.com/UCL-DSS
+ICL Rocketry,imperialrocketry.com,United Kingdom,,software_house,https://github.com/icl-rocketry
+Nuxeo,nuxeo.com,United Kingdom,,software_house,https://github.com/nuxeo
+Sweatcoin,sweatco.in,United Kingdom,,software_house,https://github.com/sweatco
+UW - Utility Warehouse,uw.co.uk,United Kingdom,,software_house,https://github.com/utilitywarehouse
+Northcoders Students,northcoders.com,United Kingdom,,software_house,https://github.com/northcoders
+FIRST Tech Challenge,firstinspires.org,United Kingdom,,software_house,https://github.com/FIRST-Tech-Challenge
+THG,thg.com,United Kingdom,,software_house,https://github.com/TheHutGroup
+Kraken Technologies,kraken.tech,United Kingdom,,software_house,https://github.com/upside-energy
+SpiNNaker - University of Manchester,spinnakermanchester.github.io,United Kingdom,,software_house,https://github.com/SpiNNakerManchester
+Peppermint Labs,peppermint.sh,United Kingdom,,software_house,https://github.com/Peppermint-Lab
+"Research IT, University of Manchester, UK",itservices.manchester.ac.uk,United Kingdom,,software_house,https://github.com/UoMResearchIT
+Geeks for Social Change,gfsc.community,United Kingdom,,software_house,https://github.com/geeksforsocialchange
+CLARI,clari.org.uk,United Kingdom,,software_house,https://github.com/LightForm-group
+"owl.cs code, everything OWL related",owl.cs.manchester.ac.uk,United Kingdom,,software_house,https://github.com/owlcs
+Newforma,newforma.com,United Kingdom,,software_house,https://github.com/Newforma
+knownorigin,knownorigin.io,United Kingdom,,software_house,https://github.com/knownorigin
+School of Social Sciences - The University of Manchester,socialsciences.manchester.ac.uk,United Kingdom,,software_house,https://github.com/SoSS-UoM
+Cloud Technology Solutions,cts.co,United Kingdom,,software_house,https://github.com/Cloud-Technology-Solutions
+Wedge lab,wedge-group.netlify.app,United Kingdom,,software_house,https://github.com/Wedge-lab
+ANS,ans.co.uk,United Kingdom,,software_house,https://github.com/ans-group
+Fanatics,fanaticsinc.com,United Kingdom,,software_house,https://github.com/Fanatics
+Ace Centre,acecentre.org.uk,United Kingdom,,software_house,https://github.com/AceCentre
+Gear4music,gear4music.com,United Kingdom,,software_house,https://github.com/Gear4music
+PiFace,piface.org.uk,United Kingdom,,software_house,https://github.com/piface
+University of Manchester Department of Computer Science,cs.manchester.ac.uk,United Kingdom,,software_house,https://github.com/UoMCS
+MirrorWeb,mirrorweb.com,United Kingdom,,software_house,https://github.com/mirrorweb
+BankiFi,bankifi.com,United Kingdom,,software_house,https://github.com/BankiFi
+York IE Labs,york.ie,United Kingdom,,software_house,https://github.com/York-IE-Labs
+Popelier Group,qct.manchester.ac.uk,United Kingdom,,software_house,https://github.com/popelier-group
+Zucchi,zucchi.co.uk,United Kingdom,,software_house,https://github.com/zucchi
+Zuto,zuto.com,United Kingdom,,software_house,https://github.com/zuto
+Nimble Approach,nimbleapproach.com,United Kingdom,,software_house,https://github.com/nimbleapproach
+Aptacode,aptacode.com,United Kingdom,,software_house,https://github.com/Aptacode
+INEVITABLE,inevitableinnovations.com,United Kingdom,,software_house,https://github.com/inevitable-team
+Python North West,pynw.org,United Kingdom,,software_house,https://github.com/pythonnorthwestengland
+Code Nation,wearecodenation.com,United Kingdom,,software_house,https://github.com/wearecodenation
+Plugin.IO,plugin.io,United Kingdom,,software_house,https://github.com/pluginio
+ELIXIR TeSS,tess.elixir-europe.org,United Kingdom,,software_house,https://github.com/ElixirTeSS
+UKFast.net Limited,ukfast.co.uk,United Kingdom,,software_house,https://github.com/ukfast
+PRiSM,rncm.ac.uk,United Kingdom,,software_house,https://github.com/rncm-prism
+Stardotstar,stardotstar.com,United Kingdom,,software_house,https://github.com/stardotstar
+MATERiA codes,materia.team,United Kingdom,,software_house,https://github.com/PRISBteam
+Manchester Institute of Biotechnology,mib.ac.uk,United Kingdom,,software_house,https://github.com/UoMMIB
+Digital Identity Labs,digitalidentitylabs.com,United Kingdom,,software_house,https://github.com/Digital-Identity-Labs
+Cake Solutions Limited,cakesolutions.net,United Kingdom,,software_house,https://github.com/cakesolutions
+Biorelate,biorelate.com,United Kingdom,,software_house,https://github.com/biorelate
+On the Beach,onthebeach.co.uk,United Kingdom,,software_house,https://github.com/onthebeach
+Horwich Farrelly,h-f.co.uk,United Kingdom,,software_house,https://github.com/Horwich-Farrelly
+Wavestreaming.com,wavestreaming.com,United Kingdom,,software_house,https://github.com/Wavestreaming
+Fuse FM,fusefm.co.uk,United Kingdom,,software_house,https://github.com/fusefm
+Fatsoma,fatsoma.com,United Kingdom,,software_house,https://github.com/Fatsoma
+Shaping Cloud,shapingcloud.com,United Kingdom,,software_house,https://github.com/shapingcloud
+NSManchester,nsmanchester.github.io,United Kingdom,,software_house,https://github.com/NSManchester
+Manchester Makerspace,manchestermakerspace.org,United Kingdom,,software_house,https://github.com/ManchesterMakerspace
+Melbourne Server Hosting Ltd,melbourne.co.uk,United Kingdom,,software_house,https://github.com/melbourne
+Alumni Ventures,av.vc,United Kingdom,,software_house,https://github.com/alumni-ventures-group
+Packt,packtpub.com,United Kingdom,,software_house,https://github.com/PacktPublishing
+Packt Workshops,courses.packtpub.com,United Kingdom,,software_house,https://github.com/PacktWorkshops
+BBC England Data Unit & BBC Shared Data Unit,uk.pinterest.com,United Kingdom,,software_house,https://github.com/BBC-Data-Unit
+BACnet Stack,bacnet.sourceforge.net,United Kingdom,,software_house,https://github.com/bacnet-stack
+Packt Publishing Developers,engineering.packtpub.com,United Kingdom,,software_house,https://github.com/PacktDev
+Fleetio,fleetio.com,United Kingdom,,software_house,https://github.com/fleetio
+WhiskLabs,whisk.com,United Kingdom,,software_house,https://github.com/whisklabs
+majestic.com,developer-support.majestic.com,United Kingdom,,software_house,https://github.com/majestic
+Webhooks.io,webhooks.io,United Kingdom,,software_house,https://github.com/webhooks
+UAB IT Research Computing,uabrc.github.io,United Kingdom,,software_house,https://github.com/uabrc
+D4 Software,d4software.co.uk,United Kingdom,,software_house,https://github.com/d4software
+Viant-Metabolomics,biosciences-labs.bham.ac.uk,United Kingdom,,software_house,https://github.com/Viant-Metabolomics
+Out of our Minds,outofourminds.bham.ac.uk,United Kingdom,,software_house,https://github.com/ooominds
+Intelligent Robotics Lab,cs.bham.ac.uk,United Kingdom,,software_house,https://github.com/IRLabUoB
+Amigo,amigotechnology.com,United Kingdom,,software_house,https://github.com/digitalanimal
+University of Alabama at Birmingham Information Technology,uab.edu,United Kingdom,,software_house,https://github.com/UAB-IT
+Church of the Highlands,churchofthehighlands.com,United Kingdom,,software_house,https://github.com/highlands
+Conserv,conserv.io,United Kingdom,,software_house,https://github.com/conservhq
+StreetMetrics,streetmetrics.com,United Kingdom,,software_house,https://github.com/streetmetrics
+Integra Lab,integra.io,United Kingdom,,software_house,https://github.com/BirminghamConservatoire
+BTCert Lab,btcert.org,United Kingdom,,software_house,https://github.com/BlockTechCert
+WMCA Digital and Data,wmca.org.uk,United Kingdom,,software_house,https://github.com/wmcadigital
+Enveloop,enveloop.com,United Kingdom,,software_house,https://github.com/enveloophq
+Untyped,untyped.com,United Kingdom,,software_house,https://github.com/untyped
+Solid Logic Technology Inc.,solidlogic.com,United Kingdom,,software_house,https://github.com/solidlogictech
+383 Project,383project.com,United Kingdom,,software_house,https://github.com/383Project
+Code for Birmingham,codeforbirmingham.org,United Kingdom,,software_house,https://github.com/codeforbirmingham
+Black Radley Limited,blackradley.com,United Kingdom,,software_house,https://github.com/blackradley
+tep.io,tep.io,United Kingdom,,software_house,https://github.com/tepio
+adaptable,weareadaptable.com,United Kingdom,,software_house,https://github.com/weareadaptable
+"Diamond Fortress Technologies, Inc.",diamondfortress.com,United Kingdom,,software_house,https://github.com/DFTinc
+Martin Retail Group,martinretail.com,United Kingdom,,software_house,https://github.com/martinretailgroup
+Taran3D,taran3d.com,United Kingdom,,software_house,https://github.com/taran3d
+HackTheMidlands,hackthemidlands.com,United Kingdom,,software_house,https://github.com/HackTheMidlands
+Click Travel,clicktravel.com,United Kingdom,,software_house,https://github.com/travel-cloud
+Rotaract Club of Birmingham,rotaractbhm.org,United Kingdom,,software_house,https://github.com/rotaractbhm
+Redcore Linux Project,redcorelinux.org,United Kingdom,,software_house,https://github.com/redcorelinux
+School Stickers,schoolstickers.co.uk,United Kingdom,,software_house,https://github.com/SchoolStickers
+Clearabee,clearabee.co.uk,United Kingdom,,software_house,https://github.com/Clearabee
+IE Digital,iedigital.co.uk,United Kingdom,,software_house,https://github.com/IE-Digital
+Association for Computing Machinery at UAB,acm.cis.uab.edu,United Kingdom,,software_house,https://github.com/UAB-ACM
+Jellywall,jellywall.co.uk,United Kingdom,,software_house,https://github.com/jellywall
+Sunnie Thompson Lab,scholars.uab.edu,United Kingdom,,software_house,https://github.com/SThompsonLab
+GivePenny,givepenny.com,United Kingdom,,software_house,https://github.com/GivePenny
+NRCT,nrct.co,United Kingdom,,software_house,https://github.com/NRCT
+Vanti,vanti.co.uk,United Kingdom,,software_house,https://github.com/vanti-dev
+Constology,constology.com,United Kingdom,,software_house,https://github.com/Constology
+Class,class.agency,United Kingdom,,software_house,https://github.com/ClassCreative
+Edinburgh NLP,groups.inf.ed.ac.uk,United Kingdom,,software_house,https://github.com/EdinburghNLP
+Edinburgh Genome Foundry,edinburgh-genome-foundry.github.io,United Kingdom,,software_house,https://github.com/Edinburgh-Genome-Foundry
+QuPath,qupath.github.io,United Kingdom,,software_house,https://github.com/qupath
+Bayesian and Neural Systems Group,bayeswatch.com,United Kingdom,,software_house,https://github.com/BayesWatch
+CompSoc Edinburgh,comp-soc.com,United Kingdom,,software_house,https://github.com/compsoc-edinburgh
+Surgical Informatics,surgicalinformatics.org,United Kingdom,,software_house,https://github.com/SurgicalInformatics
+Wells Wood Research Group,wellswoodresearchgroup.com,United Kingdom,,software_house,https://github.com/wells-wood-research
+Snap40,currenthealth.com,United Kingdom,,software_house,https://github.com/snap40
+Edinburgh Architecture and Systems (EASE) Lab @ University of Edinburgh,easelab.inf.ed.ac.uk,United Kingdom,,software_house,https://github.com/ease-lab
+Rappsilber Laboratory,rappsilberlab.org,United Kingdom,,software_house,https://github.com/Rappsilber-Laboratory
+Stracquadanio Lab,stracquadaniolab.org,United Kingdom,,software_house,https://github.com/stracquadaniolab
+Baillie lab,baillielab.net,United Kingdom,,software_house,https://github.com/baillielab
+Robust Autonomy and Decisions,rad.inf.ed.ac.uk,United Kingdom,,software_house,https://github.com/ipab-rad
+CSTR-Edinburgh,cstr.ed.ac.uk,United Kingdom,,software_house,https://github.com/CSTR-Edinburgh
+MAST,mast-group.github.io,United Kingdom,,software_house,https://github.com/mast-group
+"Insect Robotics Group, University of Edinburgh",blog.inf.ed.ac.uk,United Kingdom,,software_house,https://github.com/InsectRobotics
+Cyberbuild Lab,cyberbuild.eng.ed.ac.uk,United Kingdom,,software_house,https://github.com/CyberbuildLab
+BioGRID,thebiogrid.org,United Kingdom,,software_house,https://github.com/BioGRID
+Edinburgh University Programming Society,ediprogsoc.co.uk,United Kingdom,,software_house,https://github.com/ediprogsoc
+Introduction to Data Science - 2020 - Semester 1,introds.org,United Kingdom,,software_house,https://github.com/ids-s1-20
+Ecometrica,ecometrica.com,United Kingdom,,software_house,https://github.com/ecometrica
+Heads Up Development,headsupdev.com,United Kingdom,,software_house,https://github.com/headsupdev
+NES Digital Service,nds.nes.digital,United Kingdom,,software_house,https://github.com/NES-Digital-Service
+Cloudsoft,cloudsoft.io,United Kingdom,,software_house,https://github.com/cloudsoft
+evotools,research.ed.ac.uk,United Kingdom,,software_house,https://github.com/evotools
+LiveFlight Limited,liveflightapp.com,United Kingdom,,software_house,https://github.com/LiveFlightApp
+Global Change Ecology Lab,gcel.geos.ed.ac.uk,United Kingdom,,software_house,https://github.com/GCEL
+CARE Group,care.hw.ac.uk,United Kingdom,,software_house,https://github.com/care-group
+Rubaidh Ltd,rubaidh.com,United Kingdom,,software_house,https://github.com/rubaidh
+Bramley Computational Cognitive Science Lab,bramleylab.ppls.ed.ac.uk,United Kingdom,,software_house,https://github.com/bramleyccslab
+Mobile Intelligence Lab,mi.inf.ed.ac.uk,United Kingdom,,software_house,https://github.com/Mobile-Intelligence-Lab
+EMBEDDIA Project,embeddia.eu,United Kingdom,,software_house,https://github.com/EMBEDDIA
+Pasabi,pasabi.com,United Kingdom,,software_house,https://github.com/Pasabi
+rochefort-lab,ed.ac.uk,United Kingdom,,software_house,https://github.com/rochefort-lab
+Tomorrow's Cities,tomorrowscities.org,United Kingdom,,software_house,https://github.com/TomorrowsCities
+Protect Our Winters UK,protectourwinters.uk,United Kingdom,,software_house,https://github.com/protectourwintersuk
+Ivy Labs,ivy-is.co.uk,United Kingdom,,software_house,https://github.com/ivylabs
+CreatED - Hardware Hackathon,createdhack.com,United Kingdom,,software_house,https://github.com/CreatEDHack
+Prewired,prewired.org,United Kingdom,,software_house,https://github.com/prewired
+SIRGLab,blogs.ed.ac.uk,United Kingdom,,software_house,https://github.com/SIRGLab
+Edinburgh Single-Molecule Biophysics Group,smbiophysics.org,United Kingdom,,software_house,https://github.com/ESMB
+STRADL/MHDSS,mhdss.ac.uk,United Kingdom,,software_house,https://github.com/ccbs-stradl
+Continuum Industries,continuum.industries,United Kingdom,,software_house,https://github.com/continuum-industries
+UK Astronomy Technology Centre,ukatc.stfc.ac.uk,United Kingdom,,software_house,https://github.com/ukatc
+SCVO,scvo.scot,United Kingdom,,software_house,https://github.com/scvodigital
+Siccar,siccar.net,United Kingdom,,software_house,https://github.com/siccar
+GenSim,gensim.org,United Kingdom,,software_house,https://github.com/gensim-project
+IGC Advanced Imaging Resource,igmmimaging.com,United Kingdom,,software_house,https://github.com/IGC-Advanced-Imaging-Resource
+Robotical,robotical.io,United Kingdom,,software_house,https://github.com/robotical
+Happyworm Ltd,happyworm.com,United Kingdom,,software_house,https://github.com/happyworm
+EdinbR,edinbr.org,United Kingdom,,software_house,https://github.com/EdinbR
+Bright Network,brightnetwork.co.uk,United Kingdom,,software_house,https://github.com/brightnetwork
+Computer Science: Class Representatives,myhwu.com,United Kingdom,,software_house,https://github.com/hw-cs-reps
+MRC Integrative Epidemiology Unit,bristol.ac.uk,United Kingdom,,software_house,https://github.com/MRCIEU
+Cookpad,info.cookpad.com,United Kingdom,,software_house,https://github.com/cookpad
+StackHPC Ltd,stackhpc.com,United Kingdom,,software_house,https://github.com/stackhpc
+CubeCoders Limited,cubecoders.com,United Kingdom,,software_house,https://github.com/CubeCoders
+EPIC KITCHENS,epic-kitchens.github.io,United Kingdom,,software_house,https://github.com/epic-kitchens
+SN Systems,sonyinteractive.com,United Kingdom,,software_house,https://github.com/SNSystems
+Cloudant,cloudant.com,United Kingdom,,software_house,https://github.com/cloudant
+Biocompute Lab,biocomputelab.org,United Kingdom,,software_house,https://github.com/BiocomputeLab
+Woolfson Group,chm.bris.ac.uk,United Kingdom,,software_house,https://github.com/woolfson-group
+FlingOS™,flingos.co.uk,United Kingdom,,software_house,https://github.com/FlingOS
+Bristol Hackspace,bristolhackspace.org,United Kingdom,,software_house,https://github.com/bristolhackspace
+University of Bristol: Design Verification,uobdv.github.io,United Kingdom,,software_house,https://github.com/uobdv
+ESPN,developer.espn.com,United Kingdom,,software_house,https://github.com/espn
+Kudan,kudan.eu,United Kingdom,,software_house,https://github.com/kudan-eu
+UWE Creative Technology MSc,uwecreativetechnology.com,United Kingdom,,software_house,https://github.com/uwe-creative-technology
+PLRG @ Bristol,plrg-bristol.github.io,United Kingdom,,software_house,https://github.com/plrg-bristol
+COMS30117 - Deep Learning,coms30117-deep-learning.github.io,United Kingdom,,software_house,https://github.com/COMS30117-Deep-Learning
+Saikō Technology,saiko.tech,United Kingdom,,software_house,https://github.com/saiko-tech
+CodeHub (OpenTechSchool Bristol),codehub.org.uk,United Kingdom,,software_house,https://github.com/CodeHubOrg
+UK Kidney Association,ukkidney.org,United Kingdom,,software_house,https://github.com/renalreg
+Bristol Silicon Society (BriSS),bristol-silicon.github.io,United Kingdom,,software_house,https://github.com/bristol-silicon
+CircuitSim,circuitsim.github.io,United Kingdom,,software_house,https://github.com/circuitsim
+Fellten,fellten.com,United Kingdom,,software_house,https://github.com/Fellten-ltd
+UoB-OOP,ole.bris.ac.uk,United Kingdom,,software_house,https://github.com/UoB-OOP
+Eight,weareeight.com,United Kingdom,,software_house,https://github.com/weareeight
+Blu Wireless,bluwireless.com,United Kingdom,,software_house,https://github.com/bluwireless
+"Health Data Science for Omics, Sensing and Antimicrobial Resistance",biospi.org,United Kingdom,,software_house,https://github.com/biospi
+Reclaim Your Privacy (Cloak),reclaim-your-privacy.com,United Kingdom,,software_house,https://github.com/ReclaimYourPrivacy
+Condense,condense.live,United Kingdom,,software_house,https://github.com/condensereality
+Bristol Climate Dynamics Group,climatebristol.org,United Kingdom,,software_house,https://github.com/BrisClimate
+Jisc,jisc.ac.uk,United Kingdom,,software_house,https://github.com/Eduserv
+CHAMPS Project,champsproject.com,United Kingdom,,software_house,https://github.com/champsproject
+Unfold,madebyunfold.co,United Kingdom,,software_house,https://github.com/madebyunfold
+Newicon,newicon.net,United Kingdom,,software_house,https://github.com/newicon
+Perch,grabaperch.com,United Kingdom,,software_house,https://github.com/PerchCMS
+Fresh8,fresh8gaming.com,United Kingdom,,software_house,https://github.com/fresh8
+FARG Bristol,bris.ac.uk,United Kingdom,,software_house,https://github.com/farg-bristol
+Bristol Ruby User Group,bristolrb.org,United Kingdom,,software_house,https://github.com/brug
+Goram & Vincent,goramandvincent.com,United Kingdom,,software_house,https://github.com/enable
+The SMS Works,thesmsworks.co.uk,United Kingdom,,software_house,https://github.com/TheSMSWorks
+Zone,zonedigital.com,United Kingdom,,software_house,https://github.com/zone
+TravelLocal,travellocal.com,United Kingdom,,software_house,https://github.com/travellocal
+Design Manufacturing Futures Lab,dmf-lab.co.uk,United Kingdom,,software_house,https://github.com/dmf-lab
+"Research IT (formerly ILRT), University of Bristol",ilrt.bris.ac.uk,United Kingdom,,software_house,https://github.com/ilrt
+SI Bytes,yetl.io,United Kingdom,,software_house,https://github.com/sibytes
+Economics Observatory,economicsobservatory.com,United Kingdom,,software_house,https://github.com/EconomicsObservatory
+Sopra Steria,cxpartners.co.uk,United Kingdom,,software_house,https://github.com/cxpartners
+Dynamic Genetics Lab,dynamicgenetics.org,United Kingdom,,software_house,https://github.com/DynamicGenetics
+Bristol Robotics Laboratory,brl.ac.uk,United Kingdom,,software_house,https://github.com/bristolroboticslab
+Lionheart Applications,lionheartapplications.com,United Kingdom,,software_house,https://github.com/LionheartApplications
+draw.io,drawio.com,United Kingdom,,software_house,https://github.com/jgraph
+Parity Technologies,parity.io,United Kingdom,,software_house,https://github.com/paritytech
+Imperial College London,servicemgt.imperial.ac.uk,United Kingdom,,software_house,https://github.com/ImperialCollegeLondon
+Blockchain.com / Blockchain.info,blockchain.com,United Kingdom,,software_house,https://github.com/blockchain
+tldraw,tldraw.com,United Kingdom,,software_house,https://github.com/tldraw
+SurrealDB,surrealdb.com,United Kingdom,,software_house,https://github.com/surrealdb
+BBC,bbc.co.uk,United Kingdom,,software_house,https://github.com/bbc
+satellite-image-deep-learning,satellite-image-deep-learning.com,United Kingdom,,software_house,https://github.com/satellite-image-deep-learning
+Evolution X,evolution-x.org,United Kingdom,,software_house,https://github.com/Evolution-X
+Invertase,invertase.io,United Kingdom,,software_house,https://github.com/invertase
+5ire,5ire.org,United Kingdom,,software_house,https://github.com/5ire-org
+DevOps Hobbies,devopshobbies.com,United Kingdom,,software_house,https://github.com/devopshobbies
+European Centre for Medium-Range Weather Forecasts,ecmwf.int,United Kingdom,,software_house,https://github.com/ecmwf
+devkitPro,devkitpro.org,United Kingdom,,software_house,https://github.com/devkitPro
+eunomia-bpf,eunomia.dev,United Kingdom,,software_house,https://github.com/eunomia-bpf
+GameMaker,gamemaker.io,United Kingdom,,software_house,https://github.com/YoYoGames
+Nexus Mods,nexusmods.com,United Kingdom,,software_house,https://github.com/Nexus-Mods
+PageIndex,pageindex.ai,United Kingdom,,software_house,https://github.com/VectifyAI
+7TV,7tv.app,United Kingdom,,software_house,https://github.com/SevenTV
+Trigger.dev,trigger.dev,United Kingdom,,software_house,https://github.com/triggerdotdev
+KPMG UK,kpmg.com,United Kingdom,,software_house,https://github.com/KPMG-UK
+Home University | 家里蹲大学,hmu.ac.cn,United Kingdom,,software_house,https://github.com/HMUniversity
+atomic14,atomic14.com,United Kingdom,,software_house,https://github.com/atomic14
+SeaQL,sea-ql.org,United Kingdom,,software_house,https://github.com/SeaQL
+LRQA Cyber,lrqa.com,United Kingdom,,software_house,https://github.com/nettitude
+giscus,giscus.app,United Kingdom,,software_house,https://github.com/giscus
+Civo,civo.com,United Kingdom,,software_house,https://github.com/civo
+Wayve,wayve.ai,United Kingdom,,software_house,https://github.com/wayveai
+BookStackApp,bookstackapp.com,United Kingdom,,software_house,https://github.com/BookStackApp
+Sileo,getsileo.app,United Kingdom,,software_house,https://github.com/Sileo
+GeyserMC,geysermc.org,United Kingdom,,software_house,https://github.com/GeyserMC
+Superfluid Finance,superfluid.finance,United Kingdom,,software_house,https://github.com/superfluid-finance
+UKHomeOffice,homeoffice.gov.uk,United Kingdom,,software_house,https://github.com/UKHomeOffice
+EA31337,ea31337.github.io,United Kingdom,,software_house,https://github.com/EA31337
+shuttle,shuttle.dev,United Kingdom,,software_house,https://github.com/shuttle-hq
+Secret Intelligence Service (MI6),sis.gov.uk,United Kingdom,,software_house,https://github.com/mi6
+University College London,ucl.ac.uk,United Kingdom,,software_house,https://github.com/UCL
+Kainos Software Ltd,kainos.com,United Kingdom,,software_house,https://github.com/KainosSoftwareLtd
+Oxford Protein Informatics Group,opig.stats.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxpig
+UK Biobank,ukbiobank.ac.uk,United Kingdom,,software_house,https://github.com/UK-Biobank
+BrowserWorks,browser.works,United Kingdom,,software_house,https://github.com/BrowserWorks
+e18e,e18e.dev,United Kingdom,,software_house,https://github.com/e18e
+Beazley Group,beazley.com,United Kingdom,,software_house,https://github.com/beazley
+UWE School of Computing and Creative Technologies,uwe.ac.uk,United Kingdom,,software_house,https://github.com/uwe-scct
+ecosyste.ms,ecosyste.ms,United Kingdom,,software_house,https://github.com/ecosyste-ms
+Alfred,alfredapp.com,United Kingdom,,software_house,https://github.com/alfredapp
+Wimpy's World,wimpys.world,United Kingdom,,software_house,https://github.com/wimpysworld
+Z-Shell,zshell.dev,United Kingdom,,software_house,https://github.com/z-shell
+open-wa,openwa.dev,United Kingdom,,software_house,https://github.com/open-wa
+TicketsBot,ticketsbot.net,United Kingdom,,software_house,https://github.com/TicketsBot
+Training By Packt,packt.com,United Kingdom,,software_house,https://github.com/TrainingByPackt
+Instill AI,instill-ai.com,United Kingdom,,software_house,https://github.com/instill-ai
+s&box,sbox.facepunch.com,United Kingdom,,software_house,https://github.com/sboxgame
+RA2WEB,ra2web.com,United Kingdom,,software_house,https://github.com/ra2web
+D3VL,d3vl.com,United Kingdom,,software_house,https://github.com/D3VL
+WPP Internal,wpp.com,United Kingdom,,software_house,https://github.com/WPP-Internal
+Devtiro,devtiro.com,United Kingdom,,software_house,https://github.com/devtiro
+Feed The Beast,feed-the-beast.com,United Kingdom,,software_house,https://github.com/FTBTeam
+OpenEnergyMonitor,openenergymonitor.org,United Kingdom,,software_house,https://github.com/openenergymonitor
+Cachet,cachethq.io,United Kingdom,,software_house,https://github.com/cachethq
+HugoBlox,hugoblox.com,United Kingdom,,software_house,https://github.com/HugoBlox
+Revolut,revolut.com,United Kingdom,,software_house,https://github.com/revolut-engineering
+Starling Bank,developer.starlingbank.com,United Kingdom,,software_house,https://github.com/starlingbank
+University of Strathclyde - Software Defined Radio Research Laboratory,sdr.eee.strath.ac.uk,United Kingdom,,software_house,https://github.com/strath-sdr
+Load Network (prev. WeaveVM),load.network,United Kingdom,,software_house,https://github.com/weaveVM
+Xibo Digital Signage,xibosignage.com,United Kingdom,,software_house,https://github.com/xibosignage
+Public Health Scotland,publichealthscotland.scot,United Kingdom,,software_house,https://github.com/Public-Health-Scotland
+Aeron,aeron.io,United Kingdom,,software_house,https://github.com/aeron-io
+Karakeep App,karakeep.com,United Kingdom,,software_house,https://github.com/karakeep-app
+BrainGlobe,brainglobe.info,United Kingdom,,software_house,https://github.com/brainglobe
+DHSC Data Science,datas-dhsc.github.io,United Kingdom,,software_house,https://github.com/DataS-DHSC
+NHS.UK,nhs.uk,United Kingdom,,software_house,https://github.com/nhsuk
+Enlivio Health,enliviohealth.com,United Kingdom,,software_house,https://github.com/emisgroup
+Cambridge Centre for Earth Observation,eo.conservation.cam.ac.uk,United Kingdom,,software_house,https://github.com/ucam-eo
+University of Greenwich,gre.ac.uk,United Kingdom,,software_house,https://github.com/UniOfGreenwich
+Strawberry GraphQL,strawberry.rocks,United Kingdom,,software_house,https://github.com/strawberry-graphql
+Bruin Data,getbruin.com,United Kingdom,,software_house,https://github.com/bruin-data
+Game Server Managers,linuxgsm.com,United Kingdom,,software_house,https://github.com/GameServerManagers
+The Audio Programmer,theaudioprogrammer.com,United Kingdom,,software_house,https://github.com/TheAudioProgrammer
+Arc53,arc53.com,United Kingdom,,software_house,https://github.com/arc53
+ControlPlane,control-plane.io,United Kingdom,,software_house,https://github.com/controlplaneio
+Sablier Labs,sablier.com,United Kingdom,,software_house,https://github.com/sablier-labs
+PikaOS,pika-os.com,United Kingdom,,software_house,https://github.com/PikaOS-Linux
+CUATS,cuats.co.uk,United Kingdom,,software_house,https://github.com/CUATS
+ReactVision,reactvision.xyz,United Kingdom,,software_house,https://github.com/ReactVision
+Ramp Network,ramp.network,United Kingdom,,software_house,https://github.com/RampNetwork
+Pimlico,pimlico.io,United Kingdom,,software_house,https://github.com/pimlicolabs
+Ubuntu Budgie,ubuntubudgie.org,United Kingdom,,software_house,https://github.com/UbuntuBudgie
+veraPDF,verapdf.org,United Kingdom,,software_house,https://github.com/veraPDF
+Institute for Transport Studies,environment.leeds.ac.uk,United Kingdom,,software_house,https://github.com/itsleeds
+Centre for Environmental Modelling And Computation,cemac.leeds.ac.uk,United Kingdom,,software_house,https://github.com/cemac
+inuitcss,inuitcss.com,United Kingdom,,software_house,https://github.com/inuitcss
+Immersive Cognition,immersivecognition.github.io,United Kingdom,,software_house,https://github.com/immersivecognition
+University of Leeds,leeds.ac.uk,United Kingdom,,software_house,https://github.com/universityofleeds
+BigChange,bigchange.com,United Kingdom,,software_house,https://github.com/BigChangeApps
+Sky Betting & Gaming,sbg.technology,United Kingdom,,software_house,https://github.com/skybet
+Audacia,audacia.co.uk,United Kingdom,,software_house,https://github.com/audaciaconsulting
+Dubit,dubitlimited.com,United Kingdom,,software_house,https://github.com/dubit
+Brightbox,brightbox.com,United Kingdom,,software_house,https://github.com/brightbox
+Total Debug,projects.totaldebug.uk,United Kingdom,,software_house,https://github.com/totaldebug
+Seychelles Warbler Project,seychelles-warbler-project.group.shef.ac.uk,United Kingdom,,software_house,https://github.com/Seychelle-Warbler-Project
+Crisp,crispthinking.com,United Kingdom,,software_house,https://github.com/crispthinking
+Mixd,mixd.co.uk,United Kingdom,,software_house,https://github.com/Mixd
+Robot Manipulation Lab,artificial-intelligence.leeds.ac.uk,United Kingdom,,software_house,https://github.com/roboticsleeds
+The Priestley Centre for Climate Futures,climate.leeds.ac.uk,United Kingdom,,software_house,https://github.com/Priestley-Centre
+The Data City,thedatacity.com,United Kingdom,,software_house,https://github.com/TheDataCity
+Leeds HackSpace,leedshackspace.org.uk,United Kingdom,,software_house,https://github.com/leedshackspace
+X-Lab,x-labsystems.co.uk,United Kingdom,,software_house,https://github.com/x-lab-ltd
+UKCRC DISOG - Data management and Information Systems Operations Group,ukcrc-ctu.org.uk,United Kingdom,,software_house,https://github.com/UKCRC-Information-Systems-Ops-Group
+Pocketworks Mobile,pocketworks.co.uk,United Kingdom,,software_house,https://github.com/pocketworks
+AppCheck,appcheck-ng.com,United Kingdom,,software_house,https://github.com/appcheck-ng
+Stoner Lab,condensed-matter.leeds.ac.uk,United Kingdom,,software_house,https://github.com/stonerlab
+NewRedo,newredo.com,United Kingdom,,software_house,https://github.com/NewRedo
+Lhasa Limited,lhasalimited.org,United Kingdom,,software_house,https://github.com/LhasaLimited
+Age Partnership Ltd,agepartnership.com,United Kingdom,,software_house,https://github.com/AgePartnership
+REAL ROBOTICS,realrobotics.co.uk,United Kingdom,,software_house,https://github.com/RealRobotics
+Modo25,modo25.com,United Kingdom,,software_house,https://github.com/modo25-com
+Stac Works,stac.works,United Kingdom,,software_house,https://github.com/stacworks
+Initial Spark,initialspark.co.uk,United Kingdom,,software_house,https://github.com/initialspark
+codeiq®,codeiq.co.uk,United Kingdom,,software_house,https://github.com/codeiq-digital
+Numiko,numiko.com,United Kingdom,,software_house,https://github.com/numiko
+bolser,bolser.co.uk,United Kingdom,,software_house,https://github.com/bolser
+NRB Tech Ltd,nrbtech.io,United Kingdom,,software_house,https://github.com/NRB-Tech
+iThink 365,ithink365.co.uk,United Kingdom,,software_house,https://github.com/ithinksharepoint
+IRASS Ultrasound,uarp.co.uk,United Kingdom,,software_house,https://github.com/UARPGitHub
+"St Mary's Church, Whitkirk",whitkirkchurch.org.uk,United Kingdom,,software_house,https://github.com/whitkirkchurch
+LeedsJS,leedsjs.com,United Kingdom,,software_house,https://github.com/LeedsJS
+Panintelligence,panintelligence.com,United Kingdom,,software_house,https://github.com/Panintelligence
+GoldSpec Digital,goldspecdigital.com,United Kingdom,,software_house,https://github.com/goldspecdigital
+The Data Refinery,thedatarefinery.co.uk,United Kingdom,,software_house,https://github.com/TheDataRefinery
+Ayup Digital,ayup.digital,United Kingdom,,software_house,https://github.com/AyupDigital
+Leeds#,leeds-sharp.org,United Kingdom,,software_house,https://github.com/LeedsSharp
+WIFIPLUG,wifiplug.co.uk,United Kingdom,,software_house,https://github.com/wifiplug
+Enjoy Digital,enjoy-digital.co.uk,United Kingdom,,software_house,https://github.com/EnjoyDigital
+SALT.agency,salt.agency,United Kingdom,,software_house,https://github.com/salt-agency
+RAM Tracking,ramtracking.com,United Kingdom,,software_house,https://github.com/RAMTracking
+Payne Digital Ltd,paynedigital.com,United Kingdom,,software_house,https://github.com/paynedigital
+Synap,synap.ac,United Kingdom,,software_house,https://github.com/SynapLearning
+TrueNorth IT,truenorthit.co.uk,United Kingdom,,software_house,https://github.com/TrueNorthIT
+Ticket Arena,ticketarena.co.uk,United Kingdom,,software_house,https://github.com/ticketarena
+idhl - Pinpoint Designs,idhlagency.com,United Kingdom,,software_house,https://github.com/PinpointDesigns
+ThreeTenSeven,threetenseven.co,United Kingdom,,software_house,https://github.com/thompsonbrandpartners
+Art of Cloud,artofcloud.co.uk,United Kingdom,,software_house,https://github.com/Art-of-Cloud
+GLAM,glam-leeds.github.io,United Kingdom,,software_house,https://github.com/GLAM-Leeds
+Korelogic Limited,korelogic.co.uk,United Kingdom,,software_house,https://github.com/korelogic
+City Evangelical Church,cecleeds.co.uk,United Kingdom,,software_house,https://github.com/cecleeds
+Few and Far,fewandfar.co.uk,United Kingdom,,software_house,https://github.com/few-far
+Reflex Arc Ltd,reflexarc.co.uk,United Kingdom,,software_house,https://github.com/reflex-arc
+Fish Percolator,fishpercolator.co.uk,United Kingdom,,software_house,https://github.com/fishpercolator
+White Label Loyalty,whitelabel-loyalty.com,United Kingdom,,software_house,https://github.com/white-label-loyalty
+rapidspike,rapidspike.com,United Kingdom,,software_house,https://github.com/RapidSpike
+Bitamin,bitam.in,United Kingdom,,software_house,https://github.com/BitaminLtd
+Vibe Engineer,duckstud.io,United Kingdom,,software_house,https://github.com/vibeengineer
+Smart Buildings,smart-buildings.co.uk,United Kingdom,,software_house,https://github.com/smart-buildings
+Leeds Code Dojo,leedscodedojo.github.io,United Kingdom,,software_house,https://github.com/LeedsCodeDojo
+VerySEOly,veryseoly.com,United Kingdom,,software_house,https://github.com/Ukwebmarketing
+Refried Bean Ltd,refriedbean.co.uk,United Kingdom,,software_house,https://github.com/Refried-Bean
+Leeds Raspberry Jam,leedsraspjam.co.uk,United Kingdom,,software_house,https://github.com/LeedsRaspJam
+xxxPandaGames,darknight-studio.co.uk,United Kingdom,,software_house,https://github.com/DarkNightStudio
+"Institute of Design, Robotics and Manufacturing",eps.leeds.ac.uk,United Kingdom,,software_house,https://github.com/uol-eps-mech-idram
+emdentec,emdentec.com,United Kingdom,,software_house,https://github.com/emdentec
+ResearchBods,researchbods.com,United Kingdom,,software_house,https://github.com/researchbods
+University of Leeds Physics & Astronomy Teaching Code,physics.leeds.ac.uk,United Kingdom,,software_house,https://github.com/uolphysicsteaching
+CREDS - Transport and Mobility,creds.ac.uk,United Kingdom,,software_house,https://github.com/creds2
+Leeds Creatives,luu.org.uk,United Kingdom,,software_house,https://github.com/LeedsCreatives
+Jaywing,jaywing.com,United Kingdom,,software_house,https://github.com/bloomagency
+StuntRocket,stuntrocket.co,United Kingdom,,software_house,https://github.com/stuntrocket
+Black Marble,blackmarble.co.uk,United Kingdom,,software_house,https://github.com/blackmarble
+Sage-200,bluelogic.co.uk,United Kingdom,,software_house,https://github.com/Sage-200
+Leeds Data Mill,leedsdatamill.org,United Kingdom,,software_house,https://github.com/LeedsDataMill
+MaidSafe,maidsafe.net,United Kingdom,,software_house,https://github.com/maidsafe
+psyTeachR,psyteachr.github.io,United Kingdom,,software_house,https://github.com/PsyTeachR
+GU Orbit,guorbit.com,United Kingdom,,software_house,https://github.com/guorbit
+MSP group,msp.cis.strath.ac.uk,United Kingdom,,software_house,https://github.com/msp-strath
+Arnold Clark,arnoldclark.com,United Kingdom,,software_house,https://github.com/arnoldclark
+Everyone,weareeveryone.com,United Kingdom,,software_house,https://github.com/everyone
+Scottish Friendly Assurance,scottishfriendly.co.uk,United Kingdom,,software_house,https://github.com/ScottishFriendlyAssurance
+Centre for Virus Research,bioinformatics.cvr.ac.uk,United Kingdom,,software_house,https://github.com/centre-for-virus-research
+SIPBS Computational Biology,sipbs-compbiol.github.io,United Kingdom,,software_house,https://github.com/sipbs-compbiol
+MEchanosensing and Cellular Biomechanics Lab,mecb.eu,United Kingdom,,software_house,https://github.com/CellMechLab
+UofG-netlab,gla.ac.uk,United Kingdom,,software_house,https://github.com/UofG-netlab
+Synaptec Ltd,synapt.ec,United Kingdom,,software_house,https://github.com/synaptecltd
+Bird.i,hibirdi.com,United Kingdom,,software_house,https://github.com/hibirdi
+CIS Experian,experian.co.uk,United Kingdom,,software_house,https://github.com/CIS-Experian
+gdotv,gdotv.com,United Kingdom,,software_house,https://github.com/gdotv
+Python Glasgow,pythonglasgow.org,United Kingdom,,software_house,https://github.com/python-glasgow
+ZOOSH ME!,zoosh.me,United Kingdom,,software_house,https://github.com/zooshme
+Linn Products,linn.co.uk,United Kingdom,,software_house,https://github.com/linn
+Bellrock Technology,bellrock.tech,United Kingdom,,software_house,https://github.com/bellrocktech
+Phlo Technologies Ltd,wearephlo.com,United Kingdom,,software_house,https://github.com/organisedhealth
+Open Glasgow,open.glasgow.gov.uk,United Kingdom,,software_house,https://github.com/openglasgow
+Kingdom,kingdom.garden,United Kingdom,,software_house,https://github.com/kingdomtechnologies
+ChemAI Ltd,chemai.io,United Kingdom,,software_house,https://github.com/ChemAILtd
+Westland Technologies,westlandtechnologies.co.uk,United Kingdom,,software_house,https://github.com/westland-technologies
+Find a Player,findaplayer.com,United Kingdom,,software_house,https://github.com/findaplayer
+she.codes,she.codes,United Kingdom,,software_house,https://github.com/shecodes-students
+Bujinkan Kage Dojo Glasgow,ninjutsuglasgow.com,United Kingdom,,software_house,https://github.com/bujinkankagedojoglasgow
+Shackleton - Britain's Financial Adviser,shackletonadvisers.co.uk,United Kingdom,,software_house,https://github.com/save-and-invest
+Metix Medical,metix-medical.co.uk,United Kingdom,,software_house,https://github.com/metix-ltd
+Strathclyde Research Software Engineers,strath.ac.uk,United Kingdom,,software_house,https://github.com/strathclyde-rse
+Wavey,wavey.group,United Kingdom,,software_house,https://github.com/waveygroup
+Streamba,streamba.net,United Kingdom,,software_house,https://github.com/streamba
+Applied Computer Games @ GCU,gcu.ac.uk,United Kingdom,,software_house,https://github.com/gcu-glasgow
+Different Breed ®,differentbreed.events,United Kingdom,,software_house,https://github.com/waoadb
+Darcey Quigley & Co Ltd,darceyquigley.co.uk,United Kingdom,,software_house,https://github.com/DarceyQuigley
+The Lift Project,lift-project.github.io,United Kingdom,,software_house,https://github.com/lift-project
+Add Jam,addjam.com,United Kingdom,,software_house,https://github.com/AddJam
+Xedo Software,acsclothing.co.uk,United Kingdom,,software_house,https://github.com/xedosoftware
+Changingday,changingday.com,United Kingdom,,software_house,https://github.com/changingday
+FIRE5 digital,fire5.co.uk,United Kingdom,,software_house,https://github.com/FIRE5-digital
+Blazing Griffin,blazinggriffin.com,United Kingdom,,software_house,https://github.com/BlazingGriffin
+Digitonic,digitonic.com,United Kingdom,,software_house,https://github.com/digitonic
+Computer Vision and Autonomous Systems,cvas-ug.github.io,United Kingdom,,software_house,https://github.com/cvas-ug
+Glasgow Defcon DC44141,dc44141.github.io,United Kingdom,,software_house,https://github.com/dc44141
+financial-cloud,financial-cloud.com,United Kingdom,,software_house,https://github.com/financial-cloud
+"Centre for Ultrasonic Engineering, University of Strathclyde",cue.strath.ac.uk,United Kingdom,,software_house,https://github.com/CentreForUltrasonicEngineering
+Branch,usebranch.co,United Kingdom,,software_house,https://github.com/usebranch
+router5,router5.js.org,United Kingdom,,software_house,https://github.com/router5
+FarmGeek,farmer.io,United Kingdom,,software_house,https://github.com/WeAreFarmGeek
+SilverBullet Auto,silverbullet.co.uk,United Kingdom,,software_house,https://github.com/silverbullet-auto
+999 Design,999design.com,United Kingdom,,software_house,https://github.com/999design
+Smarter Grid Solutions,smartergridsolutions.com,United Kingdom,,software_house,https://github.com/smartergridsolutions
+Spider Online,spideronline.co.uk,United Kingdom,,software_house,https://github.com/spideronline
+Screenmedia,screenmedia.co.uk,United Kingdom,,software_house,https://github.com/Screenmedia
+JimmyHowe.com,jimmyhowe.com,United Kingdom,,software_house,https://github.com/jimmyhowedotcom
+tictoc family,tictocfamily.com,United Kingdom,,software_house,https://github.com/tictoc
+"NextGate Solutions, Inc",nextgate.com,United Kingdom,,software_house,https://github.com/nextgatesolutions
+Student Loans Company,slc.co.uk,United Kingdom,,software_house,https://github.com/studentloanscompany
+A Big Egg,abigegg.com,United Kingdom,,software_house,https://github.com/ABigEgg
+Allander Analytics,allanderanalytics.co.uk,United Kingdom,,software_house,https://github.com/Allander-Analytics
+Sprint65,sprint65.com,United Kingdom,,software_house,https://github.com/Sprint65
+MTS-Strathclyde,bcp.phys.strath.ac.uk,United Kingdom,,software_house,https://github.com/MTS-Strathclyde
+Curious Chip,curiouschip.com,United Kingdom,,software_house,https://github.com/curiouschip
+Scottish Linux User Group,scotlug.org.uk,United Kingdom,,software_house,https://github.com/ScotLUG
+Adewra,adewra.com,United Kingdom,,software_house,https://github.com/Adewra
+The Service Directory,theservicedirectory.co.uk,United Kingdom,,software_house,https://github.com/tsdir
+Dojo Design Studio,dojodesignstudio.com,United Kingdom,,software_house,https://github.com/DojoDesignStudio
+Level Up,thisislevelup.com,United Kingdom,,software_house,https://github.com/Level-Up
+Newspaper Club,newspaperclub.com,United Kingdom,,software_house,https://github.com/newspaperclub
+freetobook,freetobook.com,United Kingdom,,software_house,https://github.com/freetobook
+signalovernoise-ai,signalovernoise.app,United Kingdom,,software_house,https://github.com/signalovernoise-ai
+ClassForKids,classforkids.io,United Kingdom,,software_house,https://github.com/Class4Kids
+Glasgow Devils,glasgowdevils.co.uk,United Kingdom,,software_house,https://github.com/Glasgow-Devils
+EnviroCentre,envirocentre.co.uk,United Kingdom,,software_house,https://github.com/EnviroCentre
+Graphical House,graphicalhouse.com,United Kingdom,,software_house,https://github.com/GraphicalHouse
+UnifiedFX Ltd,unifiedfx.com,United Kingdom,,software_house,https://github.com/unifiedfx
+Pick Protection,pickprotection.com,United Kingdom,,software_house,https://github.com/pickprotection
+Private Inc.,privateinc.io,United Kingdom,,software_house,https://github.com/PrivateInc
+Spot Specific,spotspecific.com,United Kingdom,,software_house,https://github.com/SpotSpecific
+DoES Liverpool,doesliverpool.com,United Kingdom,,software_house,https://github.com/DoESLiverpool
+Dynamic Devices,dynamicdevices.co.uk,United Kingdom,,software_house,https://github.com/DynamicDevices
+British Oceanographic Data Centre,noc.ac.uk,United Kingdom,,software_house,https://github.com/British-Oceanographic-Data-Centre
+Jumoo,jumoo.uk,United Kingdom,,software_house,https://github.com/Jumoo
+interconnect/it,interconnectit.com,United Kingdom,,software_house,https://github.com/interconnectit
+Marine Environmental Data and Information Network (MEDIN),medin.org.uk,United Kingdom,,software_house,https://github.com/medin-marine
+Emmott Lab,emmottlab.org,United Kingdom,,software_house,https://github.com/emmottlab
+Autonomy and Verification Laboratory - UoL,autonomy-and-verification-uol.github.io,United Kingdom,,software_house,https://github.com/autonomy-and-verification-uol
+MCQN Ltd,mcqn.com,United Kingdom,,software_house,https://github.com/mcqn
+SAVSNET,savsnet.co.uk,United Kingdom,,software_house,https://github.com/SAVSNET
+Dot Net Liverpool,dotnetliverpool.org.uk,United Kingdom,,software_house,https://github.com/dotnetliverpool
+Jamescape,jamescape.net,United Kingdom,,software_house,https://github.com/jamescape
+Velstar,velstar.co.uk,United Kingdom,,software_house,https://github.com/Velstar
+Mando Group,mandogroup.com,United Kingdom,,software_house,https://github.com/mandogroup
+Sixo Systems (Legacy),sixosystems.com,United Kingdom,,software_house,https://github.com/sigma-technology
+Electricomics,electricomics.net,United Kingdom,,software_house,https://github.com/electricomics
+Wushu Studios,wushustudios.com,United Kingdom,,software_house,https://github.com/wushustudios
+itadinanta,itadinanta.net,United Kingdom,,software_house,https://github.com/itadinanta
+AM Lab,amlab.liverpool.ac.uk,United Kingdom,,software_house,https://github.com/amresearchlab
+Ruler Analytics,ruleranalytics.com,United Kingdom,,software_house,https://github.com/ruleranalytics
+Cleversteam,cleversteam.com,United Kingdom,,software_house,https://github.com/Cleversteam
+Ingot,ingotportal.com,United Kingdom,,software_house,https://github.com/ingotportal
+HiPy,hipy.uk,United Kingdom,,software_house,https://github.com/HiPyLiv
+Split An Atom,splitanatom.com,United Kingdom,,software_house,https://github.com/SplitAnAtom
+Liverpool City Council Digital Services,liverpool.gov.uk,United Kingdom,,software_house,https://github.com/LiverpoolCityCouncil
+GLOKON,glokon.com,United Kingdom,,software_house,https://github.com/GLOKON
+LivingLens,livinglens.tv,United Kingdom,,software_house,https://github.com/Living-Lens
+Angel Solutions,angelsolutions.co.uk,United Kingdom,,software_house,https://github.com/AngelSolutionsLtd
+Apposing,apposing.co.uk,United Kingdom,,software_house,https://github.com/apposing
+DefProc Engineering,defproc.co.uk,United Kingdom,,software_house,https://github.com/defproceng
+Liverpool Code Club,liverpoolcodeclub.org,United Kingdom,,software_house,https://github.com/liverpoolcodeclub
+Underexposed,uxcreative.co,United Kingdom,,software_house,https://github.com/Underexposed
+Indigo Pulse,indigopulse.com,United Kingdom,,software_house,https://github.com/indigopulse
+Attach Digital,attachdigital.co.uk,United Kingdom,,software_house,https://github.com/attachdigital
+Arctic Warriors,snobot.org,United Kingdom,,software_house,https://github.com/ArcticWarriors
+Zaiku Group Ltd,zaikugroup.com,United Kingdom,,software_house,https://github.com/WORPCLOUD
+S3K Developers UK Limited,s3kdevelopers.com,United Kingdom,,software_house,https://github.com/S3KDevelopers
+Shelf,shelf.games,United Kingdom,,software_house,https://github.com/ShelfGames
+Eccles Mosque,ecclesmosque.org.uk,United Kingdom,,software_house,https://github.com/ecclesmosque
+WaveInk Limited,waveink.co.uk,United Kingdom,,software_house,https://github.com/waveinklimited
+Aurora,auroraagency.uk,United Kingdom,,software_house,https://github.com/auroraagencyuk
+Warrant Group Ltd,warrant-group.com,United Kingdom,,software_house,https://github.com/warrantgroup
+Hogrocket,hogrocket.com,United Kingdom,,software_house,https://github.com/hogrocket
+RedFire Digital,redfiredigital.uk,United Kingdom,,software_house,https://github.com/RedFireDigital
+Kurious Agency,kurious.agency,United Kingdom,,software_house,https://github.com/KuriousAgency
+Human Recognition Systems,hrsid.com,United Kingdom,,software_house,https://github.com/HumanRecognitionSystems
+Liverpool University Drug Interactions,druginteractions.org,United Kingdom,,software_house,https://github.com/LiverpoolDDIs
+Dimensional Wave,dimensionalwave.com,United Kingdom,,software_house,https://github.com/DimensionalWave
+Seneca IM,http:\\senecaim.com,United Kingdom,,software_house,https://github.com/SenecaIM
+Design Integrity,designintegrity.co.uk,United Kingdom,,software_house,https://github.com/Design-Integrity
+AlgoLib,algolib.com,United Kingdom,,software_house,https://github.com/AlgoLib
+What Security Ltd,what-security.co.uk,United Kingdom,,software_house,https://github.com/What-Security-LTD
+Approach Procurement Solutions,approach-ps.com,United Kingdom,,software_house,https://github.com/ApproachPS
+Capacity,capacitylab.co.uk,United Kingdom,,software_house,https://github.com/CapacityLab
+Frontier Labs,frontierlabs.co.uk,United Kingdom,,software_house,https://github.com/frontier-labs
+Fizzy Pop Apps,fizzypopapps.com,United Kingdom,,software_house,https://github.com/FizzyPopApps
+ALLGREEN ENERGY,allgreenergy.org,United Kingdom,,software_house,https://github.com/allgreenergy
+Funky Doors,funkydoors.co.uk,United Kingdom,,software_house,https://github.com/Funky-Doors
+Direwolf Design,direwolfdesign.co,United Kingdom,,software_house,https://github.com/DirewolfDesign
+PolyInteractive Games,polyinteractivegam.wixsite.com,United Kingdom,,software_house,https://github.com/PolyInteractiveGames
+Health and Safety Executive,hse.gov.uk,United Kingdom,,software_house,https://github.com/HealthAndSafetyExecutive
+Puntt,puntt.gg,United Kingdom,,software_house,https://github.com/punttgg
+Big Heart Ministries,thelordsclub.weebly.com,United Kingdom,,software_house,https://github.com/BigHeartMinistries
+IQBlade,iqblade.com,United Kingdom,,software_house,https://github.com/iqblade
+We Are Obi,weareobi.com,United Kingdom,,software_house,https://github.com/we-are-obi
+Yoma,yoma.co.uk,United Kingdom,,software_house,https://github.com/Yomaltd
+Uniform Development,uniform.net,United Kingdom,,software_house,https://github.com/Uniform-Development
+"HPC group, Astrophysics Research institute, Liverpool John Moores University ",astro.ljmu.ac.uk,United Kingdom,,software_house,https://github.com/ariHPC
+USP Creative,uspcreative.com,United Kingdom,,software_house,https://github.com/uspcreative
+Glow New Media,glow-internet.com,United Kingdom,,software_house,https://github.com/GlowNewMedia
+Tutor Reach Ltd,tutorreach.com,United Kingdom,,software_house,https://github.com/tutorreach
+LiverpoolUniversityGroupProject,citydensity.com,United Kingdom,,software_house,https://github.com/LiverpoolUniversityGroupProject
+TLA,tla.co,United Kingdom,,software_house,https://github.com/tladotco
+Awesome Liverpool,awesomeliverpool.co.uk,United Kingdom,,software_house,https://github.com/awesomeliverpool
+Mashbo,mashbo.com,United Kingdom,,software_house,https://github.com/Mashbo
+JAM,madebyjam.com,United Kingdom,,software_house,https://github.com/madebyjam
+CS50,cs50.harvard.edu,United Kingdom,,software_house,https://github.com/cs50
+Raspberry Pi,raspberrypi.com,United Kingdom,,software_house,https://github.com/raspberrypi
+MIT PDOS,pdos.csail.mit.edu,United Kingdom,,software_house,https://github.com/mit-pdos
+Broad Institute,broadinstitute.org,United Kingdom,,software_house,https://github.com/broadinstitute
+Harvard University,harvard.edu,United Kingdom,,software_house,https://github.com/harvard
+Massachusetts Institute of Technology,web.mit.edu,United Kingdom,,software_house,https://github.com/mit
+HubSpot,product.hubspot.com,United Kingdom,,software_house,https://github.com/HubSpot
+MIT Aerospace Controls Laboratory,acl.mit.edu,United Kingdom,,software_house,https://github.com/mit-acl
+Lifelong Kindergarten,llk.media.mit.edu,United Kingdom,,software_house,https://github.com/LLK
+MIT Media Lab,media.mit.edu,United Kingdom,,software_house,https://github.com/mitmedialab
+MIT Biomimetic Robotics Lab,biomimetics.mit.edu,United Kingdom,,software_house,https://github.com/mit-biomimetics
+MIT Laboratory for Computational Physiology,lcp.mit.edu,United Kingdom,,software_house,https://github.com/MIT-LCP
+Raspberry Pi Foundation,raspberrypi.org,United Kingdom,,software_house,https://github.com/RaspberryPiFoundation
+iQuHACK,iquhack.mit.edu,United Kingdom,,software_house,https://github.com/iQuHACK
+Teichmann Group,teichlab.org,United Kingdom,,software_house,https://github.com/Teichlab
+Quantinuum Ltd,quantinuum.com,United Kingdom,,software_house,https://github.com/Quantinuum
+MIT CSAIL Computer Vision,ei.csail.mit.edu,United Kingdom,,software_house,https://github.com/CSAILVision
+The MIT Digital Currency Initiative @ Media Lab,dci.mit.edu,United Kingdom,,software_house,https://github.com/mit-dci
+Harvard Library Innovation Laboratory,lil.law.harvard.edu,United Kingdom,,software_house,https://github.com/harvard-lil
+Pegasystems,pega.com,United Kingdom,,software_house,https://github.com/pegasystems
+GATK workflows ,gatk.broadinstitute.org,United Kingdom,,software_house,https://github.com/gatk-workflows
+GameDev.tv - Unreal Engine Developer Course,gdev.tv,United Kingdom,,software_house,https://github.com/UnrealCourse
+JuliaHub,juliahub.com,United Kingdom,,software_house,https://github.com/JuliaComputing
+Nanostructures and Computation Group,math.mit.edu,United Kingdom,,software_house,https://github.com/NanoComp
+Institute for Quantitative Social Science,iq.harvard.edu,United Kingdom,,software_house,https://github.com/IQSS
+proroklab,proroklab.org,United Kingdom,,software_house,https://github.com/proroklab
+GameDev.tv,gamedev.tv,United Kingdom,,software_house,https://github.com/GameDevTV
+MIT Probabilistic Computing Project,probcomp.csail.mit.edu,United Kingdom,,software_house,https://github.com/probcomp
+NotSoSecure | Part of Claranet Cyber Security,notsosecure.com,United Kingdom,,software_house,https://github.com/NotSoSecure
+Project Naptha,projectnaptha.com,United Kingdom,,software_house,https://github.com/naptha
+MIT's Marine Robotics Group,marinerobotics.mit.edu,United Kingdom,,software_house,https://github.com/MarineRoboticsGroup
+Linaro,linaro.org,United Kingdom,,software_house,https://github.com/Linaro
+Mitsubishi Electric Research Laboratories (MERL),merl.com,United Kingdom,,software_house,https://github.com/merlresearch
+Wireframe magazine,wfmag.cc,United Kingdom,,software_house,https://github.com/Wireframe-Magazine
+mit-racecar,racecar.mit.edu,United Kingdom,,software_house,https://github.com/mit-racecar
+MIT Computer Science and AI Lab,csail.mit.edu,United Kingdom,,software_house,https://github.com/csail
+MIT OpenCourseWare,ocw.mit.edu,United Kingdom,,software_house,https://github.com/mitocw
+"TileDB, Inc.",tiledb.com,United Kingdom,,software_house,https://github.com/TileDB-Inc
+Speechmatics,speechmatics.com,United Kingdom,,software_house,https://github.com/speechmatics
+CityScope,cityscope.media.mit.edu,United Kingdom,,software_house,https://github.com/CityScope
+Stochastic,stochastic.ai,United Kingdom,,software_house,https://github.com/stochasticai
+MIT Computational Reactor Physics Group,crpg.mit.edu,United Kingdom,,software_house,https://github.com/mit-crpg
+Battlecode,battlecode.org,United Kingdom,,software_house,https://github.com/battlecode
+Berkman Klein Center for Internet & Society,cyber.harvard.edu,United Kingdom,,software_house,https://github.com/berkmancenter
+eLife Sciences Publications Ltd,elifesciences.org,United Kingdom,,software_house,https://github.com/elifesciences
+Basho Technologies,basho.com,United Kingdom,,software_house,https://github.com/basho
+SAO/NASA ADS,adsabs.harvard.edu,United Kingdom,,software_house,https://github.com/adsabs
+Pokerbots,pokerbots.org,United Kingdom,,software_house,https://github.com/mitpokerbots
+MIT Libraries,libraries.mit.edu,United Kingdom,,software_house,https://github.com/MITLibraries
+Cambridge Language Technology Lab,ltl.mml.cam.ac.uk,United Kingdom,,software_house,https://github.com/cambridgeltl
+Riverlane,riverlane.com,United Kingdom,,software_house,https://github.com/riverlane
+Metagov,metagov.org,United Kingdom,,software_house,https://github.com/metagov
+FieteLab,fietelab.mit.edu,United Kingdom,,software_house,https://github.com/FieteLab
+MIT DB Group,dsg.csail.mit.edu,United Kingdom,,software_house,https://github.com/mitdbg
+Kulik Group,hjkgrp.mit.edu,United Kingdom,,software_house,https://github.com/hjkgrp
+OCaml Scientific Computing,ocaml.xyz,United Kingdom,,software_house,https://github.com/owlbarn
+"CSE Lab, Harvard University",cse-lab.seas.harvard.edu,United Kingdom,,software_house,https://github.com/cselab
+MIT Graphics Group,graphics.csail.mit.edu,United Kingdom,,software_house,https://github.com/mit-gfx
+Redgate,red-gate.com,United Kingdom,,software_house,https://github.com/red-gate
+TechX,techx.mit.edu,United Kingdom,,software_house,https://github.com/techx
+Dimagi,dimagi.com,United Kingdom,,software_house,https://github.com/dimagi
+HubSpot Developers,developers.hubspot.com,United Kingdom,,software_house,https://github.com/hubspotdev
+The Cambridge Crystallographic Data Centre (Open Source),ccdc.cam.ac.uk,United Kingdom,,software_house,https://github.com/ccdc-opensource
+"Harvard Architecture, Circuits, and Compilers",vlsiarch.eecs.harvard.edu,United Kingdom,,software_house,https://github.com/harvard-acc
+Cambridge University Spaceflight,cusf.co.uk,United Kingdom,,software_house,https://github.com/cuspaceflight
+Harvard CS61,cs61.seas.harvard.edu,United Kingdom,,software_house,https://github.com/cs61
+PubPub,pubpub.org,United Kingdom,,software_house,https://github.com/pubpub
+EF,eftech.com,United Kingdom,,software_house,https://github.com/eftours
+MIT Critical Data,criticaldata.mit.edu,United Kingdom,,software_house,https://github.com/criticaldata
+Volpe National Transportation Systems Center,volpe.dot.gov,United Kingdom,,software_house,https://github.com/VolpeUSDOT
+Zhuang Lab,zhuang.harvard.edu,United Kingdom,,software_house,https://github.com/ZhuangLab
+Center for International Development at Harvard University,hks.harvard.edu,United Kingdom,,software_house,https://github.com/cid-harvard
+Charles River Analytics,cra.com,United Kingdom,,software_house,https://github.com/cra-ros-pkg
+Ambassador (fka Datawire),getambassador.io,United Kingdom,,software_house,https://github.com/datawire
+CASM IT,sanger.ac.uk,United Kingdom,,software_house,https://github.com/cancerit
+Harvard Art Museums,harvardartmuseums.org,United Kingdom,,software_house,https://github.com/harvardartmuseums
+Wang Lab @ MIT and Broad Institute,wangxiaolab.org,United Kingdom,,software_house,https://github.com/wanglab-broad
+OCaml Labs,ocamllabs.io,United Kingdom,,software_house,https://github.com/ocamllabs
+"The Tech, MIT",thetech.com,United Kingdom,,software_house,https://github.com/TheMITTech
+Open source for Computational Biology ,docs.opencb.org,United Kingdom,,software_house,https://github.com/opencb
+MIT Programs in Digital Humanities,digitalhumanities.mit.edu,United Kingdom,,software_house,https://github.com/dhmit
+Drosophila Connectomics group,zoo.cam.ac.uk,United Kingdom,,software_house,https://github.com/flyconnectome
+Oxford Nanopore Technologies,nanoporetech.com,United Kingdom,,software_house,https://github.com/nanoporetech
+EPI2ME,community.nanoporetech.com,United Kingdom,,software_house,https://github.com/epi2me-labs
+Oxford Dynamic Robot Systems Group,dynamic.robots.ox.ac.uk,United Kingdom,,software_house,https://github.com/ori-drs
+University of Oxford Control Group,eng.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxfordcontrol
+Active Vision Laboratory,robots.ox.ac.uk,United Kingdom,,software_house,https://github.com/ActiveVisionLab
+Extropy.io,extropy.io,United Kingdom,,software_house,https://github.com/ExtropyIO
+duartegroup,duartegroupchem.org,United Kingdom,,software_house,https://github.com/duartegroup
+nAG,nag.com,United Kingdom,,software_house,https://github.com/numericalalgorithmsgroup
+whirl,whirl.cs.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxwhirl
+Aurora Energy Research,auroraer.com,United Kingdom,,software_house,https://github.com/AuroraEnergyResearch
+OATML,oatml.cs.ox.ac.uk,United Kingdom,,software_house,https://github.com/OATML
+OHBA Analysis Group,ohba-analysis.github.io,United Kingdom,,software_house,https://github.com/OHBA-analysis
+Oxford Ion Trap Quantum Computing group,oxfordiontrapgroup.github.io,United Kingdom,,software_house,https://github.com/OxfordIonTrapGroup
+SnapperGPS,snappergps.github.io,United Kingdom,,software_house,https://github.com/SnapperGPS
+Bennett Institute for Applied Data Science (legacy),bennett.ox.ac.uk,United Kingdom,,software_house,https://github.com/ebmdatalab
+Exscientia,exscientia.ai,United Kingdom,,software_house,https://github.com/Exscientia
+KRR,cs.ox.ac.uk,United Kingdom,,software_house,https://github.com/KRR-Oxford
+SSL Oxford,seclab.cs.ox.ac.uk,United Kingdom,,software_house,https://github.com/ssloxford
+"Applied AI Lab, University of Oxford",ori.ox.ac.uk,United Kingdom,,software_house,https://github.com/applied-ai-lab
+Oxford Covid-19 Government Response Tracker,bsg.ox.ac.uk,United Kingdom,,software_house,https://github.com/OxCGRT
+Bigginlab,bigginlab.web.ox.ac.uk,United Kingdom,,software_house,https://github.com/bigginlab
+"IT Services, University of Oxford",it.ox.ac.uk,United Kingdom,,software_house,https://github.com/ox-it
+Summerfield Lab Code ,humaninformationprocessing.com,United Kingdom,,software_house,https://github.com/summerfieldlab
+Oxford iHealth,oxford-ihtm.io,United Kingdom,,software_house,https://github.com/OxfordIHTM
+INET Complexity,inet.ox.ac.uk,United Kingdom,,software_house,https://github.com/INET-Complexity
+Bodleian Libraries,bodleian.ox.ac.uk,United Kingdom,,software_house,https://github.com/bodleian
+PQShield Ltd.,pqshield.com,United Kingdom,,software_house,https://github.com/PQShield
+ISA tools,isa-tools.org,United Kingdom,,software_house,https://github.com/ISA-tools
+Leverhulme Centre for Demographic Science,demographicscience.ox.ac.uk,United Kingdom,,software_house,https://github.com/OxfordDemSci
+AdaLogics,adalogics.com,United Kingdom,,software_house,https://github.com/AdaLogics
+Oxford Semantic Technologies,oxfordsemantic.tech,United Kingdom,,software_house,https://github.com/OxfordSemantic
+Natalia Ares Group,natalia-ares.com,United Kingdom,,software_house,https://github.com/oxquantum-repo
+Text Creation Partnership,textcreationpartnership.org,United Kingdom,,software_house,https://github.com/textcreationpartnership
+MetaCell,metacell.us,United Kingdom,,software_house,https://github.com/MetaCell
+CGAT,cgat.org,United Kingdom,,software_house,https://github.com/CGATOxford
+Oodle Finance,oodlefinance.com,United Kingdom,,software_house,https://github.com/oodlefinance
+Oxford Quantitative Trading Society,oqts.org,United Kingdom,,software_house,https://github.com/oqts
+Oxford Internet Institute,oii.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxfordinternetinstitute
+Oxford MMM,modmedmicro.nsms.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxfordmmm
+Habitat Energy,habitat.energy,United Kingdom,,software_house,https://github.com/HabitatEnergy
+Energy and Power Group,epg.eng.ox.ac.uk,United Kingdom,,software_house,https://github.com/EPGOxford
+Computational Rare Disease Genomics WHG,rarediseasegenomics.org,United Kingdom,,software_house,https://github.com/Computational-Rare-Disease-Genomics-WHG
+Galactic Dynamics group at Oxford University,www2.physics.ox.ac.uk,United Kingdom,,software_house,https://github.com/GalacticDynamics-Oxford
+Refresh Oxford,refreshoxford.co.uk,United Kingdom,,software_house,https://github.com/refreshoxford
+Informatics Matters Ltd,informaticsmatters.com,United Kingdom,,software_house,https://github.com/InformaticsMatters
+The Malaria Atlas Project,map.ox.ac.uk,United Kingdom,,software_house,https://github.com/malaria-atlas-project
+OUP Dictionaries Technology Group,languages.oup.com,United Kingdom,,software_house,https://github.com/OUP-DTG
+Centre for Medicines Discovery,cmd.ox.ac.uk,United Kingdom,,software_house,https://github.com/CMD-Oxford
+Oxford CompSoc,ox.compsoc.net,United Kingdom,,software_house,https://github.com/oxcompsoc
+Myers Group,myersgroup.github.io,United Kingdom,,software_house,https://github.com/MyersGroup
+Visual Meaning,visual-meaning.com,United Kingdom,,software_house,https://github.com/VisualMeaning
+Advanced Functional Materials and Devices Group @ Oxford Physics,physics.ox.ac.uk,United Kingdom,,software_house,https://github.com/AFMD
+OxRAM Society,oxramsociety.org,United Kingdom,,software_house,https://github.com/OxRAMSociety
+StreetDrone Limited,streetdrone.com,United Kingdom,,software_house,https://github.com/streetdrone-home
+NISOx,nisox.org,United Kingdom,,software_house,https://github.com/NISOx-BDI
+Incuna,ipsoxford.com,United Kingdom,,software_house,https://github.com/incuna
+ONI,oni.bio,United Kingdom,,software_house,https://github.com/oxfordni
+Step counter algorithm for smartphones,oxford-step-counter.github.io,United Kingdom,,software_house,https://github.com/Oxford-step-counter
+Three Rings CIC,threerings.org.uk,United Kingdom,,software_house,https://github.com/ThreeRingsCIC
+Oxford Earth Observation,oxfordeo.com,United Kingdom,,software_house,https://github.com/oxfordeo
+Luo-Lab @ Oxford,yang-luo-lab.github.io,United Kingdom,,software_house,https://github.com/yang-luo-lab
+Sci-Net Ltd,sci-net.co.uk,United Kingdom,,software_house,https://github.com/Sci-Net-Ltd
+Micron Oxford,micron.ox.ac.uk,United Kingdom,,software_house,https://github.com/MicronOxford
+JAS-MINE,microsimulation.ac.uk,United Kingdom,,software_house,https://github.com/jasmineRepo
+Lunter group,imm.ox.ac.uk,United Kingdom,,software_house,https://github.com/luntergroup
+NewOrbit ltd,neworbit.co.uk,United Kingdom,,software_house,https://github.com/NewOrbit
+Stockopedia,stockopedia.com,United Kingdom,,software_house,https://github.com/Stockopedia
+Dipolar-Quantum-Gases,ultracold.web.ox.ac.uk,United Kingdom,,software_house,https://github.com/Dipolar-Quantum-Gases
+McVean Lab,stats.ox.ac.uk,United Kingdom,,software_house,https://github.com/mcveanlab
+SahakyanLab,sahakyanlab.org,United Kingdom,,software_house,https://github.com/SahakyanLab
+University of Oxford Government Outcomes Lab (GO Lab),golab.bsg.ox.ac.uk,United Kingdom,,software_house,https://github.com/INDIGO-Initiative
+2Big2Send,2big2send.com,United Kingdom,,software_house,https://github.com/2Big2Send
+BigBayes,bigbayes.github.io,United Kingdom,,software_house,https://github.com/BigBayes
+Materials Modelling and Design Group,giustino.materials.ox.ac.uk,United Kingdom,,software_house,https://github.com/mmdg-oxford
+"Canvas Applications Development, University of Oxford",ctl.ox.ac.uk,United Kingdom,,software_house,https://github.com/oxctl
+Rufilla Ltd,rufilla.com,United Kingdom,,software_house,https://github.com/Rufilla
+Nuffield Department of Women's & Reproductive Health,wrh.ox.ac.uk,United Kingdom,,software_house,https://github.com/OxfordNuffieldWRH
+Federatial Limited,federatial.com,United Kingdom,,software_house,https://github.com/Federatial
+10to8 Ltd.,10to8.com,United Kingdom,,software_house,https://github.com/10to8
+1 Million Women To Tech,1millionwomentotech.com,United Kingdom,,software_house,https://github.com/1millionwomentotech
+PrecisionLife Ltd,precisionlife.com,United Kingdom,,software_house,https://github.com/RowAnalytics
+White October,whiteoctober.co.uk,United Kingdom,,software_house,https://github.com/whiteoctober
+I.Sicily,sicily.classics.ox.ac.uk,United Kingdom,,software_house,https://github.com/ISicily
+Creditsafe,creditsafe.com,United Kingdom,,software_house,https://github.com/creditsafe
+Box UK,boxuk.com,United Kingdom,,software_house,https://github.com/boxuk
+Locke Data,itsalocke.com,United Kingdom,,software_house,https://github.com/lockedata
+GDS Storefront Estimating,gdsestimating.com,United Kingdom,,software_house,https://github.com/gdsestimating
+Concentric Health,concentric.health,United Kingdom,,software_house,https://github.com/concentric-health
+OpenGenius Ltd,ayoa.com,United Kingdom,,software_house,https://github.com/thinkproductivity
+MSc Computational and Data Journalism Cardiff University,cardiff.ac.uk,United Kingdom,,software_house,https://github.com/CompJCDF
+bumpybox,bumpybox.com,United Kingdom,,software_house,https://github.com/bumpybox
+Veygo,veygo.com,United Kingdom,,software_house,https://github.com/Rentecarlo
+NHS Wales - DHCW | GIG Cymru - IGDC | Archived Site,digitalhealth.wales,United Kingdom,,software_house,https://github.com/nwisbeta
+High Level Software,high-level-software.com,United Kingdom,,software_house,https://github.com/highlevelsoftware
+Human Data Sciences,humandatasciences.com,United Kingdom,,software_house,https://github.com/human-data-sciences
+Go Automate,goautomate.com,United Kingdom,,software_house,https://github.com/go-automate
+Pathsense,pathsense.com,United Kingdom,,software_house,https://github.com/pathsense
+Prodigi Group Ltd,prodigi.com,United Kingdom,,software_house,https://github.com/Prodigi-Group
+Cardiff University Amateur Radio Society,cardiffars.org.uk,United Kingdom,,software_house,https://github.com/CardiffARS
+Learna,learna.ac.uk,United Kingdom,,software_house,https://github.com/learna-ltd
+Sonovate,sonovate.com,United Kingdom,,software_house,https://github.com/Sonovate
+Cariad Interactive,cariadinteractive.com,United Kingdom,,software_house,https://github.com/CariadInteractive
+Karolo Ltd,karolo.com,United Kingdom,,software_house,https://github.com/karolo
+Oxide Hosting,oxide.host,United Kingdom,,software_house,https://github.com/OxideHosting
+AIMLAC,cdt-aimlac.org,United Kingdom,,software_house,https://github.com/CDT-AIMLAC
+Limegreentangerine,limegreentangerine.co.uk,United Kingdom,,software_house,https://github.com/limegreentangerine
+Nifty Digits,niftydigits.com,United Kingdom,,software_house,https://github.com/niftydigits
+Toward,toward.studio,United Kingdom,,software_house,https://github.com/towardstudio
+Node XR,nodexr.com,United Kingdom,,software_house,https://github.com/Virtus-Tech
+Cardiff Bros,cardiffbros.com,United Kingdom,,software_house,https://github.com/CardiffBros
+Intrinsic Flow Ltd.,flowfoundry.io,United Kingdom,,software_house,https://github.com/Intrinsic-Flow
+pingfu,pingfu.net,United Kingdom,,software_house,https://github.com/pingfu
+Roku Inc (Sorenson Media),sorensonmedia.com,United Kingdom,,software_house,https://github.com/sorenson
+SQBX Media Group,sqbx.uk,United Kingdom,,software_house,https://github.com/sqbxmediagroup
+Simply Do Ideas,simplydo.co.uk,United Kingdom,,software_house,https://github.com/simply-do-ideas
+Coincover,coincover.com,United Kingdom,,software_house,https://github.com/coincover
+MUSCAT Instrument,muscat.astro.cf.ac.uk,United Kingdom,,software_house,https://github.com/muscat-instrument
+TradingEye,tradingeye.com,United Kingdom,,software_house,https://github.com/emcs
+Core,wearecore.co.uk,United Kingdom,,software_house,https://github.com/corewebdesign
+Tracesmart,tracesmart.co.uk,United Kingdom,,software_house,https://github.com/tracesmart
+Mapio Cymru,mapio.cymru,United Kingdom,,software_house,https://github.com/ODI-Cardiff
+Bait Studio,baitstudio.com,United Kingdom,,software_house,https://github.com/baitstudio
+ImSoFunky!,imsofunky.com,United Kingdom,,software_house,https://github.com/imsofunky
+pixelated,pixelated.io,United Kingdom,,software_house,https://github.com/pixelated-io
+We Will Fix Your PC,wewillfixyourpc.co.uk,United Kingdom,,software_house,https://github.com/We-Will-Fix-Your-PC
+Proper Design,properdesign.co.uk,United Kingdom,,software_house,https://github.com/Proper-Design
+Porter Travel,portertravel.co.uk,United Kingdom,,software_house,https://github.com/porter-travel
+Locality Solutions,localitysolutions.co.uk,United Kingdom,,software_house,https://github.com/localitysolutions
+Fountainhead Technologies,fountainhead.tech,United Kingdom,,software_house,https://github.com/fountainhead
+Gravit-e eCommerce,gravit-e.co.uk,United Kingdom,,software_house,https://github.com/Gravit-e
+Diodes Limited,node.diod.es,United Kingdom,,software_house,https://github.com/DiodesLimited
+ParkerWhite Brand Interactive,parkerwhite.com,United Kingdom,,software_house,https://github.com/parkerwhite
+i2i Business Software,inventory2invoice.com,United Kingdom,,software_house,https://github.com/i2i-Business-Software
+#Myld,myld.sk,United Kingdom,,software_house,https://github.com/myld1
+cardiffrb,cardiffrb.com,United Kingdom,,software_house,https://github.com/cardiffrb
+Dewy's Mods,dewy.dev,United Kingdom,,software_house,https://github.com/DewysMods
+Severn Ventures,severn.ventures,United Kingdom,,software_house,https://github.com/severnventures
+Smotyn,smotyn.com,United Kingdom,,software_house,https://github.com/smotyn
+TeamSport Go Karting,team-sport.co.uk,United Kingdom,,software_house,https://github.com/TeamSportGoKarting
+Solviq Ltd (forks),solviq.com,United Kingdom,,software_house,https://github.com/Solviq-forks
+Dabbly,opensource.dabbly.co,United Kingdom,,software_house,https://github.com/dabbly
+Twistar Ltd,twistar.co,United Kingdom,,software_house,https://github.com/TwistarLtd
+Mochi Mode,mochimode.com,United Kingdom,,software_house,https://github.com/MochiMode
+Concept Gaming,concept-gaming.com,United Kingdom,,software_house,https://github.com/concept-gaming
+EUREKA Robotics Lab,cardiffmet.ac.uk,United Kingdom,,software_house,https://github.com/EUREKA-CardiffMet
+ThinJetty,thinjetty.com,United Kingdom,,software_house,https://github.com/ThinJetty
+SmallSpark Space Systems,smallspark.space,United Kingdom,,software_house,https://github.com/Smallspark-Space-Systems
+Humblefox Limited,humblefox.com,United Kingdom,,software_house,https://github.com/humblefoxltd
+rust-lang wales,rust-lang.wales,United Kingdom,,software_house,https://github.com/rust-lang-wales
+Battle of the Beards,battleofthebeards.info,United Kingdom,,software_house,https://github.com/battleofthebeards
+Breathe Music Limited,breathemusic.co.uk,United Kingdom,,software_house,https://github.com/Breathe-Music
+Unified Diff,unifieddiff.co.uk,United Kingdom,,software_house,https://github.com/unified-diff
+Valley Diagnostics,bondhealth.co.uk,United Kingdom,,software_house,https://github.com/bondhealth
+Beans Entertainment Ltd,beanandgone.land,United Kingdom,,software_house,https://github.com/BeanGone
+ELY & CAERAU CO,au.groups.yahoo.com,United Kingdom,,software_house,https://github.com/elycaeraucrew
+Learna Ltd,learnaltd.com,United Kingdom,,software_house,https://github.com/LearnaLtd
+Train Track,traintrackapp.co.uk,United Kingdom,,software_house,https://github.com/Train-Track
+Bleno,bleno.com,United Kingdom,,software_house,https://github.com/Blenocom
+Cardiff Hackspace,cardiffhackspace.com,United Kingdom,,software_house,https://github.com/CardiffHackspace
+designdough,designdough.co.uk,United Kingdom,,software_house,https://github.com/designdough
+Intelligent Ultrasound,intelligentultrasound.com,United Kingdom,,software_house,https://github.com/Intelligent-Ultrasound
+WebBox,webbox.digital,United Kingdom,,software_house,https://github.com/webbox
+RiskMap,riskmap.com,United Kingdom,,software_house,https://github.com/riskmap
+Stills Works,stills.co.uk,United Kingdom,,software_house,https://github.com/stillsworks
+agentOS.com,agentos.com,United Kingdom,,software_house,https://github.com/LetMC
+Hacked Together,hackedtogether.org,United Kingdom,,software_house,https://github.com/hackedtogether
+Carrick Creative,carrickcreative.co.uk,United Kingdom,,software_house,https://github.com/carrick-creative
+Budibase,budibase.com,United Kingdom,,software_house,https://github.com/Budibase
+SideQuest,sidequestvr.com,United Kingdom,,software_house,https://github.com/SideQuestVR
+Data Intellect,dataintellect.com,United Kingdom,,software_house,https://github.com/DataIntellectTech
+Flax & Teal Limited,flaxandteal.co.uk,United Kingdom,,software_house,https://github.com/flaxandteal
+Farset Labs,farsetlabs.org.uk,United Kingdom,,software_house,https://github.com/FarsetLabs
+Gradient Edge,gradientedge.com,United Kingdom,,software_house,https://github.com/gradientedge
+Workgrid,workgrid.com,United Kingdom,,software_house,https://github.com/Workgrid
+Dawson Andrews,dawsonandrews.com,United Kingdom,,software_house,https://github.com/Dawson-Andrews
+Aureon Zorza Technologies (R&A Consulting),aureonzorzatechnologies.pl,United Kingdom,,software_house,https://github.com/RA-CONSULTING
+Causeway Digital Ltd,causewaydigital.io,United Kingdom,,software_house,https://github.com/CausewayDigital
+iManage LLC,imanage.com,United Kingdom,,software_house,https://github.com/imanagedev
+Thought Collective,thoughtcollective.com,United Kingdom,,software_house,https://github.com/thoughtco
+HackTheHub,hackthehub.com,United Kingdom,,software_house,https://github.com/hack-the-hub
+Deep Labs,deep-labs.com,United Kingdom,,software_house,https://github.com/Deep-Labs
+Health Economics Data Dive,n8thangreen.wixsite.com,United Kingdom,,software_house,https://github.com/HealthEconomicsDataDive
+Myth,myth.digital,United Kingdom,,software_house,https://github.com/myth-digital
+Python Belfast,pybelfast.org,United Kingdom,,software_house,https://github.com/pybelfast
+Synergy Learning,synergy-learning.com,United Kingdom,,software_house,https://github.com/synergylearning
+CattleEye,cattleeye.com,United Kingdom,,software_house,https://github.com/CattleEye
+NaviNet-OSS,navinet.net,United Kingdom,,software_house,https://github.com/NaviNet-OSS
+PropertyPal.com,propertypal.com,United Kingdom,,software_house,https://github.com/propertypal
+INCISIV,incisiv.tech,United Kingdom,,software_house,https://github.com/INCISIV
+GCD Technologies,gcdtech.com,United Kingdom,,software_house,https://github.com/GCDTech
+Allsop,allsop.software,United Kingdom,,software_house,https://github.com/AllsopSoftware
+Rumble Labs,rumblelabs.com,United Kingdom,,software_house,https://github.com/rumblelabs
+Adoreboard,adoreboard.com,United Kingdom,,software_house,https://github.com/adoreboard
+NIWebDesigns,niwebdesigns.co.uk,United Kingdom,,software_house,https://github.com/NIWebDesigns
+Liopa,liopa.co.uk,United Kingdom,,software_house,https://github.com/Liopa
+Nigma,nigma.co.uk,United Kingdom,,software_house,https://github.com/Nigmaio
+VML Technology,vmltechnology.com,United Kingdom,,software_house,https://github.com/securebroadcast
+Members Portal,membersportal.co,United Kingdom,,software_house,https://github.com/Members-Portal
+Mammoth,mammoth.tv,United Kingdom,,software_house,https://github.com/MammothDigital
+Ecliptic Labs,eclipticlabs.com,United Kingdom,,software_house,https://github.com/eclipticlabs
+GoReport,goreport.net,United Kingdom,,software_house,https://github.com/GoReport
+Belfast Gophers,belfastgophers.com,United Kingdom,,software_house,https://github.com/BelfastGophers
+Ambertail Games,ambertailgames.com,United Kingdom,,software_house,https://github.com/Ambertail-Games
+Genysys Engine Ltd,genysysengine.tech,United Kingdom,,software_house,https://github.com/DigitalRocketMarketingGenysys
+Northern Ireland Assembly,niassembly.gov.uk,United Kingdom,,software_house,https://github.com/NIAssembly
+CodeArcadia Ltd,codearcadia.com,United Kingdom,,software_house,https://github.com/CodeArcadia
+Tosbourn Ltd,tosbourn.com,United Kingdom,,software_house,https://github.com/tosbourn-ltd
+SerafimLtd,serafimltd.com,United Kingdom,,software_house,https://github.com/SerafimLtd
+Winter Wind Software,winterwindsoftware.com,United Kingdom,,software_house,https://github.com/WinterWindSoftware
+AirPOS Ltd.,airpointofsale.com,United Kingdom,,software_house,https://github.com/AirPOS
+Physio Effect JB Ltd,fizjoterapia.uk,United Kingdom,,software_house,https://github.com/fizjoterapia
+Repstor Ltd,repstor.com,United Kingdom,,software_house,https://github.com/Repstor
+Gaius & Team,skillfulgorilla.com,United Kingdom,,software_house,https://github.com/skillfulgorilla
+ProfileTree.com,profiletree.com,United Kingdom,,software_house,https://github.com/ProfileTreeLLP
+Project Zebra,projectzebra.com,United Kingdom,,software_house,https://github.com/projectzebra
+Atto Partners,attopartners.com,United Kingdom,,software_house,https://github.com/attopartners
+belfastjs,belfastjs.org,United Kingdom,,software_house,https://github.com/belfastjs
+Mantle Hosting Limited,mantlehosting.co.uk,United Kingdom,,software_house,https://github.com/pensionshostingcompany
+Lowdown,getlowdown.com,United Kingdom,,software_house,https://github.com/ahoyy
+NICVA,nicva.org,United Kingdom,,software_house,https://github.com/NICVA
+Consoletation,consoletation.live,United Kingdom,,software_house,https://github.com/Consoletation
+Xenith.ltd,xenith.ltd,United Kingdom,,software_house,https://github.com/Xenith-ltd
+Payhere,payhere.co,United Kingdom,,software_house,https://github.com/payherepayments
+Zesty,simplyzesty.com,United Kingdom,,software_house,https://github.com/simplyzesty
+Ryan McVittie Development,ryanmcvittie.info,United Kingdom,,software_house,https://github.com/RyanMcVittieDevelopment
+Three Software Ltd,threesoftware.com,United Kingdom,,software_house,https://github.com/ThreeSoftware
+Advanced Analytics Labs,advancedanalytics.io,United Kingdom,,software_house,https://github.com/advancedanalyticslabs
+Blue Duck,blueduck.uk,United Kingdom,,software_house,https://github.com/blueduckuk
+Depot HQ,depothq.com,United Kingdom,,software_house,https://github.com/DepotHQ
+Yellow Design,yellowdesign.tv,United Kingdom,,software_house,https://github.com/Yellow-Design
+Muxer,muxer.co.uk,United Kingdom,,software_house,https://github.com/muxer-dev
+WASP Solutions Limied,wapsolutions.mobi,United Kingdom,,software_house,https://github.com/WASP-Solutions
+Oaksend,oaksend.co,United Kingdom,,software_house,https://github.com/oaksend
+Q-Con,q-con.org.uk,United Kingdom,,software_house,https://github.com/Q-Con
+Banjax Ltd,banjax.com,United Kingdom,,software_house,https://github.com/Banjax
+pain-ni,pain-ni.info,United Kingdom,,software_house,https://github.com/pain-ni
+Genba IT Limited,genba.it,United Kingdom,,software_house,https://github.com/GenbaIT
+Yomo,getyomo.com,United Kingdom,,software_house,https://github.com/PiggyPot
+Oroson,oroson.co,United Kingdom,,software_house,https://github.com/oroson
+Gratsi,gratsi.io,United Kingdom,,software_house,https://github.com/Gratsi
+Altivox,altivox.co.uk,United Kingdom,,software_house,https://github.com/Altivox
+Signaturize,signaturize.com,United Kingdom,,software_house,https://github.com/Signaturize
+Pocket Box,pocketbox.co,United Kingdom,,software_house,https://github.com/Pocket-Box-Ltd
+Guardian24,guardian24.co.uk,United Kingdom,,software_house,https://github.com/Guardian24
+Oasis Design Studio,oasisdesign.co.uk,United Kingdom,,software_house,https://github.com/OasisDesignStudioBelfast
+Simple Power,simplepower.co,United Kingdom,,software_house,https://github.com/SimplePower
+Intelabs Analytics,intelabsanalytics.com,United Kingdom,,software_house,https://github.com/intelabs-analytics
+Azert Software,azert.co.uk,United Kingdom,,software_house,https://github.com/Azert-Software
+Voxbit,voxbit.net,United Kingdom,,software_house,https://github.com/Voxbit
+Newcastle University School of Computing,ncl.ac.uk,United Kingdom,,software_house,https://github.com/newcastleuniversity-computing
+Sage,sage.com,United Kingdom,,software_house,https://github.com/Sage
+Core Electronics,core-electronics.com.au,United Kingdom,,software_house,https://github.com/CoreElectronics
+NHS Business Services Authority,nhsbsa.nhs.uk,United Kingdom,,software_house,https://github.com/nhsbsa
+NUbots,nubots.net,United Kingdom,,software_house,https://github.com/NUbots
+Numbas,numbas.org.uk,United Kingdom,,software_house,https://github.com/numbas
+IOTech,iotechsys.com,United Kingdom,,software_house,https://github.com/IOTechSystems
+iamproperty,iamproperty.com,United Kingdom,,software_house,https://github.com/iamproperty
+Open Lab at Newcastle University,openlab.ncl.ac.uk,United Kingdom,,software_house,https://github.com/digitalinteraction
+Newcastle University Bioinformatics Support Unit,bsu.ncl.ac.uk,United Kingdom,,software_house,https://github.com/Bioinformatics-Support-Unit
+Institute of Coding,ioc.northumbria.ac.uk,United Kingdom,,software_house,https://github.com/Institute-of-Coding-Northumbria
+SoPost,sopost.com,United Kingdom,,software_house,https://github.com/SoPost
+EvaluAgent,evaluagent.com,United Kingdom,,software_house,https://github.com/EvaluAgent
+Zynk Software Limited,zynk.com,United Kingdom,,software_house,https://github.com/zynksoftware
+Urban Observatory,urbanobservatory.ac.uk,United Kingdom,,software_house,https://github.com/urbanobservatory
+Integrative bioinformatics @ NCL,ico2s.org,United Kingdom,,software_house,https://github.com/intbio-ncl
+Compassion,compassion.com.au,United Kingdom,,software_house,https://github.com/Compassion
+G Games,g.games,United Kingdom,,software_house,https://github.com/gluckgames
+Nebula Labs,nebulalabs.co.uk,United Kingdom,,software_house,https://github.com/NebulaLabs
+Workcraft,workcraft.org,United Kingdom,,software_house,https://github.com/workcraft
+Intelligent Sensing,intellsensing.com,United Kingdom,,software_house,https://github.com/intellsensing
+Newism,newism.com.au,United Kingdom,,software_house,https://github.com/newism
+Pebble,mypebble.co.uk,United Kingdom,,software_house,https://github.com/mypebble
+Partnerize,partnerize.com,United Kingdom,,software_house,https://github.com/PerformanceHorizonGroup
+AVSP Ltd,avsp.co.uk,United Kingdom,,software_house,https://github.com/avspltd
+Coassemble,coassemble.com,United Kingdom,,software_house,https://github.com/coassemble
+Maker Space,makerspace.org.uk,United Kingdom,,software_house,https://github.com/MakerSpaceNewcastle
+Bottlepay,bottlepay.com,United Kingdom,,software_house,https://github.com/bottlepay
+Enigma,enigma.net.au,United Kingdom,,software_house,https://github.com/enigmadigital
+Krellian,krellian.com,United Kingdom,,software_house,https://github.com/krellian
+Semphos,semphos.com,United Kingdom,,software_house,https://github.com/semphos
+Newcastle Living Lab,livinglab.org.uk,United Kingdom,,software_house,https://github.com/newcastle-living-lab
+Softechinfra Limited,softechinfra.com,United Kingdom,,software_house,https://github.com/softechinfra
+Ctrl Hub,ctrl-hub.com,United Kingdom,,software_house,https://github.com/ctrl-hub
+New Era Technology Australia - NN,neweratech.com,United Kingdom,,software_house,https://github.com/neweratech-au-nn
+Frontend NE,frontendne.co.uk,United Kingdom,,software_house,https://github.com/frontendne
+CustomerSure,customersure.com,United Kingdom,,software_house,https://github.com/customersure
+Komodo Digital,komododigital.co.uk,United Kingdom,,software_house,https://github.com/KomodoHQ
+Zaltek Digital,zaltek.co.uk,United Kingdom,,software_house,https://github.com/zaltek-digital
+Mudbath Digital,mudbath.com.au,United Kingdom,,software_house,https://github.com/mudbath
+NE6,ne6.studio,United Kingdom,,software_house,https://github.com/NE6
+Newcastle University Frontier in Engineering Biology,nufeb.readthedocs.io,United Kingdom,,software_house,https://github.com/nufeb
+thingco,thingco.com,United Kingdom,,software_house,https://github.com/thingco
+The CocoaBots,thecocoabots.com,United Kingdom,,software_house,https://github.com/thecocoabots
+MBL Solutions Ltd.,mblsolutions.co.uk,United Kingdom,,software_house,https://github.com/mblsolutions
+Python North East,pythonnortheast.com,United Kingdom,,software_house,https://github.com/pythonnortheast
+Newcastle Cognition Lab,newcastlecl.org,United Kingdom,,software_house,https://github.com/NewcastleCL
+Happiest,happie.st,United Kingdom,,software_house,https://github.com/happiest
+VisBOL,visbol.org,United Kingdom,,software_house,https://github.com/VisBOL
+Opia Limited,opia-sp.com,United Kingdom,,software_house,https://github.com/SummitDigital
+Humble Robot,humblerobot.com,United Kingdom,,software_house,https://github.com/humblerobot
+Zenith Systems,zenith.systems,United Kingdom,,software_house,https://github.com/Zenith-Systems
+Reveela,reveela.com,United Kingdom,,software_house,https://github.com/Reveela
+obliquul,obliquul.com,United Kingdom,,software_house,https://github.com/obliquul
+band-x Media,band-x.media,United Kingdom,,software_house,https://github.com/band-x-media
+JSNE,jsne.co.uk,United Kingdom,,software_house,https://github.com/jsne
+One Utility Bill,oneutilitybill.co,United Kingdom,,software_house,https://github.com/OneUtilityBill
+Precept (UK) Ltd,precept.co.uk,United Kingdom,,software_house,https://github.com/precept
+Royston Limited,royston.co.uk,United Kingdom,,software_house,https://github.com/RoystonLimited
+DroneLab,dronelab.io,United Kingdom,,software_house,https://github.com/DroneIndustries
+Erudus,erudus.com,United Kingdom,,software_house,https://github.com/Erudus
+Your Fight Site,yourfightsite.com,United Kingdom,,software_house,https://github.com/yourfightsite
+nuson,paulvickers.github.io,United Kingdom,,software_house,https://github.com/nuson
+Think Active Labs,thinkactivelabs.co.uk,United Kingdom,,software_house,https://github.com/think-active-labs
+BusinessCraft,businesscraft.com.au,United Kingdom,,software_house,https://github.com/bsncraft
+BubblePix Ltd,get.bubblepix.com,United Kingdom,,software_house,https://github.com/BubblePix
+Communicator,communicatorcorp.com,United Kingdom,,software_house,https://github.com/communicator
+Circle Paths,games.circlepaths.com,United Kingdom,,software_house,https://github.com/circlepaths
+The Blue Cabrio,thebluecabrio.com,United Kingdom,,software_house,https://github.com/thebluecabrio
+JUMP,wesayhowhigh.com,United Kingdom,,software_house,https://github.com/wesayhowhigh
+Digital Cultures,digitalcultures.ncl.ac.uk,United Kingdom,,software_house,https://github.com/Digital-Cultures
+Cool Studio,cool.studio,United Kingdom,,software_house,https://github.com/cool-studio
+Piranhr,piranhr.com,United Kingdom,,software_house,https://github.com/piranhr
+Haystack,haystackapp.io,United Kingdom,,software_house,https://github.com/haystackapp
+Meditrend Pty Ltd,meditrendanz.com,United Kingdom,,software_house,https://github.com/Meditrend
+Parachute Ventures,wearepilot.co.uk,United Kingdom,,software_house,https://github.com/parachuteventures
+FriendlyDev,friendlydev.com,United Kingdom,,software_house,https://github.com/FriendlyDev
+Faceifi,faceifi.com,United Kingdom,,software_house,https://github.com/Faceifi
+Digital Edge IT,digitaledgeit.com.au,United Kingdom,,software_house,https://github.com/digitaledgeit
+i-Spy Digital,i-spydigital.com,United Kingdom,,software_house,https://github.com/i-Spy-Digital
+Pimoroni Ltd,pimoroni.com,United Kingdom,,software_house,https://github.com/pimoroni
+GateNLP,gate.ac.uk,United Kingdom,,software_house,https://github.com/GateNLP
+RSE Sheffield,rse.shef.ac.uk,United Kingdom,,software_house,https://github.com/RSE-Sheffield
+Project Sunride,sunride.space,United Kingdom,,software_house,https://github.com/TeamSunride
+Sheffield Bioinformatics Core,sbc.shef.ac.uk,United Kingdom,,software_house,https://github.com/sheffield-bioinformatics-core
+32blit,32blit.com,United Kingdom,,software_house,https://github.com/32blit
+University of Sheffield - Natural Language Processing,sheffield.ac.uk,United Kingdom,,software_house,https://github.com/sheffieldnlp
+INSIGNEO,insigneo.org,United Kingdom,,software_house,https://github.com/INSIGNEO
+Sheffield Hackspace,sheffieldhackspace.org.uk,United Kingdom,,software_house,https://github.com/sheffieldhackspace
+FinLegal.io,finlegal.io,United Kingdom,,software_house,https://github.com/FinLegal
+Sheffield Ethical Student Hackers,shefesh.com,United Kingdom,,software_house,https://github.com/ShefESH
+Bresmed Health Solutions,bresmed.com,United Kingdom,,software_house,https://github.com/BresMed
+Dynamics Research Group,drg.ac.uk,United Kingdom,,software_house,https://github.com/dynamics-research-group
+Airship,airship.co.uk,United Kingdom,,software_house,https://github.com/airshipteam
+sheffgeeks,sheffgeeks.github.io,United Kingdom,,software_house,https://github.com/sheffgeeks
+MOPO,mopo.co,United Kingdom,,software_house,https://github.com/mobile-power
+Webarchitects Co-operative,webarch.coop,United Kingdom,,software_house,https://github.com/webarch-coop
+Knowledge Integration Ltd,k-int.com,United Kingdom,,software_house,https://github.com/k-int
+The Curve,thecurve.io,United Kingdom,,software_house,https://github.com/the-curve-consulting
+UTC Sheffield,utcsheffield.org.uk,United Kingdom,,software_house,https://github.com/UTCSheffield
+Sheffield Solar,solar.sheffield.ac.uk,United Kingdom,,software_house,https://github.com/SheffieldSolar
+FiveNinjas,fiveninjas.com,United Kingdom,,software_house,https://github.com/FiveNinjas
+3Squared,3squared.com,United Kingdom,,software_house,https://github.com/3Squared
+Rivelin,rivelinrobotics.com,United Kingdom,,software_house,https://github.com/rivelinrobotics
+Boneloaf,boneloaf.co,United Kingdom,,software_house,https://github.com/boneloaf
+Advanced Manufacturing Research Centre,amrc.co.uk,United Kingdom,,software_house,https://github.com/TheAMRC
+Sheffield University Gaming Society,slugsoc.co.uk,United Kingdom,,software_house,https://github.com/SLUGSoc
+Sheffield Eco Motorsports,sheffielde.com,United Kingdom,,software_house,https://github.com/SheffieldEcoMotorsports
+Open Inteligence,openintelligence.uk,United Kingdom,,software_house,https://github.com/OpenIntelligence
+PCL,pclairtechnology.com,United Kingdom,,software_house,https://github.com/Pneumatic-Components-Ltd
+Dialogue Communications,dialogue.net,United Kingdom,,software_house,https://github.com/DialogueCommunications
+Sheffield Machine Learning Research Network,sheffieldmlnet.github.io,United Kingdom,,software_house,https://github.com/SheffieldMLNet
+Netcopy Ltd.,netcopy.co.uk,United Kingdom,,software_house,https://github.com/netcopy
+Floor9design Ltd,floor9design.com,United Kingdom,,software_house,https://github.com/floor9design-ltd
+Sent Into Space,sentintospace.com,United Kingdom,,software_house,https://github.com/Sent-Into-Space
+DX,shu.ac.uk,United Kingdom,,software_house,https://github.com/dx-shu
+The Tech Dept,thetechdept.com,United Kingdom,,software_house,https://github.com/thetechdept
+ShRUG - Sheffield Ruby User Group,shrug.org,United Kingdom,,software_house,https://github.com/shruggers
+Terracoding,terracoding.com,United Kingdom,,software_house,https://github.com/Terracoding
+Yoomee,yoomee.com,United Kingdom,,software_house,https://github.com/Yoomee
+porno cz,uel,United Kingdom,,software_house,https://github.com/porno-cz
+EduMake,edumake.org,United Kingdom,,software_house,https://github.com/EduMake
+G2G3 Digital,g2g3.digital,United Kingdom,,software_house,https://github.com/G2G3Digital
+Llama Digital,llamadigital.co.uk,United Kingdom,,software_house,https://github.com/llamadigital
+The GIST Foundation,thegisthub.net,United Kingdom,,software_house,https://github.com/gistfoundation
+epiGenesys,epigenesys.org.uk,United Kingdom,,software_house,https://github.com/epigenesys
+Circuitbeard,circuitbeard.co.uk,United Kingdom,,software_house,https://github.com/circuitbeard
+Outfield Digital,outfield.digital,United Kingdom,,software_house,https://github.com/outfielddigital
+The DiODe Project,diode.group.shef.ac.uk,United Kingdom,,software_house,https://github.com/DiODeProject
+ZOO Software Engineering Team,zoodigital.com,United Kingdom,,software_house,https://github.com/zoo-digital
+tipee.,tipee.webflow.io,United Kingdom,,software_house,https://github.com/tipee-io
+Right Hook Studio,righthookstudio.co.uk,United Kingdom,,software_house,https://github.com/righthookstudio
+VPH-Share,vph-share.eu,United Kingdom,,software_house,https://github.com/VPH-Share
+MDRCloud,mdrcloud.com,United Kingdom,,software_house,https://github.com/MDRCloud
+Diva Creative,divacreative.com,United Kingdom,,software_house,https://github.com/diva-dev
+etiCloud,everythingthatis.cloud,United Kingdom,,software_house,https://github.com/etiCloud
+Peek & Poke,peekandpoke.com,United Kingdom,,software_house,https://github.com/coopermatic
+OCF Limited,ocf.co.uk,United Kingdom,,software_house,https://github.com/ocflimited
+Preventx,preventx.com,United Kingdom,,software_house,https://github.com/Preventx
+dustcollective,du.st,United Kingdom,,software_house,https://github.com/dustcollective
+Public Health Economics and Decision Science - ScHARR,pheds.group.shef.ac.uk,United Kingdom,,software_house,https://github.com/ScHARR-PHEDS
+Merrychef,merrychef.com,United Kingdom,,software_house,https://github.com/Merrychef
+Forge,forgetoday.com,United Kingdom,,software_house,https://github.com/forgemedia
+Captivate.fm,captivate.fm,United Kingdom,,software_house,https://github.com/CaptivateAudio
+Signal Processing Research Group,sig-proc.github.io,United Kingdom,,software_house,https://github.com/sig-proc
+Delicious Media,deliciousmedia.co.uk,United Kingdom,,software_house,https://github.com/DeliciousMedia
+Access Space,access-space.org,United Kingdom,,software_house,https://github.com/AccessSpace
+Simplicity IT Services ,simplicity-itservices.com,United Kingdom,,software_house,https://github.com/Simplicity-ITServices
+Bunnyfoot,bunnyfoot.com,United Kingdom,,software_house,https://github.com/Bunnyfoot
+VIntel Ltd,vintel.co.uk,United Kingdom,,software_house,https://github.com/VIntel-Ltd
+The Better With Data Society (Open Data Sheffield),betterwithdata.co,United Kingdom,,software_house,https://github.com/BetterWithDataSociety
+Direct Cars,directcars.co.uk,United Kingdom,,software_house,https://github.com/directcars
+High Tech Click,hightechclick.com,United Kingdom,,software_house,https://github.com/hightechclick
+Linular,linular.co,United Kingdom,,software_house,https://github.com/Linular
+Bison Parts,bisonparts.co.uk,United Kingdom,,software_house,https://github.com/bisonparts
+Technative live,technative.live,United Kingdom,,software_house,https://github.com/TechnativeLive
+Rittman Analytics,rittmananalytics.com,United Kingdom,,software_house,https://github.com/rittmananalytics
+FRC Team 2052 - KnightKrawler,team2052.com,United Kingdom,,software_house,https://github.com/frc2052
+The MoTaverse,ministryoftesting.com,United Kingdom,,software_house,https://github.com/ministryoftesting
+DabApps,dabapps.com,United Kingdom,,software_house,https://github.com/dabapps
+Ixxy VR,ixxy.co.uk,United Kingdom,,software_house,https://github.com/IxxyXR
+Studio Gobo,studiogobo.com,United Kingdom,,software_house,https://github.com/StudioGobo
+Sussex Neuroscience,sussex-neuroscience.github.io,United Kingdom,,software_house,https://github.com/Sussex-Neuroscience
+Predictive Analytics Lab,wearepal.ai,United Kingdom,,software_house,https://github.com/wearepal
+Mindtools Kineo,kineo.com,United Kingdom,,software_house,https://github.com/cgkineo
+Baden Lab,badenlab.org,United Kingdom,,software_house,https://github.com/BadenLab
+ribot,ribot.co.uk,United Kingdom,,software_house,https://github.com/ribot
+Electric Square,electricsquare.com,United Kingdom,,software_house,https://github.com/electricsquare
+Realmac Software,realmacsoftware.com,United Kingdom,,software_house,https://github.com/realmacsoftware
+TPR,thepensionsregulator.gov.uk,United Kingdom,,software_house,https://github.com/thepensionsregulator
+Left Logic,leftlogic.com,United Kingdom,,software_house,https://github.com/leftlogic
+Pixelhop,pixelhop.io,United Kingdom,,software_house,https://github.com/pixelhop
+GENE Commerce,gene.co.uk,United Kingdom,,software_house,https://github.com/genecommerce
+Rittman Mead,rittmanmead.com,United Kingdom,,software_house,https://github.com/RittmanMead
+University of Sussex - ITS,sussex.ac.uk,United Kingdom,,software_house,https://github.com/universityofsussex-its
+Clearleft,clearleft.com,United Kingdom,,software_house,https://github.com/clearleft
+Experimental Music Technologies Lab,emutelab.org,United Kingdom,,software_house,https://github.com/emutelab
+Humara,humara.com,United Kingdom,,software_house,https://github.com/15gifts
+Liquid Light,liquidlight.co.uk,United Kingdom,,software_house,https://github.com/liquidlight
+NixonMcInnes,nixonmcinnes.co.uk,United Kingdom,,software_house,https://github.com/nixmc
+Datacove,datacove.co.uk,United Kingdom,,software_house,https://github.com/Datacove1
+15below.com,15below.com,United Kingdom,,software_house,https://github.com/15below
+Gamer Network Ltd.,gamer.network,United Kingdom,,software_house,https://github.com/gamernetwork
+Brighton & Hove City Council,brighton-hove.gov.uk,United Kingdom,,software_house,https://github.com/brighton-hove-gov-uk
+Quill,quill.co.uk,United Kingdom,,software_house,https://github.com/quillpinpoint
+Dharmafly,dharmafly.com,United Kingdom,,software_house,https://github.com/dharmafly
+University of Brighton,brighton.ac.uk,United Kingdom,,software_house,https://github.com/university-of-brighton
+InCrowd,incrowdsports.com,United Kingdom,,software_house,https://github.com/InCrowdSports
+Brightec,brightec.co.uk,United Kingdom,,software_house,https://github.com/brightec
+Wollzelle,wollzelle.com,United Kingdom,,software_house,https://github.com/wollzelle
+Paper Creatures Ltd,papercreatures.com,United Kingdom,,software_house,https://github.com/papercreatures
+MAJOR Digital,majordigital.com,United Kingdom,,software_house,https://github.com/MajorDigital
+CoderDojo Brighton,coderdojobrighton.co.uk,United Kingdom,,software_house,https://github.com/CoderDojoBrighton
+Semantico,labs.semantico.com,United Kingdom,,software_house,https://github.com/semantico
+Good Scary Ltd,goodscary.com,United Kingdom,,software_house,https://github.com/goodscary
+IRIS Connect Ltd,irisconnect.com,United Kingdom,,software_house,https://github.com/iconnect
+FUTRLI Platform,futrli.com,United Kingdom,,software_house,https://github.com/FUTRLI
+Build Brighton Makerspace,buildbrighton.com,United Kingdom,,software_house,https://github.com/buildbrighton
+Brightrock Games,brightrockgames.com,United Kingdom,,software_house,https://github.com/BrightrockGames
+Experience Education,experienceeducation.com,United Kingdom,,software_house,https://github.com/ExperienceEducation
+Agile App Co.,agileapp.co,United Kingdom,,software_house,https://github.com/Agile-App-Co
+SomewhereGreat,somewheregreat.co.uk,United Kingdom,,software_house,https://github.com/somewheregreat
+Async,asyncjs.com,United Kingdom,,software_house,https://github.com/asyncjs
+Unwrong,unwrong.com,United Kingdom,,software_house,https://github.com/unwrong
+RocketMill,rocketmill.co.uk,United Kingdom,,software_house,https://github.com/RocketMillLtd
+UnCommon Farms,uncommonfarms.com,United Kingdom,,software_house,https://github.com/UnCommon-Farms
+Bozboz,bozboz.co.uk,United Kingdom,,software_house,https://github.com/bozboz
+Bounce,bouncetechnologies.com,United Kingdom,,software_house,https://github.com/bouncetechnologies
+Lab for the Recently Possible,l4rp.com,United Kingdom,,software_house,https://github.com/l4rp
+Gems Robotics,gemsrobotics.com,United Kingdom,,software_house,https://github.com/frc4362
+JFDI Consulting,jfdi.info,United Kingdom,,software_house,https://github.com/JFDI-Consulting
+Version One,versionone.dev,United Kingdom,,software_house,https://github.com/VersionOneDev
+3Dify,3dify.co.uk,United Kingdom,,software_house,https://github.com/3dify
+Not Just PCs,notjustpcs.co.uk,United Kingdom,,software_house,https://github.com/NotJustPCs
+Claromentis,claromentis.com,United Kingdom,,software_house,https://github.com/Claromentis
+Drewberry Insurance,drewberryinsurance.co.uk,United Kingdom,,software_house,https://github.com/DrewberryLtd
+"BossAlien, a NaturalMotion Studio",bossalien.com,United Kingdom,,software_house,https://github.com/bossalien
+The Student Room Group,tsrmatters.com,United Kingdom,,software_house,https://github.com/thestudentroom
+Thomas Charles Dale,dtaleddesigns.co.uk,United Kingdom,,software_house,https://github.com/dtaleddesigns
+FACT/// Network,fact.network,United Kingdom,,software_house,https://github.com/FACTNetwork
+Smartmessages.net email marketing,info.smartmessages.net,United Kingdom,,software_house,https://github.com/Smartmessages
+Moorecoin,mooreco.in,United Kingdom,,software_house,https://github.com/moorecoin-bhs
+Ocasta,ocasta.com,United Kingdom,,software_house,https://github.com/ocastastudios
+davwheat's college work,davwheat.dev,United Kingdom,,software_house,https://github.com/davwheat-bhasvic
+Relentless Software,relentless.co.uk,United Kingdom,,software_house,https://github.com/relentlesssoftware
+Filmstro Ltd.,filmstro.com,United Kingdom,,software_house,https://github.com/filmstro
+Sussex Students' Union,sussexstudent.com,United Kingdom,,software_house,https://github.com/sussexstudent
+CoverageBook,coveragebook.com,United Kingdom,,software_house,https://github.com/coveragebook
+Ignite XDS,ignitexds.com,United Kingdom,,software_house,https://github.com/ignite-xds
+Higher Labs,higherlabs.io,United Kingdom,,software_house,https://github.com/Higher-labs
+HiddenField,hiddenfield.com,United Kingdom,,software_house,https://github.com/HiddenField
+DataJavelin,datajavelin.com,United Kingdom,,software_house,https://github.com/DataJavelin
+Sussex Community NHS Foundation Trust,sussexcommunity.nhs.uk,United Kingdom,,software_house,https://github.com/nhs-scft
+Cartographer,cartographer.io,United Kingdom,,software_house,https://github.com/cartographerio
+Codingcraft,codingcraft.co.uk,United Kingdom,,software_house,https://github.com/codingcraft
+Boxandarrow,boxandarrow.com,United Kingdom,,software_house,https://github.com/boxandarrow
+Learnable.ai,learnable.ai,United Kingdom,,software_house,https://github.com/learnable-ai
+Ansr.io,ansr.io,United Kingdom,,software_house,https://github.com/Ansr-io
+3rd Eye Vision,3ev.com,United Kingdom,,software_house,https://github.com/3ev
+homeflow,homeflow.co.uk,United Kingdom,,software_house,https://github.com/homeflow
+Bright,builtbybright.com,United Kingdom,,software_house,https://github.com/brightinteractive
+White Sky Web,whiteskyweb.com,United Kingdom,,software_house,https://github.com/whiteskyweb
+Matchbox Mobile,matchboxmobile.com,United Kingdom,,software_house,https://github.com/matchboxmobile
+Sapp,sapp-app.tk,United Kingdom,,software_house,https://github.com/Sapp-Project
+TrimaxSecure,trimaxsecure.com,United Kingdom,,software_house,https://github.com/trimaxsecure
+Near You Now Ltd,nearyounow.co,United Kingdom,,software_house,https://github.com/NearYouNow
+Houston Support Desk,houstonsupportdesk.com,United Kingdom,,software_house,https://github.com/houstonsupport
+Glush,glush.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/glush/
+Directive,directiveconsulting.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/directive/
+The Charles,thecharlesnyc.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/the-charles/
+Social Chameleon,socialchameleon.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/social-chameleon/
+Chilliapple,chilliapple.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/chilliapple/
+Team 4,team4.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/team-4/
+Republic Marketing,republicmarketing.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/republic-marketing/
+DCP Web Designers,dcpweb.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/dcp-web-designers/
+Incisive Edge,hubs.li,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/incisive-edge/
+Kitty,wearekitty.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/kitty/
+Xplore Digital,xploremarketing.eu,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/xplore-digital/
+chillicommerce,chillicommerce.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/chillicommerce/
+Heavyweight Digital,heavyweightdigital.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/heavyweight-digital/
+Rozee Digital,rozeedigital.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/rozee-digital/
+CreativeWeb,cbwebsitedesign.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/creativeweb/
+Make Agency,makeagency.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/make-agency/
+Fixate,fixate.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/fixate/
+Gosling Creative,goslingcreative.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/gosling-creative/
+ROAST,weareroast.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/roast/
+Disturb Digital,disturbdigital.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/disturb-digital/
+Damteq,damteq.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/damteq/
+Rudo,rudo.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/rudo/
+Influence Digital,influence.digital,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/influence-digital/
+M3.Agency,m3.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/m3-agency/
+Re:signal,resignal.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/resignal/
+tmp,tmpb2b.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/tmp/
+Contra Agency,contra.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/contra-agency/
+serendipity2,serendipity2.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/serendipity2/
+wonderwork,wonderwork.digital,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/wonderwork/
+HeadChannel,headchannel.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/headchannel/
+Submerge,submerge.digital,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/submerge/
+That Product Studio,thatproductstudio.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/that-product-studio/
+Cubaka,cubaka.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/cubaka/
+ConsultMyApp,consultmyapp.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/consultmyapp/
+OnBrand,onbrand.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/onbrand/
+Dialogue Content Marketing,dialogue.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/dialogue-content-marketing/
+Lambda Films London,lambdafilms.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/lambda-films-london/
+Skywire,skywire.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/skywire/
+Drool Design Studio,drooldesignstudio.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/drool-design-studio/
+Adapt Digital,adapt.digital,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/adapt-digital/
+Lightflows,lightflows.co.uk,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/lightflows/
+Figment Agency,figmentagency.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/figment-agency/
+Boulder Group,wearebouldergroup.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/boulder-group/
+Articulate Marketing,articulatemarketing.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/articulate-marketing/
+Effra Digital,effra.agency,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/effra-digital/
+Passionate,passionates.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/passionate/
+Crucible,crucible.io,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/crucible/
+UX Connections,uxconnections.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/ux-connections/
+Spinach Branding,spinachbranding.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/spinach-branding/
+Zephyr Digital Agency,zephyr.ai,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/zephyr/
+The House London,thehouselondon.com,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/the-house-london/
+Crowdform,crowdform.studio,United Kingdom,London,agency,https://digitalagencynetwork.com/agency/crowdform/
+Open Partners,open.partners,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/open-partners/
+Refinery Group,refinerygroup.co.uk,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/refinery-group/
+Surefire Media,surefiremedia.co.uk,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/surefire-media/
+Design Cloud,designcloud.app,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/design-cloud/
+FireCask,firecask.com,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/firecask/
+SocialChain,socialchain.com,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/socialchain/
+Tempt Marketing,temptmarketing.co.uk,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/tempt-marketing/
+Candidsky,candidsky.com,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/candidsky/
+Bearded Fellows,beardedfellows.co.uk,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/bearded-fellows/
+Soap Media,soapmedia.co.uk,United Kingdom,Manchester,agency,https://digitalagencynetwork.com/agency/soap-media/
+Distribute Digital,distributedigital.co.uk,United Kingdom,Birmingham,agency,https://digitalagencynetwork.com/agency/distribute-digital/
+JudeLuxe,judeluxe.com,United Kingdom,Birmingham,agency,https://digitalagencynetwork.com/agency/judeluxe/
+Creative Ideaz,creativeideaz.co.uk,United Kingdom,Birmingham,agency,https://digitalagencynetwork.com/agency/creative-ideaz/
+Fireworx,fwx.co.uk,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/fireworx/
+Orbital,orbital.co.uk,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/orbital/
+Created by Arc,createdbyarc.com,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/created-by-arc/
+Sweet Gen Media,sweetgenmedia.com,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/sweet-gen-media/
+Appius,appius.com,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/appius/
+ORB3D,orb3d.co.uk,United Kingdom,Bournemouth,agency,https://digitalagencynetwork.com/agency/orb3d/
+Net Natives,netnatives.com,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/net-natives/
+Bear Creative,bear-creative.co.uk,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/bear-creative/
+Pipeline Digital,pipelinedigital.co.uk,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/pipeline-digital/
+Brainiac Media,brainiacmedia.net,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/brainiac-media/
+Vixen Digital,vixendigital.com,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/vixen-digital/
+The Drop Digital,thedropdigital.com,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/the-drop-digital/
+Digital Republic,digital-republic.co.uk,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/digital-republic/
+Hive19,hive19.co.uk,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/hive19/
+Graphite,graphitedigital.com,United Kingdom,Brighton,agency,https://digitalagencynetwork.com/agency/graphite-digital/
+HUB,thisishub.com,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/hub/
+Pixelbuilders,pixelbuilders.com,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/pixelbuilders/
+Netzoll,netzoll.com,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/netzoll/
+Broadwise Solutions,broadwisesolutions.com,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/broadwise-solutions/
+Bee Social Marketing,beesocialmarketing.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/beesocialmarketing/
+Holler Marketing,hollermarketing.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/holler-marketing/
+Design Junkie,designjunkie.com,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/design-junkie/
+Loud Digital,louddigital.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/loud-digital/
+Motion 12,motion12.digital,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/motion-12/
+Dream Big Digital,dream-big-digital.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/dream-big-digital/
+Cefar,cefar.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/cefar/
+SOS Marketing,sosmarketing.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/sos-marketing/
+Discovery,digital-discovery.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/discovery/
+Fyber Agency,fyber.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/fyber-agency/
+The Marketing Optimist,marketingoptimist.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/the-marketing-optimist/
+Prohibition PR,prohibitionpr.co.uk,United Kingdom,Leeds,agency,https://digitalagencynetwork.com/agency/prohibition-pr/
+TAC Design,tac.studio,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/tac-design/
+Everything,everything-studio.co.uk,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/everything/
+Venture Stream,venturestream.co.uk,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/venture-stream/
+Harvey &amp; Hugo,harveyandhugo.com,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/harvey-hugo/
+cbsocial,cbsocial.co.uk,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/cbsocial/
+WISTL,wistlmarketing.com,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/wistl/
+Clickzilla,clickzilla.co.uk,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/clickzilla/
+Hedgehog,hedgehoglab.com,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/hedgehog/
+Lingua Communication Services,linguakey.co,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/lingua-communication-services/
+Aspire Digital Marketing,aspiredigitalmarketing.co.uk,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/aspire-digital-marketing/
+madison/miles media,madisonmilesmedia.com,United Kingdom,Newcastle,agency,https://digitalagencynetwork.com/agency/madison-miles-media/
+Codesky,codesky.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/codesky/
+Imaginaire,imaginaire.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/imaginaire/
+Credo,credoagency.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/credo/
+Growthack,growthack.io,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/growthack/
+We Are Marketable,wearemarketable.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/we-are-marketable/
+Kumo,kumodigital.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/kumo/
+Rusty Monkey,rustymonkey.com,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/rusty-monkey/
+HeyYou! Digital,heyyou.digital,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/heyyou-digital/
+Visibility Agency,visibility-agency.com,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/visibility-agency/
+atomicboost,atomicboost.co.uk,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/atomicboost/
+Repeat Digital,repeatdigital.com,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/repeat-digital/
+Simpkin Burley,simpkinburley.com,United Kingdom,Nottingham,agency,https://digitalagencynetwork.com/agency/simpkin-burley/
+Motion Marketing,motion-marketing.com,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/motion-marketing/
+Invanity,invanity.co.uk,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/invanity/
+RAW Pictures,rawpictures.co.uk,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/raw-pictures/
+h2o creative,h2o-creative.com,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/h2o-creative/
+Blue Snapper,bluesnapper.com,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/blue-snapper/
+YellowFin,yellowfin.studio,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/yellowfin/
+Common Ground,commonground.digital,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/common-ground/
+Beyond Your Brand,beyondyourbrand.co.uk,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/beyond-your-brand/
+Technique Web,techniqueweb.co.uk,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/technique-web/
+VUMO,vumo.co.uk,United Kingdom,Oxford,agency,https://digitalagencynetwork.com/agency/vumo/
+The SEO Works,seoworks.co.uk,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/the-seo-works/
+Objective Creative,objectivecreative.com,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/objective-creative/
+Beyond Agency,beyond.agency,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/beyond-agency/
+Avant Digital,avantdigital.co.uk,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/avant-digital/
+Castus Web Design,castus.co.uk,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/castus-web-design/
+Grey Matter,usegreymatter.com,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/grey-matter/
+SEO Leaders,seoleaders.co.uk,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/seo-leaders/
+Web Butler,webbutler.uk,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/web-butler/
+Red Route North,redrouteagency.com,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/red-route-north/
+Foster &amp; Scott,fosterandscott.com,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/foster-scott/
+Vivid Creative,vividcreative.com,United Kingdom,Sheffield,agency,https://digitalagencynetwork.com/agency/vivid-creative/

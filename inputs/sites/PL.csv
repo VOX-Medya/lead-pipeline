@@ -1,416 +1,375 @@
-name,website,country,type,source_url
-CERT Polska,cert.pl,Poland,software_house,https://github.com/CERT-Polska
-Coders Lab,coderslab.pl,Poland,software_house,https://github.com/CodersLab
-Appsilon,appsilon.com,Poland,software_house,https://github.com/Appsilon
-Blazity,blazity.com,Poland,software_house,https://github.com/Blazity
-SoftwareMill,softwaremill.com,Poland,software_house,https://github.com/softwaremill
-Doyensec,doyensec.com,Poland,software_house,https://github.com/doyensec
-Flyer Chat,flyer.chat,Poland,software_house,https://github.com/flyerhq
-Starburst,starburstdata.com,Poland,software_house,https://github.com/starburstdata
-Model Oriented,mi2.ai,Poland,software_house,https://github.com/ModelOriented
-Docplanner,docplanner.com,Poland,software_house,https://github.com/DocPlanner
-Somco Software,somcosoftware.com,Poland,software_house,https://github.com/somcosoftware
-Mudita,mudita.com,Poland,software_house,https://github.com/mudita
-KNSI Golem,golem.ii.pw.edu.pl,Poland,software_house,https://github.com/KNSI-Golem
-Electronics for High Energy and Quantum Physics research group,kasprowg.wixsite.com,Poland,software_house,https://github.com/elhep
-Sunscrapers,sunscrapers.com,Poland,software_house,https://github.com/sunscrapers
-ScrapingAnt,scrapingant.com,Poland,software_house,https://github.com/ScrapingAnt
-Pixle,pixle.pl,Poland,software_house,https://github.com/pixle
-biodatageeks,biodatageeks.org,Poland,software_house,https://github.com/biodatageeks
-codequest,codequest.com,Poland,software_house,https://github.com/codequest-eu
-10Clouds,10clouds.com,Poland,software_house,https://github.com/10clouds
-Enclave Games,enclavegames.com,Poland,software_house,https://github.com/EnclaveGames
-Laboratory of Structural Bioinformatics,lbs.biol.uw.edu.pl,Poland,software_house,https://github.com/labstructbioinf
-Charactr Inc.,gemelo.ai,Poland,software_house,https://github.com/charactr-platform
-us4us Ltd.,us4us.eu,Poland,software_house,https://github.com/us4useu
-NoMagic Sp. z o. o.,nomagic.ai,Poland,software_house,https://github.com/NoMagicAi
-PW-Sat2,pw-sat.pl,Poland,software_house,https://github.com/PW-Sat2
-National Information Processing Institute,opi.org.pl,Poland,software_house,https://github.com/OPI-PIB
-WarsawJS,warsawjs.com,Poland,software_house,https://github.com/warsawjs
-EL Passion,elpassion.com,Poland,software_house,https://github.com/elpassion
-Iterators,iteratorshq.com,Poland,software_house,https://github.com/theiterators
-Grupa Pracuj,pracuj.pl,Poland,software_house,https://github.com/GrupaPracuj
-Mobile Reality,themobilereality.com,Poland,software_house,https://github.com/MobileReality
-Addepto,addepto.com,Poland,software_house,https://github.com/Addepto
-Sakura IT,sakura-it.pl,Poland,software_house,https://github.com/Sakura-IT
-Functionite,functionite.com,Poland,software_house,https://github.com/functionite
-Booksy,booksy.com,Poland,software_house,https://github.com/Booksy
-Visuality,visuality.pl,Poland,software_house,https://github.com/visualitypl
-Tedee,tedee.com,Poland,software_house,https://github.com/tedee-com
-Polidea,polidea.com,Poland,software_house,https://github.com/Polidea
-Applica,applica.ai,Poland,software_house,https://github.com/applicaai
-Future Mind,futuremind.com,Poland,software_house,https://github.com/FutureMind
-Big Data Passion,bigdatapassion.pl,Poland,software_house,https://github.com/bigdatapassionpl
-Center for Information Technology,coi.gov.pl,Poland,software_house,https://github.com/coi-gov-pl
-quantumz.io,quantumz.io,Poland,software_house,https://github.com/quantumz-io
-Startup House,start-up.house,Poland,software_house,https://github.com/startupdevhouse
-AMXX.pl,amxx.pl,Poland,software_house,https://github.com/AMXX-pl
-dubas,dubas.pro,Poland,software_house,https://github.com/dubas-pro
-SimPay.pl,simpay.pl,Poland,software_house,https://github.com/SimPaypl
-j-labs,j-labs.pl,Poland,software_house,https://github.com/j-labs
-Pineapple Works,pineapple.works,Poland,software_house,https://github.com/Pineapple
-Moritz Systems,moritz.systems,Poland,software_house,https://github.com/Moritz-Systems
-TCL Research Europe,tcl-research.pl,Poland,software_house,https://github.com/TCLResearchEurope
-SilverDecisions,silverdecisions.pl,Poland,software_house,https://github.com/SilverDecisions
-TeaCode.io,teacode.io,Poland,software_house,https://github.com/teacodeio
-betegy sp. z o. o.,betegy.com,Poland,software_house,https://github.com/Betegy
-PyLight Meetup,pylight.org,Poland,software_house,https://github.com/PyLightMeetup
-Social WiFi,socialwifi.com,Poland,software_house,https://github.com/socialwifi
-KN Bioinformatyki,bioinformatyka.mimuw.edu.pl,Poland,software_house,https://github.com/kn-bioinf
-RTB House,rtbhouse.com,Poland,software_house,https://github.com/RTBHOUSE
-symmetrical.ai,symmetrical.ai,Poland,software_house,https://github.com/SymmetricalAI
-iRonin.IT,ironin.it,Poland,software_house,https://github.com/iRoninIT
-DaftCode,daftcode.com,Poland,software_house,https://github.com/daftcode
-Airnauts,airnauts.com,Poland,software_house,https://github.com/Airnauts
-TecraCoin,tecracoin.io,Poland,software_house,https://github.com/tecracoin
-Nettigo,nettigo.pl,Poland,software_house,https://github.com/nettigo
-cloud modelling group at IGFUW,igf.fuw.edu.pl,Poland,software_house,https://github.com/igfuw
-MIM Solutions,mim-solutions.ai,Poland,software_house,https://github.com/mim-solutions
-Flutter Europe,fluttereurope.dev,Poland,software_house,https://github.com/FlutterEurope
-Cognesy,cognesy.com,Poland,software_house,https://github.com/cognesy
-Huncwot,huncwot.com,Poland,software_house,https://github.com/huncwotdigital
-Sułkowska Group,jsulkowska.cent.uw.edu.pl,Poland,software_house,https://github.com/ilbsm
-Deep Drive PL,deepdrive.pl,Poland,software_house,https://github.com/deepdrivepl
-"Faculty of Mathematics and Information Science, Warsaw University of Technology",mini.pw.edu.pl,Poland,software_house,https://github.com/mis-wut
-PRAESENS,praesens.co,Poland,software_house,https://github.com/praesensco
-BlueSoft sp. z o.o.,bluesoft.com,Poland,software_house,https://github.com/bluesoftcom
-Centuran Consulting,centuran.com,Poland,software_house,https://github.com/Centuran
-Instrat,instrat.pl,Poland,software_house,https://github.com/instrat-pl
-Warsaw Ruby Users Groups,wrug.eu,Poland,software_house,https://github.com/wrug
-Noctuai Labs,noctuai.com,Poland,software_house,https://github.com/noctuai-labs
-Scanye,scanye.pl,Poland,software_house,https://github.com/scanye
-Evojam,evojam.com,Poland,software_house,https://github.com/evojam
-panGenerator,pangenerator.com,Poland,software_house,https://github.com/panGenerator
-Cogworks,wearecogworks.com,Poland,software_house,https://github.com/thecogworks
-"Institute of Evolutionary Biology, University of Warsaw",ibe.biol.uw.edu.pl,Poland,software_house,https://github.com/ibe-uw
-Polcode,polcode.com,Poland,software_house,https://github.com/polcode
-Husarion,husarion.com,Poland,software_house,https://github.com/husarion
-VirtusLab,virtuslab.com,Poland,software_house,https://github.com/VirtusLab
-Enso Analytics,ensoanalytics.com,Poland,software_house,https://github.com/enso-org
-Lunar Logic,lunarlogic.io,Poland,software_house,https://github.com/LunarLogic
-Black Label,blacklabel.net,Poland,software_house,https://github.com/blacklabel
-Searchspring,athoscommerce.com,Poland,software_house,https://github.com/searchspring
-Katedra Informatyki Stosowanej i Modelowania AGH,isim.agh.edu.pl,Poland,software_house,https://github.com/KISiM-AGH
-Synthetify,synthetify.io,Poland,software_house,https://github.com/Synthetify
-Silvair Sp. z o.o.,silvair.com,Poland,software_house,https://github.com/SilvairGit
-EESTEC AGH Krakow,eestec.pl,Poland,software_house,https://github.com/EESTEC-AGH-Krakow
-PLVision,plvision.eu,Poland,software_house,https://github.com/PLVision
-Commerce Media Tech sp. z o.o.,cm.tech,Poland,software_house,https://github.com/codewise
-Tango Agency,tango.agency,Poland,software_house,https://github.com/TangoAgency
-National Synchrotron Radiation Centre SOLARIS,synchrotron.pl,Poland,software_house,https://github.com/synchrotron-solaris
-Codibly,codibly.com,Poland,software_house,https://github.com/codibly
-ShelfWise,shelfwise.ai,Poland,software_house,https://github.com/shelfwise
-Sology,sology.eu,Poland,software_house,https://github.com/Sology
-Bertfugen,bertfugen.com,Poland,software_house,https://github.com/bertfugencom
-UXberries,uxberries.pl,Poland,software_house,https://github.com/ITberries-dev
-Hitachi Energy Public Mobile Repositories,hitachienergy.com,Poland,software_house,https://github.com/ABB-Austin
-Spectator,spectator.earth,Poland,software_house,https://github.com/spectatorearth
-SynAppsTech,synappstech.com,Poland,software_house,https://github.com/OfficeSynAppsTech
-S2Innovation,s2innovation.com,Poland,software_house,https://github.com/S2Innovation
-William Hill Gametek,gametek.se,Poland,software_house,https://github.com/mrgreentech
-AgileVision.io,agilevision.io,Poland,software_house,https://github.com/agilevisionio
-Lean Logics,leanlogics.com,Poland,software_house,https://github.com/LeanLogics
-Mobtitude,mobtitude.com,Poland,software_house,https://github.com/mobtitude
-LookMumFlyingCan,lookmumflyingcan.com,Poland,software_house,https://github.com/LookMumFlyingCan
-ZeroDowntime,zdt.io,Poland,software_house,https://github.com/zerodowntime
-Prismake.,prismake.com,Poland,software_house,https://github.com/prismake
-Trambar,trambar.io,Poland,software_house,https://github.com/trambarhq
-Compendium C. E.,compendium.pl,Poland,software_house,https://github.com/CompendiumCE
-VisionCubePL,visioncube.pl,Poland,software_house,https://github.com/VisionCubePL
-coded.sh,coded.sh,Poland,software_house,https://github.com/coded-sh
-Lucky Duck Games,luckyduckgames.com,Poland,software_house,https://github.com/luckyduckgames
-Enso Packages,enso.org,Poland,software_house,https://github.com/enso-packages
-Dyslectic Games Studio,dyslecticgames.com,Poland,software_house,https://github.com/Dyslectic-Games-Studio
-E-nform Sp. z o.o.,enform.pl,Poland,software_house,https://github.com/e-nform
-Test Tactix,testtactix.com,Poland,software_house,https://github.com/TestTactix
-Softelnet,softelnet.com,Poland,software_house,https://github.com/softelnet
-Front-End Making Waves Polska,makingwaves.pl,Poland,software_house,https://github.com/FrontEndPoland
-GRUPA INTERIA.PL sp. z o.o. sp.k.,interia.pl,Poland,software_house,https://github.com/interiapl
-Netplace - we create you webplace,netplace.com.pl,Poland,software_house,https://github.com/Netplace
-CentralNic Poland sp. z o.o.,codewise.com,Poland,software_house,https://github.com/codewise-oss
-TribeCoders,tribecoders.com,Poland,software_house,https://github.com/tribecoders
-ADHOC AGENCY,adhoc.agency,Poland,software_house,https://github.com/adhocdev
-Instytut Fotonowy,fotonowy.pl,Poland,software_house,https://github.com/InstytutFotonowy
-TripleSun,triplesun.net,Poland,software_house,https://github.com/triplesunai
-Portalingo,portalingo.com,Poland,software_house,https://github.com/portalingo
-"Talent Alpha, Inc.",talent-alpha.com,Poland,software_house,https://github.com/talent-alpha
-Razrfly,razrfly.com,Poland,software_house,https://github.com/razrfly
-Searchspring (formerly Nextopia),searchspring.com,Poland,software_house,https://github.com/team-nxt
-Swish,swishlabs.com,Poland,software_house,https://github.com/swishlabsco
-Lunares,lunares.pl,Poland,software_house,https://github.com/Lunares-pl
-Visit Oslo,visitoslo.no,Poland,software_house,https://github.com/VisitOslo
-rozwoj-oprogramowania.pl,rozwoj-oprogramowania.pl,Poland,software_house,https://github.com/rozwoj-oprogramowania-pl
-MKPrgr,linuxredhat.hostingasp.pl,Poland,software_house,https://github.com/MKPrgr
-Comarch Technologies,technologies.comarch.com,Poland,software_house,https://github.com/comarchtechnologies
-Sensinum,sensinum.com,Poland,software_house,https://github.com/Sensinum
-Aboo Technology,aboo.pl,Poland,software_house,https://github.com/Aboo-Technology
-nodejs-pl,nodejs.org.pl,Poland,software_house,https://github.com/nodejs-pl
-Mawelous,mawelous.com,Poland,software_house,https://github.com/mawelous
-altamedia,altamedia.co,Poland,software_house,https://github.com/AltaMedia
-Webhostize,webhostize.pl,Poland,software_house,https://github.com/Webhostize
-Microtaur,microtaur.com,Poland,software_house,https://github.com/microtaur
-AdRem Software sp. z o.o.,adremsoft.com,Poland,software_house,https://github.com/adremsoft
-Thulium,thulium.com,Poland,software_house,https://github.com/thuliumcc
-INNVIA,innvia.com,Poland,software_house,https://github.com/INNVIA
-AGHacks,aghacks.com,Poland,software_house,https://github.com/AGHacks
-devTicon,devticon.com,Poland,software_house,https://github.com/devticon-sites
-3Controls,3-controls.com,Poland,software_house,https://github.com/3Controls
-NimboLab,nimbolab.com,Poland,software_house,https://github.com/nimbolab
-Delante Online Marketing,delante.pl,Poland,software_house,https://github.com/Delante
-"Jagiellonian University, HPC Team",fais.uj.edu.pl,Poland,software_house,https://github.com/ujhpc
-mobileKKM,mobilekkm.app,Poland,software_house,https://github.com/mobileKKM
-Droids On Roids,thedroidsonroids.com,Poland,software_house,https://github.com/DroidsOnRoids
-Infermedica,infermedica.com,Poland,software_house,https://github.com/infermedica
-Tooploox,tooploox.com,Poland,software_house,https://github.com/tooploox
-Rust Wroclaw,rust-wroclaw.pl,Poland,software_house,https://github.com/Rust-Wroclaw
-LiveSession,livesession.io,Poland,software_house,https://github.com/livesession
-Code Poets,codepoets.it,Poland,software_house,https://github.com/Code-Poets
-Codecoup,codecoup.pl,Poland,software_house,https://github.com/codecoup
-DO OK,dook.pro,Poland,software_house,https://github.com/dook
-Edu-Space.pl,edu-space.pl,Poland,software_house,https://github.com/eduspace
-MVlab,mvlab.pl,Poland,software_house,https://github.com/mvlab-git
-Sth,csth.pl,Poland,software_house,https://github.com/sth-io
-ARSDATA,arsdata.pl,Poland,software_house,https://github.com/arsdata-pl
-inkBOOK Europe,inkbook.eu,Poland,software_house,https://github.com/artatechsoft
-Blog kobietydokodu.pl,kobietydokodu.pl,Poland,software_house,https://github.com/kobietydokodupl
-GoWroc,gowroc.com,Poland,software_house,https://github.com/gowroc
-ChaosForge,chaosforge.org,Poland,software_house,https://github.com/ChaosForge
-Obin.org,obin.org,Poland,software_house,https://github.com/obinorg
-Zentaly,zentaly.com,Poland,software_house,https://github.com/zentaly
-Elixir Wroclaw,elixir-wroclaw.github.io,Poland,software_house,https://github.com/elixir-wroclaw
-Koło Naukowe Studentów Informatyki WPPT,knsi.pwr.wroc.pl,Poland,software_house,https://github.com/KNSI-WPPT
-Pozycjoner SEO,pozycjonowaniewinternecie.com,Poland,software_house,https://github.com/PozycjonerSEO
-Holdapp,holdapp.com,Poland,software_house,https://github.com/Holdapp
-Light Scattering,scattering.eu,Poland,software_house,https://github.com/light-scattering
-FRAIL,frail.ii.pwr.edu.pl,Poland,software_house,https://github.com/FRAILPWR
-LOGITA Sp. z o.o.,logita.pl,Poland,software_house,https://github.com/Logita
-VR4Health,vrforhealth.org,Poland,software_house,https://github.com/VR4Health
-bitsoftly,bitsoftly.com,Poland,software_house,https://github.com/bitsoftly
-Webini,webini.co,Poland,software_house,https://github.com/Webini-co
-impleCode,implecode.com,Poland,software_house,https://github.com/impleCode
-DrupalCamp Wroclaw,drupal.org.pl,Poland,software_house,https://github.com/DrupalCampWroclaw
-Web Cosmonauts,webcosmonauts.pl,Poland,software_house,https://github.com/webcosmonauts
-openBIT - Drupal Experts,openbit.pl,Poland,software_house,https://github.com/openbit
-Signes,signes.pl,Poland,software_house,https://github.com/signes-pl
-MeetingApplication.com,meetingapplication.com,Poland,software_house,https://github.com/meetingapplication
-Sobkowiak.org dev/arch,dev.sobkowiak.org,Poland,software_house,https://github.com/SobkowiakOrgDEV
-IntenseLab,intenselab.com,Poland,software_house,https://github.com/intenselab
-Agencja Wrocławska Sp. z o.o.,agencjawroclawska.pl,Poland,software_house,https://github.com/Agencja-Wroclawska-Sp-z-o-o
-Stermedia,stermedia.eu,Poland,software_house,https://github.com/stermedia
-toptype,toptype.pl,Poland,software_house,https://github.com/toptype
-Talks by Krzysztof Sobkowiak,krzysztof-sobkowiak.net,Poland,software_house,https://github.com/ksobkowiak-talks
-Fly On The Cloud,flyonthecloud.com,Poland,software_house,https://github.com/FlyOnTheCloud
-The Masters,themasters.io,Poland,software_house,https://github.com/themasters
-Flashbulb,flashbulb.fun,Poland,software_house,https://github.com/flashbulb-fun
-CoffeeDesktop,coffeedesktop.com,Poland,software_house,https://github.com/CoffeeDesktop
-iheardit.io,iheardit.io,Poland,software_house,https://github.com/iheardit
-8thLAB,8thlab.com,Poland,software_house,https://github.com/8thlab
-Bug to the Feature,bugtothefeature.com,Poland,software_house,https://github.com/bugtothefeature
-Potional,potional.com,Poland,software_house,https://github.com/PotionalDev
-Unofficial,unoff.pl,Poland,software_house,https://github.com/unoff-pl
-HeroLynx to the rescue! ,herolynx.com,Poland,software_house,https://github.com/herolynx
-Wroclaw Erlang User Group,wroclaw.erlangers.org,Poland,software_house,https://github.com/erlang-wroclaw
-Coding Mice,codingmice.com,Poland,software_house,https://github.com/coding-mice
-Roosters.io,roosters.io,Poland,software_house,https://github.com/roostersio
-Datanamo,datanamo.com,Poland,software_house,https://github.com/datanamo
-Wroclaw QA School,qaschool.pl,Poland,software_house,https://github.com/QASchoolPL
-Programistyk,programistyk.pl,Poland,software_house,https://github.com/Programistyk
-DATAX Sp. z o.o.,datax.pl,Poland,software_house,https://github.com/DataxPL
-airlog,airlog.pisz.pl,Poland,software_house,https://github.com/airlog
-Joyintermedia,joyintermedia.pl,Poland,software_house,https://github.com/Joyintermedia
-IMAGIN Sp. z o.o.,imagin.pl,Poland,software_house,https://github.com/imagin
-wietrzyk.com,wietrzyk.com,Poland,software_house,https://github.com/wietrzyk-com
-Fream,fream.pl,Poland,software_house,https://github.com/FreamSA
-Riverdi,riverdi.com,Poland,software_house,https://github.com/riverdi
-IndoorNavi,indoornavi.me,Poland,software_house,https://github.com/blastlab
-Mechanics of Intelligent Structures Department,imp.gda.pl,Poland,software_house,https://github.com/IFFM-PAS-MISD
-IHS Markit - Gdańsk,ihsgdansk.com,Poland,software_house,https://github.com/IHS-Gdansk
-Unisystem,unisystem.com,Poland,software_house,https://github.com/UnisystemDisplays
-KNSI E-xpert,knsiexpert.github.io,Poland,software_house,https://github.com/knsiexpert
-SolveQ,solveq.io,Poland,software_house,https://github.com/SolveQ
-LPP S.A.,lppsa.com,Poland,software_house,https://github.com/LPPSA
-3HAX,3hax.github.io,Poland,software_house,https://github.com/3hax
-SKOS Gdansk Univeristy of Technology,skos.ds.pg.gda.pl,Poland,software_house,https://github.com/skos
-Grupa Konsultingowa RID,rid.pl,Poland,software_house,https://github.com/gkrid
-JMB Lab Sp. z o.o.,jmblab.com,Poland,software_house,https://github.com/jmblab
-Gdzie Dzik,gdziedzik.pl,Poland,software_house,https://github.com/gdziedzik
-CityAreas,cityareas.com,Poland,software_house,https://github.com/cityareas
-lummico,lummico.com,Poland,software_house,https://github.com/lummico
-balloonstudio,balloonstudio.pl,Poland,software_house,https://github.com/balloonstudio
-Gdańskie Wydawnictwo Oświatowe,gwo.pl,Poland,software_house,https://github.com/Gdanskie-Wydawnictwo-Oswiatowe
-Snazzy,snazzy.pl,Poland,software_house,https://github.com/SnazzyMarketing
-PKS Gdańsk-Oliwa SA,pks-sa.com,Poland,software_house,https://github.com/pks-gdansk-oliwa
-Above Pilot,abovepilot.com,Poland,software_house,https://github.com/abovepilot
-PUT Vision Lab,putvision.github.io,Poland,software_house,https://github.com/PUTvision
-Mobile Robots Laboratory at Poznan University of Technology,lrm.put.poznan.pl,Poland,software_house,https://github.com/LRMPUT
-Drive Badger,drivebadger.com,Poland,software_house,https://github.com/drivebadger
-Macopedia.com,macopedia.com,Poland,software_house,https://github.com/macopedia
-Vizlib's official Github repository,vizlib.com,Poland,software_house,https://github.com/vizlib
-Mighty Devices,mightydevices.com,Poland,software_house,https://github.com/MightyDevices
-HolidayCheck,holidaycheck.de,Poland,software_house,https://github.com/holidaycheck
-MNM Diagnostics,mnm.bio,Poland,software_house,https://github.com/MNMdiagnostics
-Tavando Developers,tavando.com,Poland,software_house,https://github.com/tavando
-sealcode,sealcode.org,Poland,software_house,https://github.com/sealcode
-Collegium Da Vinci,cdv.pl,Poland,software_house,https://github.com/cdv-poznan
-Poznan University of Technology Microprocessors Lab,vision.put.poznan.pl,Poland,software_house,https://github.com/PUT-PTM
-Bitnoise,bitnoise.pl,Poland,software_house,https://github.com/Bitnoise
-Project GO LLC,goto.systems,Poland,software_house,https://github.com/project-go
-Profitroom,profitroom.com,Poland,software_house,https://github.com/profitroom
-Espeo Blockchain,espeoblockchain.com,Poland,software_house,https://github.com/EspeoBlockchain
-wieldo.io,wieldo.io,Poland,software_house,https://github.com/wieldo
-"Poznan University of Technology, Department of Software Development",put.poznan.pl,Poland,software_house,https://github.com/sdoatput
-PRUG,prug.pl,Poland,software_house,https://github.com/prug
-Codeco,codeco.pl,Poland,software_house,https://github.com/Codeco
-AppTailors,apptailors.co,Poland,software_house,https://github.com/apptailors
-goEuropa,goeuropa.eu,Poland,software_house,https://github.com/goeuropa
-ULAM Tech,ulam.tech,Poland,software_house,https://github.com/ulam-tech
-Politechnika Poznańska,cs.put.poznan.pl,Poland,software_house,https://github.com/politechnika
-Legimi,legimi.com,Poland,software_house,https://github.com/legimi
-KomSoft Oprogramowanie,komsoft.ath.cx,Poland,software_house,https://github.com/KomSoftPL
-VBB IT,vbbit.pl,Poland,software_house,https://github.com/vbbit
-Omni3D,omni3d.com,Poland,software_house,https://github.com/omni3dteam
-Emakina-PL,emakina.pl,Poland,software_house,https://github.com/Emakina-PL
-1CONNECT,1connect.pl,Poland,software_house,https://github.com/1connect
-MVPdoers,mvpdoers.com,Poland,software_house,https://github.com/mvpdoers
-synapsi.xyz,synapsi.xyz,Poland,software_house,https://github.com/synapsi
-Infoguru sp. z o.o.,infoguru.be,Poland,software_house,https://github.com/infoguru
-Venture Devs,venturedevs.com,Poland,software_house,https://github.com/venturedevs
-Projekt Edukacja,projekt.edu.pl,Poland,software_house,https://github.com/projekt-edukacja
-Koło Naukowe ŻUBR,knzubr.pl,Poland,software_house,https://github.com/knzubr
-codepluswebdesign.com,codepluswebdesign.com,Poland,software_house,https://github.com/codepluswebdesigncom
-SSQ IT Solutions,ssq.pl,Poland,software_house,https://github.com/ssq-it-solutions
-Lerta,lerta.energy,Poland,software_house,https://github.com/husarlabs
-Trui.pl,trui.pl,Poland,software_house,https://github.com/truipl
-innovAgile,innovagile.com,Poland,software_house,https://github.com/innovagile
-Code Cult,codecult.co,Poland,software_house,https://github.com/code-cult
-Involt,involt.github.io,Poland,software_house,https://github.com/Involt
-Mango Messenger,mangomessenger.com,Poland,software_house,https://github.com/mangomessenger
-Poznań Perl Mongers,poznan.pm.org,Poland,software_house,https://github.com/poznan-pm
-mixon.tech,mixon.tech,Poland,software_house,https://github.com/mixontech
-SPOC S.A.,spoc.pl,Poland,software_house,https://github.com/mwtsolutions
-Sasurai,sasurai.io,Poland,software_house,https://github.com/sasuraihub
-Rolling Scopes School,rs.school,Poland,software_house,https://github.com/rolling-scopes-school
-Software Mansion,swmansion.com,Poland,software_house,https://github.com/software-mansion
-Tabler,tabler.io,Poland,software_house,https://github.com/tabler
-Device Farmer,devicefarmer.github.io,Poland,software_house,https://github.com/DeviceFarmer
-Evotec,evotec.xyz,Poland,software_house,https://github.com/EvotecIT
-Allegro Tech,allegro.tech,Poland,software_house,https://github.com/allegro
-Tesla Android,teslaandroid.com,Poland,software_house,https://github.com/tesla-android
-JustArchi.net,justarchi.net,Poland,software_house,https://github.com/JustArchiNET
-Flax Engine,flaxengine.com,Poland,software_house,https://github.com/FlaxEngine
-SpeakLeash /ˈspix.lɛʂ/,speakleash.org,Poland,software_house,https://github.com/speakleash
-Rolling Scopes,rollingscopes.com,Poland,software_house,https://github.com/rolling-scopes
-CoreUI,coreui.io,Poland,software_house,https://github.com/coreui
-MLJAR,mljar.com,Poland,software_house,https://github.com/mljar
-Robotec.ai,robotec.ai,Poland,software_house,https://github.com/RobotecAI
-SVAR UI,svar.dev,Poland,software_house,https://github.com/svar-widgets
-defguard,defguard.net,Poland,software_house,https://github.com/DefGuard
-Apptension,apptension.com,Poland,software_house,https://github.com/apptension
-Red Code Labs,redcodelabs.dev,Poland,software_house,https://github.com/redcode-labs
-mijick,mijick.com,Poland,software_house,https://github.com/Mijick
-Open Mercato,openmercato.com,Poland,software_house,https://github.com/open-mercato
-React95,react95.io,Poland,software_house,https://github.com/react95-io
-lepo | Leszek Pomianowski,lepo.co,Poland,software_house,https://github.com/lepoco
-Vstorm,vstorm.co,Poland,software_house,https://github.com/vstorm-co
-Sylius eCommerce,sylius.com,Poland,software_house,https://github.com/Sylius
-Dasharo,dasharo.com,Poland,software_house,https://github.com/Dasharo
-Lingaro,lingarogroup.com,Poland,software_house,https://github.com/Lingaro
-QuestPDF,questpdf.com,Poland,software_house,https://github.com/QuestPDF
-Cybersecurity Stream,cybersecuritystream.github.io,Poland,software_house,https://github.com/cybersecuritystream
-LeanCode,leancode.co,Poland,software_house,https://github.com/leancodepl
-KN Solvro,solvro.pwr.edu.pl,Poland,software_house,https://github.com/Solvro
-Halo Lab,halo-lab.com,Poland,software_house,https://github.com/Halo-Lab
-Elixir WebRTC,elixir-webrtc.org,Poland,software_house,https://github.com/elixir-webrtc
-mgeeky | Binary-Offensive.com,binary-offensive.com,Poland,software_house,https://github.com/Binary-Offensive
-Z-Labs,z-labs.eu,Poland,software_house,https://github.com/The-Z-Labs
-Momentum,themomentum.ai,Poland,software_house,https://github.com/the-momentum
-Netguru,netguru.com,Poland,software_house,https://github.com/netguru
-PixiEditor,pixieditor.net,Poland,software_house,https://github.com/PixiEditor
-GMUM,gmum.net,Poland,software_house,https://github.com/gmum
-SUPLA.ORG,supla.org,Poland,software_house,https://github.com/SUPLA
-japila-books,books.japila.pl,Poland,software_house,https://github.com/japila-books
-AdminJS,adminjs.co,Poland,software_house,https://github.com/SoftwareBrothers
-TWG,thewidlarzgroup.com,Poland,software_house,https://github.com/TheWidlarzGroup
-Developer Jutra,developerjutra.pl,Poland,software_house,https://github.com/developer-jutra
-Beyond The Cloud Dev,beyondthecloud.dev,Poland,software_house,https://github.com/beyond-the-cloud-dev
-FreshTomato,freshtomato.org,Poland,software_house,https://github.com/FreshTomato-Project
-Garage Education,garageeducation.org,Poland,software_house,https://github.com/garage-education
-3mdeb,3mdeb.com,Poland,software_house,https://github.com/3mdeb
-CodeAlly.io,codeally.io,Poland,software_house,https://github.com/codeallyio
-Northwood Studios,scpslgame.com,Poland,software_house,https://github.com/northwood-studios
-Devsh Graphics Programming Sp. z O.O.,devsh.eu,Poland,software_house,https://github.com/Devsh-Graphics-Programming
-Legcord,legcord.app,Poland,software_house,https://github.com/Legcord
-Apache Iggy (Incubating),iggy.rs,Poland,software_house,https://github.com/iggy-rs
-YetiForce,yetiforce.com,Poland,software_house,https://github.com/YetiForceCompany
-Selleo,selleo.com,Poland,software_house,https://github.com/Selleo
-TurboStarter,turbostarter.dev,Poland,software_house,https://github.com/turbostarter
-JSFiddle,jsfiddle.net,Poland,software_house,https://github.com/jsfiddle
-Altkom Software & Consulting,altkomsoftware.pl,Poland,software_house,https://github.com/asc-lab
-DevOps Infra,shyper.pro,Poland,software_house,https://github.com/devops-infra
-Stimulsoft,stimulsoft.com,Poland,software_house,https://github.com/stimulsoft
-AKAI,akai.org.pl,Poland,software_house,https://github.com/akai-org
-Informatyka Stosowana UMK,int.umk.pl,Poland,software_house,https://github.com/IS-UMK
-Invariant Labs,invariant.app,Poland,software_house,https://github.com/invariant-labs
-ConstantRobotics Sp. z o.o,constantrobotics.com,Poland,software_house,https://github.com/ConstantRobotics-Ltd
-event-driven.io,event-driven.io,Poland,software_house,https://github.com/event-driven-io
-Banuba FZCO,banuba.com,Poland,software_house,https://github.com/Banuba
-Kraina AI,kraina.ai,Poland,software_house,https://github.com/kraina-ai
-vavr,vavr.io,Poland,software_house,https://github.com/vavr-io
-Husarnet,husarnet.com,Poland,software_house,https://github.com/husarnet
-LibreTiny,docs.libretiny.eu,Poland,software_house,https://github.com/libretiny-eu
-Wellms,wellms.io,Poland,software_house,https://github.com/EscolaLMS
-Tracardi Open Source Customer Data Platform,tracardi.com,Poland,software_house,https://github.com/Tracardi
-Soneta sp. z o. o.,soneta.pl,Poland,software_house,https://github.com/soneta
-intent,withintent.com,Poland,software_house,https://github.com/dotintent
-Scalac,scalac.io,Poland,software_house,https://github.com/ScalaConsultants
-AmbientBot.xyz,ambientbot.xyz,Poland,software_house,https://github.com/AmbientBot-xyz
-tequilaOS,tequilaos.org,Poland,software_house,https://github.com/tequilaOS
-IDEAS NCBR ,ideas-ncbr.pl,Poland,software_house,https://github.com/ideas-ncbr
-Xopero Software,xopero.com,Poland,software_house,https://github.com/xoperosoftware
-Indystry.cc,indystry.cc,Poland,software_house,https://github.com/Indystrycc
-Monterail,monterail.com,Poland,software_house,https://github.com/monterail
-Qcadoo Limited ,qcadoo.com,Poland,software_house,https://github.com/qcadoo
-HackerOS,hackeros-linux-system.github.io,Poland,software_house,https://github.com/HackerOS-Linux-System
-Technikum TEB Edukacja we Wrocławiu,technikum.pl,Poland,software_house,https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu
-TheIotProject,keymanager.theiotproject.com,Poland,software_house,https://github.com/theiotproject
-Rigby,rigbyjs.com,Poland,software_house,https://github.com/rigby-sh
-Synergy Codes,synergycodes.com,Poland,software_house,https://github.com/synergycodes
-ASEE,see.asseco.com,Poland,software_house,https://github.com/asseco-see
-Patryk & Patrick,patrykandpatrick.com,Poland,software_house,https://github.com/patrykandpatrick
-STX Next,stxnext.com,Poland,software_house,https://github.com/stxnext
-Betacraft,betacraft.uk,Poland,software_house,https://github.com/betacraftuk
-Composable Security,composable-security.com,Poland,software_house,https://github.com/ComposableSecurity
-Pamyłka Zin,buymeacoffee.com,Poland,software_house,https://github.com/PAMYLKA-ZIN
-Archetypy Oprogramowania,archetypyoprogramowania.pl,Poland,software_house,https://github.com/Archetypy-Oprogramowania
-MAB Robotics,mabrobotics.pl,Poland,software_house,https://github.com/mabrobotics
-Akademia SaaS,oddeveloperadofoundera.pl,Poland,software_house,https://github.com/AkademiaSaaS
-Heatblur Simulations,store.heatblur.com,Poland,software_house,https://github.com/Heatblur-Simulations
-Vectal Labs,vectal.ai,Poland,software_house,https://github.com/vectal-labs
-"Studenckie Koło Naukowe Informatyków ""KOD""",kod.prz.edu.pl,Poland,software_house,https://github.com/skni-kod
-b:art instruments,bartinstruments.com,Poland,software_house,https://github.com/bartinstruments
-Gradient PG,gradient.eti.pg.gda.pl,Poland,software_house,https://github.com/Gradient-PG
-CodiLime Sp. z o.o.,codilime.com,Poland,software_house,https://github.com/codilime
-House of Angular,houseofangular.io,Poland,software_house,https://github.com/HouseOfAngular
-Forum Pasja Informatyki,forum.pasja-informatyki.pl,Poland,software_house,https://github.com/CodersCommunity
-divante,divante.com,Poland,software_house,https://github.com/DivanteLtd
-The SNEK Initiative,snekinitiative.org,Poland,software_house,https://github.com/The-SNEK-Initiative
-X65,x65.zone,Poland,software_house,https://github.com/X65
-DataHunters,datahunters.ai,Poland,software_house,https://github.com/data-hunters
-AGH Space Systems Rover,spacesystems.agh.edu.pl,Poland,software_house,https://github.com/agh-space-systems-rover
-Karafka,karafka.io,Poland,software_house,https://github.com/karafka
-University of Economics and Human Sciences in Warsaw,vizja.pl,Poland,software_house,https://github.com/AEH-w-Warszawie
-Team Hypersomnia,hypersomnia.io,Poland,software_house,https://github.com/TeamHypersomnia
-GraphQL Editor,graphqleditor.com,Poland,software_house,https://github.com/graphql-editor
-Hackerspace Trójmiasto,hs3.pl,Poland,software_house,https://github.com/hs3city
-Koło Naukowe Robotyków,knr.edu.pl,Poland,software_house,https://github.com/KNR-PW
-SimpleLocalize,simplelocalize.io,Poland,software_house,https://github.com/simplelocalize
-Boldare,boldare.com,Poland,agency,https://digitalagencynetwork.com/agency/boldare/
-Elinext,elinext.com,Poland,agency,https://digitalagencynetwork.com/agency/elinext/
-Celadonsoft,celadonsoft.com,Poland,agency,https://digitalagencynetwork.com/agency/celadonsoft/
-UX GIRL,uxgirl.com,Poland,agency,https://digitalagencynetwork.com/agency/ux-girl/
-Visux,visux.net,Poland,agency,https://digitalagencynetwork.com/agency/visux/
-Performance Media,performance-media.co.uk,Poland,agency,https://digitalagencynetwork.com/agency/performance-media/
-Boring Owl,boringowl.io,Poland,agency,https://digitalagencynetwork.com/agency/boring-owl/
-Unikorns,unikorns.work,Poland,agency,https://digitalagencynetwork.com/agency/unikorns/
-Delante,delante.co,Poland,agency,https://digitalagencynetwork.com/agency/delante/
-Startup House,startup-house.com,Poland,agency,https://digitalagencynetwork.com/agency/startup-house/
+name,website,country,city,type,source_url
+CERT Polska,cert.pl,Poland,,software_house,https://github.com/CERT-Polska
+Coders Lab,coderslab.pl,Poland,,software_house,https://github.com/CodersLab
+Flyer Chat,flyer.chat,Poland,,software_house,https://github.com/flyerhq
+Starburst,starburstdata.com,Poland,,software_house,https://github.com/starburstdata
+Model Oriented,mi2.ai,Poland,,software_house,https://github.com/ModelOriented
+Docplanner,docplanner.com,Poland,,software_house,https://github.com/DocPlanner
+Somco Software,somcosoftware.com,Poland,,software_house,https://github.com/somcosoftware
+Mudita,mudita.com,Poland,,software_house,https://github.com/mudita
+Electronics for High Energy and Quantum Physics research group,kasprowg.wixsite.com,Poland,,software_house,https://github.com/elhep
+ScrapingAnt,scrapingant.com,Poland,,software_house,https://github.com/ScrapingAnt
+Pixle,pixle.pl,Poland,,software_house,https://github.com/pixle
+Enclave Games,enclavegames.com,Poland,,software_house,https://github.com/EnclaveGames
+Charactr Inc.,gemelo.ai,Poland,,software_house,https://github.com/charactr-platform
+NoMagic Sp. z o. o.,nomagic.ai,Poland,,software_house,https://github.com/NoMagicAi
+PW-Sat2,pw-sat.pl,Poland,,software_house,https://github.com/PW-Sat2
+National Information Processing Institute,opi.org.pl,Poland,,software_house,https://github.com/OPI-PIB
+Grupa Pracuj,pracuj.pl,Poland,,software_house,https://github.com/GrupaPracuj
+Sakura IT,sakura-it.pl,Poland,,software_house,https://github.com/Sakura-IT
+Functionite,functionite.com,Poland,,software_house,https://github.com/functionite
+Booksy,booksy.com,Poland,,software_house,https://github.com/Booksy
+Tedee,tedee.com,Poland,,software_house,https://github.com/tedee-com
+Polidea,polidea.com,Poland,,software_house,https://github.com/Polidea
+Applica,applica.ai,Poland,,software_house,https://github.com/applicaai
+Big Data Passion,bigdatapassion.pl,Poland,,software_house,https://github.com/bigdatapassionpl
+Center for Information Technology,coi.gov.pl,Poland,,software_house,https://github.com/coi-gov-pl
+quantumz.io,quantumz.io,Poland,,software_house,https://github.com/quantumz-io
+AMXX.pl,amxx.pl,Poland,,software_house,https://github.com/AMXX-pl
+Moritz Systems,moritz.systems,Poland,,software_house,https://github.com/Moritz-Systems
+SilverDecisions,silverdecisions.pl,Poland,,software_house,https://github.com/SilverDecisions
+betegy sp. z o. o.,betegy.com,Poland,,software_house,https://github.com/Betegy
+PyLight Meetup,pylight.org,Poland,,software_house,https://github.com/PyLightMeetup
+symmetrical.ai,symmetrical.ai,Poland,,software_house,https://github.com/SymmetricalAI
+TecraCoin,tecracoin.io,Poland,,software_house,https://github.com/tecracoin
+Nettigo,nettigo.pl,Poland,,software_house,https://github.com/nettigo
+cloud modelling group at IGFUW,igf.fuw.edu.pl,Poland,,software_house,https://github.com/igfuw
+MIM Solutions,mim-solutions.ai,Poland,,software_house,https://github.com/mim-solutions
+Flutter Europe,fluttereurope.dev,Poland,,software_house,https://github.com/FlutterEurope
+Cognesy,cognesy.com,Poland,,software_house,https://github.com/cognesy
+Deep Drive PL,deepdrive.pl,Poland,,software_house,https://github.com/deepdrivepl
+Warsaw Ruby Users Groups,wrug.eu,Poland,,software_house,https://github.com/wrug
+Black Label,blacklabel.net,Poland,,software_house,https://github.com/blacklabel
+Searchspring,athoscommerce.com,Poland,,software_house,https://github.com/searchspring
+EESTEC AGH Krakow,eestec.pl,Poland,,software_house,https://github.com/EESTEC-AGH-Krakow
+National Synchrotron Radiation Centre SOLARIS,synchrotron.pl,Poland,,software_house,https://github.com/synchrotron-solaris
+Codibly,codibly.com,Poland,,software_house,https://github.com/codibly
+Bertfugen,bertfugen.com,Poland,,software_house,https://github.com/bertfugencom
+UXberries,uxberries.pl,Poland,,software_house,https://github.com/ITberries-dev
+Spectator,spectator.earth,Poland,,software_house,https://github.com/spectatorearth
+William Hill Gametek,gametek.se,Poland,,software_house,https://github.com/mrgreentech
+AgileVision.io,agilevision.io,Poland,,software_house,https://github.com/agilevisionio
+Lean Logics,leanlogics.com,Poland,,software_house,https://github.com/LeanLogics
+Mobtitude,mobtitude.com,Poland,,software_house,https://github.com/mobtitude
+ZeroDowntime,zdt.io,Poland,,software_house,https://github.com/zerodowntime
+Prismake.,prismake.com,Poland,,software_house,https://github.com/prismake
+Trambar,trambar.io,Poland,,software_house,https://github.com/trambarhq
+Compendium C. E.,compendium.pl,Poland,,software_house,https://github.com/CompendiumCE
+coded.sh,coded.sh,Poland,,software_house,https://github.com/coded-sh
+Enso Packages,enso.org,Poland,,software_house,https://github.com/enso-packages
+Test Tactix,testtactix.com,Poland,,software_house,https://github.com/TestTactix
+Front-End Making Waves Polska,makingwaves.pl,Poland,,software_house,https://github.com/FrontEndPoland
+GRUPA INTERIA.PL sp. z o.o. sp.k.,interia.pl,Poland,,software_house,https://github.com/interiapl
+CentralNic Poland sp. z o.o.,codewise.com,Poland,,software_house,https://github.com/codewise-oss
+TribeCoders,tribecoders.com,Poland,,software_house,https://github.com/tribecoders
+ADHOC AGENCY,adhoc.agency,Poland,,software_house,https://github.com/adhocdev
+TripleSun,triplesun.net,Poland,,software_house,https://github.com/triplesunai
+Portalingo,portalingo.com,Poland,,software_house,https://github.com/portalingo
+Searchspring (formerly Nextopia),searchspring.com,Poland,,software_house,https://github.com/team-nxt
+Lunares,lunares.pl,Poland,,software_house,https://github.com/Lunares-pl
+Visit Oslo,visitoslo.no,Poland,,software_house,https://github.com/VisitOslo
+rozwoj-oprogramowania.pl,rozwoj-oprogramowania.pl,Poland,,software_house,https://github.com/rozwoj-oprogramowania-pl
+MKPrgr,linuxredhat.hostingasp.pl,Poland,,software_house,https://github.com/MKPrgr
+Comarch Technologies,technologies.comarch.com,Poland,,software_house,https://github.com/comarchtechnologies
+Aboo Technology,aboo.pl,Poland,,software_house,https://github.com/Aboo-Technology
+nodejs-pl,nodejs.org.pl,Poland,,software_house,https://github.com/nodejs-pl
+Mawelous,mawelous.com,Poland,,software_house,https://github.com/mawelous
+Webhostize,webhostize.pl,Poland,,software_house,https://github.com/Webhostize
+Microtaur,microtaur.com,Poland,,software_house,https://github.com/microtaur
+INNVIA,innvia.com,Poland,,software_house,https://github.com/INNVIA
+AGHacks,aghacks.com,Poland,,software_house,https://github.com/AGHacks
+devTicon,devticon.com,Poland,,software_house,https://github.com/devticon-sites
+3Controls,3-controls.com,Poland,,software_house,https://github.com/3Controls
+NimboLab,nimbolab.com,Poland,,software_house,https://github.com/nimbolab
+Delante Online Marketing,delante.pl,Poland,,software_house,https://github.com/Delante
+"Jagiellonian University, HPC Team",fais.uj.edu.pl,Poland,,software_house,https://github.com/ujhpc
+Droids On Roids,thedroidsonroids.com,Poland,,software_house,https://github.com/DroidsOnRoids
+Tooploox,tooploox.com,Poland,,software_house,https://github.com/tooploox
+Rust Wroclaw,rust-wroclaw.pl,Poland,,software_house,https://github.com/Rust-Wroclaw
+Edu-Space.pl,edu-space.pl,Poland,,software_house,https://github.com/eduspace
+Sth,csth.pl,Poland,,software_house,https://github.com/sth-io
+ARSDATA,arsdata.pl,Poland,,software_house,https://github.com/arsdata-pl
+inkBOOK Europe,inkbook.eu,Poland,,software_house,https://github.com/artatechsoft
+Blog kobietydokodu.pl,kobietydokodu.pl,Poland,,software_house,https://github.com/kobietydokodupl
+GoWroc,gowroc.com,Poland,,software_house,https://github.com/gowroc
+ChaosForge,chaosforge.org,Poland,,software_house,https://github.com/ChaosForge
+Obin.org,obin.org,Poland,,software_house,https://github.com/obinorg
+Zentaly,zentaly.com,Poland,,software_house,https://github.com/zentaly
+Elixir Wroclaw,elixir-wroclaw.github.io,Poland,,software_house,https://github.com/elixir-wroclaw
+Koło Naukowe Studentów Informatyki WPPT,knsi.pwr.wroc.pl,Poland,,software_house,https://github.com/KNSI-WPPT
+Pozycjoner SEO,pozycjonowaniewinternecie.com,Poland,,software_house,https://github.com/PozycjonerSEO
+Holdapp,holdapp.com,Poland,,software_house,https://github.com/Holdapp
+FRAIL,frail.ii.pwr.edu.pl,Poland,,software_house,https://github.com/FRAILPWR
+LOGITA Sp. z o.o.,logita.pl,Poland,,software_house,https://github.com/Logita
+VR4Health,vrforhealth.org,Poland,,software_house,https://github.com/VR4Health
+impleCode,implecode.com,Poland,,software_house,https://github.com/impleCode
+Signes,signes.pl,Poland,,software_house,https://github.com/signes-pl
+Sobkowiak.org dev/arch,dev.sobkowiak.org,Poland,,software_house,https://github.com/SobkowiakOrgDEV
+IntenseLab,intenselab.com,Poland,,software_house,https://github.com/intenselab
+Stermedia,stermedia.eu,Poland,,software_house,https://github.com/stermedia
+toptype,toptype.pl,Poland,,software_house,https://github.com/toptype
+Talks by Krzysztof Sobkowiak,krzysztof-sobkowiak.net,Poland,,software_house,https://github.com/ksobkowiak-talks
+Fly On The Cloud,flyonthecloud.com,Poland,,software_house,https://github.com/FlyOnTheCloud
+The Masters,themasters.io,Poland,,software_house,https://github.com/themasters
+Flashbulb,flashbulb.fun,Poland,,software_house,https://github.com/flashbulb-fun
+CoffeeDesktop,coffeedesktop.com,Poland,,software_house,https://github.com/CoffeeDesktop
+iheardit.io,iheardit.io,Poland,,software_house,https://github.com/iheardit
+8thLAB,8thlab.com,Poland,,software_house,https://github.com/8thlab
+Bug to the Feature,bugtothefeature.com,Poland,,software_house,https://github.com/bugtothefeature
+Potional,potional.com,Poland,,software_house,https://github.com/PotionalDev
+Unofficial,unoff.pl,Poland,,software_house,https://github.com/unoff-pl
+HeroLynx to the rescue! ,herolynx.com,Poland,,software_house,https://github.com/herolynx
+Wroclaw Erlang User Group,wroclaw.erlangers.org,Poland,,software_house,https://github.com/erlang-wroclaw
+Wroclaw QA School,qaschool.pl,Poland,,software_house,https://github.com/QASchoolPL
+airlog,airlog.pisz.pl,Poland,,software_house,https://github.com/airlog
+Joyintermedia,joyintermedia.pl,Poland,,software_house,https://github.com/Joyintermedia
+IMAGIN Sp. z o.o.,imagin.pl,Poland,,software_house,https://github.com/imagin
+wietrzyk.com,wietrzyk.com,Poland,,software_house,https://github.com/wietrzyk-com
+Riverdi,riverdi.com,Poland,,software_house,https://github.com/riverdi
+IndoorNavi,indoornavi.me,Poland,,software_house,https://github.com/blastlab
+Mechanics of Intelligent Structures Department,imp.gda.pl,Poland,,software_house,https://github.com/IFFM-PAS-MISD
+IHS Markit - Gdańsk,ihsgdansk.com,Poland,,software_house,https://github.com/IHS-Gdansk
+Unisystem,unisystem.com,Poland,,software_house,https://github.com/UnisystemDisplays
+KNSI E-xpert,knsiexpert.github.io,Poland,,software_house,https://github.com/knsiexpert
+3HAX,3hax.github.io,Poland,,software_house,https://github.com/3hax
+SKOS Gdansk Univeristy of Technology,skos.ds.pg.gda.pl,Poland,,software_house,https://github.com/skos
+Gdzie Dzik,gdziedzik.pl,Poland,,software_house,https://github.com/gdziedzik
+lummico,lummico.com,Poland,,software_house,https://github.com/lummico
+balloonstudio,balloonstudio.pl,Poland,,software_house,https://github.com/balloonstudio
+Gdańskie Wydawnictwo Oświatowe,gwo.pl,Poland,,software_house,https://github.com/Gdanskie-Wydawnictwo-Oswiatowe
+Snazzy,snazzy.pl,Poland,,software_house,https://github.com/SnazzyMarketing
+PKS Gdańsk-Oliwa SA,pks-sa.com,Poland,,software_house,https://github.com/pks-gdansk-oliwa
+Mobile Robots Laboratory at Poznan University of Technology,lrm.put.poznan.pl,Poland,,software_house,https://github.com/LRMPUT
+Drive Badger,drivebadger.com,Poland,,software_house,https://github.com/drivebadger
+Mighty Devices,mightydevices.com,Poland,,software_house,https://github.com/MightyDevices
+HolidayCheck,holidaycheck.de,Poland,,software_house,https://github.com/holidaycheck
+MNM Diagnostics,mnm.bio,Poland,,software_house,https://github.com/MNMdiagnostics
+Collegium Da Vinci,cdv.pl,Poland,,software_house,https://github.com/cdv-poznan
+Poznan University of Technology Microprocessors Lab,vision.put.poznan.pl,Poland,,software_house,https://github.com/PUT-PTM
+Project GO LLC,goto.systems,Poland,,software_house,https://github.com/project-go
+wieldo.io,wieldo.io,Poland,,software_house,https://github.com/wieldo
+PRUG,prug.pl,Poland,,software_house,https://github.com/prug
+Codeco,codeco.pl,Poland,,software_house,https://github.com/Codeco
+Politechnika Poznańska,cs.put.poznan.pl,Poland,,software_house,https://github.com/politechnika
+Legimi,legimi.com,Poland,,software_house,https://github.com/legimi
+KomSoft Oprogramowanie,komsoft.ath.cx,Poland,,software_house,https://github.com/KomSoftPL
+VBB IT,vbbit.pl,Poland,,software_house,https://github.com/vbbit
+Emakina-PL,emakina.pl,Poland,,software_house,https://github.com/Emakina-PL
+synapsi.xyz,synapsi.xyz,Poland,,software_house,https://github.com/synapsi
+Projekt Edukacja,projekt.edu.pl,Poland,,software_house,https://github.com/projekt-edukacja
+Koło Naukowe ŻUBR,knzubr.pl,Poland,,software_house,https://github.com/knzubr
+codepluswebdesign.com,codepluswebdesign.com,Poland,,software_house,https://github.com/codepluswebdesigncom
+SSQ IT Solutions,ssq.pl,Poland,,software_house,https://github.com/ssq-it-solutions
+Code Cult,codecult.co,Poland,,software_house,https://github.com/code-cult
+Mango Messenger,mangomessenger.com,Poland,,software_house,https://github.com/mangomessenger
+Poznań Perl Mongers,poznan.pm.org,Poland,,software_house,https://github.com/poznan-pm
+mixon.tech,mixon.tech,Poland,,software_house,https://github.com/mixontech
+Sasurai,sasurai.io,Poland,,software_house,https://github.com/sasuraihub
+Rolling Scopes School,rs.school,Poland,,software_house,https://github.com/rolling-scopes-school
+Software Mansion,swmansion.com,Poland,,software_house,https://github.com/software-mansion
+Tabler,tabler.io,Poland,,software_house,https://github.com/tabler
+Device Farmer,devicefarmer.github.io,Poland,,software_house,https://github.com/DeviceFarmer
+Allegro Tech,allegro.tech,Poland,,software_house,https://github.com/allegro
+Tesla Android,teslaandroid.com,Poland,,software_house,https://github.com/tesla-android
+JustArchi.net,justarchi.net,Poland,,software_house,https://github.com/JustArchiNET
+Flax Engine,flaxengine.com,Poland,,software_house,https://github.com/FlaxEngine
+SpeakLeash /ˈspix.lɛʂ/,speakleash.org,Poland,,software_house,https://github.com/speakleash
+Rolling Scopes,rollingscopes.com,Poland,,software_house,https://github.com/rolling-scopes
+CoreUI,coreui.io,Poland,,software_house,https://github.com/coreui
+SVAR UI,svar.dev,Poland,,software_house,https://github.com/svar-widgets
+defguard,defguard.net,Poland,,software_house,https://github.com/DefGuard
+mijick,mijick.com,Poland,,software_house,https://github.com/Mijick
+React95,react95.io,Poland,,software_house,https://github.com/react95-io
+lepo | Leszek Pomianowski,lepo.co,Poland,,software_house,https://github.com/lepoco
+Sylius eCommerce,sylius.com,Poland,,software_house,https://github.com/Sylius
+Dasharo,dasharo.com,Poland,,software_house,https://github.com/Dasharo
+Lingaro,lingarogroup.com,Poland,,software_house,https://github.com/Lingaro
+QuestPDF,questpdf.com,Poland,,software_house,https://github.com/QuestPDF
+Cybersecurity Stream,cybersecuritystream.github.io,Poland,,software_house,https://github.com/cybersecuritystream
+Elixir WebRTC,elixir-webrtc.org,Poland,,software_house,https://github.com/elixir-webrtc
+mgeeky | Binary-Offensive.com,binary-offensive.com,Poland,,software_house,https://github.com/Binary-Offensive
+PixiEditor,pixieditor.net,Poland,,software_house,https://github.com/PixiEditor
+GMUM,gmum.net,Poland,,software_house,https://github.com/gmum
+japila-books,books.japila.pl,Poland,,software_house,https://github.com/japila-books
+AdminJS,adminjs.co,Poland,,software_house,https://github.com/SoftwareBrothers
+FreshTomato,freshtomato.org,Poland,,software_house,https://github.com/FreshTomato-Project
+CodeAlly.io,codeally.io,Poland,,software_house,https://github.com/codeallyio
+Northwood Studios,scpslgame.com,Poland,,software_house,https://github.com/northwood-studios
+Legcord,legcord.app,Poland,,software_house,https://github.com/Legcord
+Apache Iggy (Incubating),iggy.rs,Poland,,software_house,https://github.com/iggy-rs
+YetiForce,yetiforce.com,Poland,,software_house,https://github.com/YetiForceCompany
+Selleo,selleo.com,Poland,,software_house,https://github.com/Selleo
+JSFiddle,jsfiddle.net,Poland,,software_house,https://github.com/jsfiddle
+Informatyka Stosowana UMK,int.umk.pl,Poland,,software_house,https://github.com/IS-UMK
+Invariant Labs,invariant.app,Poland,,software_house,https://github.com/invariant-labs
+event-driven.io,event-driven.io,Poland,,software_house,https://github.com/event-driven-io
+LibreTiny,docs.libretiny.eu,Poland,,software_house,https://github.com/libretiny-eu
+Tracardi Open Source Customer Data Platform,tracardi.com,Poland,,software_house,https://github.com/Tracardi
+intent,withintent.com,Poland,,software_house,https://github.com/dotintent
+AmbientBot.xyz,ambientbot.xyz,Poland,,software_house,https://github.com/AmbientBot-xyz
+tequilaOS,tequilaos.org,Poland,,software_house,https://github.com/tequilaOS
+Xopero Software,xopero.com,Poland,,software_house,https://github.com/xoperosoftware
+Indystry.cc,indystry.cc,Poland,,software_house,https://github.com/Indystrycc
+Qcadoo Limited ,qcadoo.com,Poland,,software_house,https://github.com/qcadoo
+HackerOS,hackeros-linux-system.github.io,Poland,,software_house,https://github.com/HackerOS-Linux-System
+TheIotProject,keymanager.theiotproject.com,Poland,,software_house,https://github.com/theiotproject
+Patryk & Patrick,patrykandpatrick.com,Poland,,software_house,https://github.com/patrykandpatrick
+Betacraft,betacraft.uk,Poland,,software_house,https://github.com/betacraftuk
+Pamyłka Zin,buymeacoffee.com,Poland,,software_house,https://github.com/PAMYLKA-ZIN
+Archetypy Oprogramowania,archetypyoprogramowania.pl,Poland,,software_house,https://github.com/Archetypy-Oprogramowania
+Heatblur Simulations,store.heatblur.com,Poland,,software_house,https://github.com/Heatblur-Simulations
+"Studenckie Koło Naukowe Informatyków ""KOD""",kod.prz.edu.pl,Poland,,software_house,https://github.com/skni-kod
+b:art instruments,bartinstruments.com,Poland,,software_house,https://github.com/bartinstruments
+Gradient PG,gradient.eti.pg.gda.pl,Poland,,software_house,https://github.com/Gradient-PG
+Forum Pasja Informatyki,forum.pasja-informatyki.pl,Poland,,software_house,https://github.com/CodersCommunity
+divante,divante.com,Poland,,software_house,https://github.com/DivanteLtd
+The SNEK Initiative,snekinitiative.org,Poland,,software_house,https://github.com/The-SNEK-Initiative
+DataHunters,datahunters.ai,Poland,,software_house,https://github.com/data-hunters
+Karafka,karafka.io,Poland,,software_house,https://github.com/karafka
+Team Hypersomnia,hypersomnia.io,Poland,,software_house,https://github.com/TeamHypersomnia
+GraphQL Editor,graphqleditor.com,Poland,,software_house,https://github.com/graphql-editor
+SimpleLocalize,simplelocalize.io,Poland,,software_house,https://github.com/simplelocalize
+HTD Health,htdhealth.com,Poland,,software_house,https://github.com/HTD-Health
+Binar.com,binar.com,Poland,,software_house,https://github.com/binarapps
+Digica,digica.com,Poland,,software_house,https://github.com/DigicaSolutions
+SKN MIPSA,mipsa.p.lodz.pl,Poland,,software_house,https://github.com/SKNMIPSA
+"Students Assosiation ""Artefakty""",skn-artefakty.pl,Poland,,software_house,https://github.com/artefakty
+Devlom,devlom.com,Poland,,software_house,https://github.com/devlom
+Mustache Lab,mustachelab.pl,Poland,,software_house,https://github.com/MustacheLab
+BAMBIT,bambit.com.pl,Poland,,software_house,https://github.com/Bambitcompl
+Webemo-Creations,webemo.pl,Poland,,software_house,https://github.com/webemo-creations
+goodylabs,goodylabs.com,Poland,,software_house,https://github.com/goodylabs
+thecamels.org,thecamels.org,Poland,,software_house,https://github.com/thecamels
+Gekosale,gekosale.com,Poland,,software_house,https://github.com/gekosale
+Lazy Driven Development,lazydriven.com,Poland,,software_house,https://github.com/LazyDrivenDevelopment
+WellCommerce,wellcommerce.org,Poland,,software_house,https://github.com/WellCommerce
+gitcare.io,gitcare.io,Poland,,software_house,https://github.com/gitcare-io
+Arynga Inc.,arynga.com,Poland,,software_house,https://github.com/Arynga-Open-Source
+UbiCOMP Engineering Club,ubicomp.pl,Poland,,software_house,https://github.com/SKN-UbiComp
+Hi 5 Conference,hi5.io,Poland,,software_house,https://github.com/hi5-conference
+Chilli Software,chillisoftware.net,Poland,,software_house,https://github.com/ChilliSoftwareNet
+ITICITY - the city of IT,iticity.pl,Poland,,software_house,https://github.com/pliticity
+"rndity; GoLang, Mobile & Embedded by Design",rndity.com,Poland,,software_house,https://github.com/RnDity
+Code Road,coderoad.pl,Poland,,software_house,https://github.com/coderoadpl
+IPLweb,iplweb.pl,Poland,,software_house,https://github.com/iplweb
+Dark-Side,dark-side.pro,Poland,,software_house,https://github.com/DarkSidePro
+Derave Software,deravesoftware.com,Poland,,software_house,https://github.com/derave-software
+Codema,codema.io,Poland,,software_house,https://github.com/codemapl
+Mackerspace Lublin,mackerspace-lbn.pl,Poland,,software_house,https://github.com/MakerspaceLublin
+Rob006 Software,rob006.software,Poland,,software_house,https://github.com/rob006-software
+Quality Assurance Transition Technologies,tt.com.pl,Poland,,software_house,https://github.com/qatt
+ChipCraft Sp. z o.o.,chipcraft-ic.com,Poland,,software_house,https://github.com/chipcraft-ic
+Hackerspace Lublin,hslbn.pl,Poland,,software_house,https://github.com/HackerspaceLBN
+Sollers Consulting,sollers.eu,Poland,,software_house,https://github.com/sollersconsulting
+Mario Development Team,dev-flutter.com,Poland,,software_house,https://github.com/SBMdevelopment
+Staszic Robotics,lo01.pl,Poland,,software_house,https://github.com/StaszicRobo
+Addiction,addiction-company.github.io,Poland,,software_house,https://github.com/Addiction-Company
+Lublin IT,lublinit.com,Poland,,software_house,https://github.com/LublinIT
+Amazing Design,amazingdesign.eu,Poland,,software_house,https://github.com/amazingdesign
+Benfi Media,benfimedia.pl,Poland,,software_house,https://github.com/BenfiMedia
+Data Science Lublin,datasciencelublin.pl,Poland,,software_house,https://github.com/data-science-lublin
+Filipek - Motors Sp. z o. o.,filipek-motors.pl,Poland,,software_house,https://github.com/FilipekMotors
+RocketMind software,rocketmind.pl,Poland,,software_house,https://github.com/rocketmind
+Outrun Interactive,outruninteractive.com,Poland,,software_house,https://github.com/OutrunInteractive
+LimberDuck,limberduck.org,Poland,,software_house,https://github.com/LimberDuck
+voucherify.io,voucherify.io,Poland,,software_house,https://github.com/voucherifyio
+Radpoint Sp. z o.o.,radpoint.pl,Poland,,software_house,https://github.com/radpointhq
+Hackerspace Silesia,hs-silesia.pl,Poland,,software_house,https://github.com/hackerspace-silesia
+msales,msales.com,Poland,,software_house,https://github.com/msales
+LEOCODE,leocode.com,Poland,,software_house,https://github.com/leocode
+Software Things,softwarethings.pro,Poland,,software_house,https://github.com/software-things
+Medialab Katowice,medialabkatowice.eu,Poland,,software_house,https://github.com/medialabkato
+Altalogy,altalogy.com,Poland,,software_house,https://github.com/Altalogy
+NetSendo,netsendo.com,Poland,,software_house,https://github.com/NetSendo
+Conclusive Engineering,conclusive.pl,Poland,,software_house,https://github.com/conclusiveeng
+NS Code,nscode.pl,Poland,,software_house,https://github.com/nscodepl
+Nexway,nexway.com,Poland,,software_house,https://github.com/NexwayGroup
+PRINTU.,printu.pl,Poland,,software_house,https://github.com/printu
+iDapp Studio,idappstudio.com,Poland,,software_house,https://github.com/iDappStudio
+Codefit,codefit.pl,Poland,,software_house,https://github.com/CodefitPl
+CyberWolf.Studio,cyberwolf.studio,Poland,,software_house,https://github.com/cyberwolf-studio
+Artur Gugul,artur.gurgul.pro,Poland,,software_house,https://github.com/artur-gurgul
+# LPFM,laspegas.us,Poland,,software_house,https://github.com/laspegas-dot-us
+GEOBID,geobid.pl,Poland,,software_house,https://github.com/GEOBID
+Gruba.IT,gruba.it,Poland,,software_house,https://github.com/GrubaIT
+Functional Miners,functional-miners.org,Poland,,software_house,https://github.com/functional-miners
+netBOMB,netbomb.pl,Poland,,software_house,https://github.com/netbomb
+Technologies For Accessibility,rozwiazaniadlaniewidomych.org,Poland,,software_house,https://github.com/technologiesforaccessibility
+BRS software,brs-software.pl,Poland,,software_house,https://github.com/BRS-software
+Code Mine,code-mine.com,Poland,,software_house,https://github.com/Code-Mine-Development
+Progrise,progrise.dev,Poland,,software_house,https://github.com/progrise-apps
+Lisik.IT,lisik.it,Poland,,software_house,https://github.com/Lisik-IT
+Rocketnite Development,rocketnite.com,Poland,,software_house,https://github.com/Rocketnite
+Codepany,codepany.com,Poland,,software_house,https://github.com/codepany
+XGaming,xgaming.pl,Poland,,software_house,https://github.com/xgaming-network
+Swiftlesia,swiftlesia.pl,Poland,,software_house,https://github.com/swiftlesia
+KMPK,kmpk.eu,Poland,,software_house,https://github.com/KMPKEU
+Cousin's Girlfriend,cousinsgirlfriend.com,Poland,,software_house,https://github.com/cousinsgirlfriend
+ideaapps,ideaapps.io,Poland,,software_house,https://github.com/idea-apps
+Unibot - sekcja robotyczna Uniwersyteckiego Towarzystwa Naukowego Uniwersytetu Śląskiego,unibot.us.edu.pl,Poland,,software_house,https://github.com/UnibotUS
+WEBMASTAH,webmastah.pl,Poland,,software_house,https://github.com/webMASTAH
+skyrise.tech part of Etteplan,skyrise.tech,Poland,,software_house,https://github.com/bt-skyrise
+DESIGN4ᴾᴿᴼ,design4.pro,Poland,,software_house,https://github.com/design4pro
+Joobster z o.o.,joobster.pl,Poland,,software_house,https://github.com/joobster
+Sastrion,sastrion.com,Poland,,software_house,https://github.com/sastrion
+Spect,spect.team,Poland,,software_house,https://github.com/spect-team
+UpswingOps,upswingops.com,Poland,,software_house,https://github.com/UpswingOps
+Altera,altera.co,Poland,,software_house,https://github.com/Altera-co
+ThunderIT,thunderit.pl,Poland,,software_house,https://github.com/ThunderITpl
+Sybilla Technologies,sybillatechnologies.com,Poland,,software_house,https://github.com/sybilla
+Radio Uniwersytet,radiouniwersytet.pl,Poland,,software_house,https://github.com/radio-uniwersytet
+squareTec,squaretec.com,Poland,,software_house,https://github.com/squaretecpl
+fury_youtuber-_-streamer,312313212,Poland,,software_house,https://github.com/krxX-oss
+impSolutions,impsolutions.pl,Poland,,software_house,https://github.com/impSolutions
+Kazimierz Wielki University,ukw.edu.pl,Poland,,software_house,https://github.com/kazimierz-wielki-university
+Smart Coders,smartcoders.xyz,Poland,,software_house,https://github.com/Smart-Coders-HQ
+humante,humante.io,Poland,,software_house,https://github.com/humante
+OH! Studio,ohstudio.pl,Poland,,software_house,https://github.com/OH-Studio
+UTP University of Science and Technology,utp.edu.pl,Poland,,software_house,https://github.com/utp-bydgoszcz
+ITProjekt Bydgoszcz,itprojekt.co,Poland,,software_house,https://github.com/ITProjekt-Bydgoszcz
+EXOR Studios,exorstudios.com,Poland,,software_house,https://github.com/exorstudios
+teonite,teonite.com,Poland,,software_house,https://github.com/teonite
+Lendi Sp. z o.o.,lendi.pl,Poland,,software_house,https://github.com/finpack
+Hartwell Labs,hartwell-labs.pl,Poland,,software_house,https://github.com/Hartwell-Labs
+Mobile Applications Developers,mad.zut.edu.pl,Poland,,software_house,https://github.com/MADWI
+CVLab,cvlab.zut.edu.pl,Poland,,software_house,https://github.com/wizut-cvlab
+Coresender,coresender.com,Poland,,software_house,https://github.com/coresender
+Red Sky,red-sky.pl,Poland,,software_house,https://github.com/red-sky
+IVMS,ivms.online,Poland,,software_house,https://github.com/ivms-online
+STETTINER,stettiner.eu,Poland,,software_house,https://github.com/STETTINER
+Synteco,synteco.pl,Poland,,software_house,https://github.com/synteco
+Rafał Wrzeszcz - Wrzasq.pl,wrzasq.pl,Poland,,software_house,https://github.com/rafalwrzeszcz-wrzasqpl
+apptimia,apptimia.com,Poland,,software_house,https://github.com/Apptimia
+EvelanDev,evelanblog.pl,Poland,,software_house,https://github.com/EvelanDev
+ACT,act.zut.edu.pl,Poland,,software_house,https://github.com/ACT-ZUT
+Mediport Sp. z o.o.,mediport.pl,Poland,,software_house,https://github.com/Mediport
+PySzczek,pyszczek.org,Poland,,software_house,https://github.com/pyszczek
+Meelabs,meelabs.io,Poland,,software_house,https://github.com/Meelabs
+LenyTV,lenytv.pl,Poland,,software_house,https://github.com/LenyTV
+OPEN8,open8.co,Poland,,software_house,https://github.com/Open8
+Rafal Malujda Law Office,malujda.pl,Poland,,software_house,https://github.com/Rafal-Malujda-Law-Office
+SzoT (Szczecin ogarnia Technologie),szot.tech,Poland,,software_house,https://github.com/SzczecinTech
+Siatkarze dla Hospicjum,sdh.org.pl,Poland,,software_house,https://github.com/sdhorgpl
+Codeton Software,codeton.com,Poland,,software_house,https://github.com/codeton-software
+Codespot,codespot.pl,Poland,,software_house,https://github.com/codespot
+Szczecin Linux/Unix Users Group,szluug.org.pl,Poland,,software_house,https://github.com/szluug
+Simple Systems,simple-systems.pl,Poland,,software_house,https://github.com/simplesystems
+EdgeShape,edge-shape.com,Poland,,software_house,https://github.com/EdgeShape
+relike.net,relike.net,Poland,,software_house,https://github.com/relike-net
+BiuroRachunkoweSzczecin,taxes-group.pl,Poland,,software_house,https://github.com/BiuroRachunkoweSzczecin
+Onionful,onionful.com,Poland,,software_house,https://github.com/onionful
+Hectorsky Network,hectorsky.net,Poland,,software_house,https://github.com/hectorsky-network
+LepszyProjekt.pl,lepszyprojekt.pl,Poland,,software_house,https://github.com/LepszyProjekt
+ATEKTURA/,atektura.pl,Poland,,software_house,https://github.com/atektura
+Bialystok University of Technology Students Archive,pb.wvffle.net,Poland,,software_house,https://github.com/pb-students
+High on Pixels,highonpixels.com,Poland,,software_house,https://github.com/highonpixels
+slapps,slapps.pl,Poland,,software_house,https://github.com/slapps-pl
+NETBULLS,netbulls.io,Poland,,software_house,https://github.com/netbulls
+Handcrafted Labs,handcraftedmobile.com,Poland,,software_house,https://github.com/HandcraftedLabs
+GDL2 Design Studio,gdl2studio.pl,Poland,,software_house,https://github.com/gdl2studio
+polarbits,blog.polarbits.co,Poland,,software_house,https://github.com/polarbits
+ScrapeIt,scrapeit.io,Poland,,software_house,https://github.com/Scrapeit-io
+Celadonsoft,celadonsoft.com,Poland,Warsaw,agency,https://digitalagencynetwork.com/agency/celadonsoft/
+Performance Media,performance-media.co.uk,Poland,Warsaw,agency,https://digitalagencynetwork.com/agency/performance-media/
+Delante,delante.co,Poland,Warsaw,agency,https://digitalagencynetwork.com/agency/delante/
+Startup House,startup-house.com,Poland,Warsaw,agency,https://digitalagencynetwork.com/agency/startup-house/

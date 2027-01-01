@@ -1,395 +1,1003 @@
-name,website,country,type,source_url
-"Expensify, Inc",use.expensify.com,Germany,software_house,https://github.com/Expensify
-Zalando SE,tech.zalando.com,Germany,software_house,https://github.com/zalando
-Wix.com,wix.engineering,Germany,software_house,https://github.com/wix
-MTDV,mtdv.io,Germany,software_house,https://github.com/mtdvio
-IOTA,iota.org,Germany,software_house,https://github.com/iotaledger
-HelloFresh,hellofresh.com,Germany,software_house,https://github.com/hellofresh
-Fritzing,fritzing.org,Germany,software_house,https://github.com/fritzing
-SoundCloud,developers.soundcloud.com,Germany,software_house,https://github.com/soundcloud
-Doctolib,careers.doctolib.com,Germany,software_house,https://github.com/doctolib
-Yjs,yjs.dev,Germany,software_house,https://github.com/yjs
-ObjectBox,objectbox.io,Germany,software_house,https://github.com/objectbox
-Weaveworks,weaveworks.org,Germany,software_house,https://github.com/weaveworks
-Official Osmocom mirror,osmocom.org,Germany,software_house,https://github.com/osmocom
-Trade Republic,traderepublic.com,Germany,software_house,https://github.com/traderepublic
-N26,n26.com,Germany,software_house,https://github.com/n26
-Ecosia,ecosia.org,Germany,software_house,https://github.com/ecosia
-Papermerge DMS,papermerge.com,Germany,software_house,https://github.com/papermerge
-deSEC,desec.io,Germany,software_house,https://github.com/desec-io
-DLR Institute for Software Technology,dlr.de,Germany,software_house,https://github.com/DLR-SC
-GIS • OPS,gis-ops.com,Germany,software_house,https://github.com/gis-ops
-Technologiestiftung Berlin,technologiestiftung-berlin.de,Germany,software_house,https://github.com/technologiestiftung
-adjust,adjust.com,Germany,software_house,https://github.com/adjust
-LvB,quantlet.com,Germany,software_house,https://github.com/QuantLet
-Scalable Capital,scalable.capital,Germany,software_house,https://github.com/ScaCap
-Theatre.js,theatrejs.com,Germany,software_house,https://github.com/theatre-js
-GetYourGuide,getyourguide.com,Germany,software_house,https://github.com/getyourguide
-On,culture.on.com,Germany,software_house,https://github.com/onrunning
-PsychonautWiki,psychonautwiki.org,Germany,software_house,https://github.com/psychonautwiki
-c-base,c-base.org,Germany,software_house,https://github.com/c-base
-Gerrit Code Review,gerritcodereview.com,Germany,software_house,https://github.com/GerritCodeReview
-Mineiros.io,mineiros.io,Germany,software_house,https://github.com/mineiros-io
-ResearchGate,researchgate.net,Germany,software_house,https://github.com/researchgate
-Prototype Fund,prototypefund.de,Germany,software_house,https://github.com/prototypefund
-Bundesanstalt für Materialforschung und -prüfung,bam.de,Germany,software_house,https://github.com/BAMresearch
-Memex.Garden,memex.garden,Germany,software_house,https://github.com/memexgarden
-Kinvolk,kinvolk.io,Germany,software_house,https://github.com/kinvolk
-renoise,renoise.com,Germany,software_house,https://github.com/renoise
-BigchainDB,bigchaindb.com,Germany,software_house,https://github.com/bigchaindb
-Data Science for Social Good Berlin - DSSG Berlin,dssg-berlin.github.io,Germany,software_house,https://github.com/dssg-berlin
-Litentry,litentry.com,Germany,software_house,https://github.com/litentry
-Wikidata,wikidata.org,Germany,software_house,https://github.com/Wikidata
-Taxfix,taxfix.de,Germany,software_house,https://github.com/taxfix
-Görli Testnet,goerli.net,Germany,software_house,https://github.com/goerli
-Vanilo E-commerce,vanilo.io,Germany,software_house,https://github.com/vanilophp
-Creative Code Berlin,creativecode.berlin,Germany,software_house,https://github.com/CreativeCodeBerlin
-Security in Telecommunications,tu.berlin,Germany,software_house,https://github.com/fgsect
-DFKI-NLP,dfki.de,Germany,software_house,https://github.com/DFKI-NLP
-brocode,projects.brocode.sh,Germany,software_house,https://github.com/brocode
-SolidityLabs,soliditydeveloper.com,Germany,software_house,https://github.com/soliditylabs
-Greenkeeper,greenkeeper.io,Germany,software_house,https://github.com/greenkeeperio
-Hertie School Data Science Lab,hertie-school.org,Germany,software_house,https://github.com/hertie-data-science-lab
-UP42,up42.com,Germany,software_house,https://github.com/up42
-Theis Lab,helmholtz-munich.de,Germany,software_house,https://github.com/theislab
-Zhu Lab,lrg.tum.de,Germany,software_house,https://github.com/zhu-xlab
-TUM Developers,tum.app,Germany,software_house,https://github.com/TUM-Dev
-Celonis,celonis.com,Germany,software_house,https://github.com/celonis
-Sixt,sixt.com,Germany,software_house,https://github.com/Sixt
-mlr-org,mlr-org.com,Germany,software_house,https://github.com/mlr-org
-BMW Car IT GmbH,bmw-carit.de,Germany,software_house,https://github.com/bmwcarit
-TUM Applied Education Technologies,aet.cit.tum.de,Germany,software_house,https://github.com/ls1intum
-Technical University of Munich (TUM),tum.de,Germany,software_house,https://github.com/tum
-Nordcloud Engineering,nordcloud.com,Germany,software_house,https://github.com/nordcloud
-metal-stack,metal-stack.io,Germany,software_house,https://github.com/metal-stack
-"Chair of Geoinformatics, Technical University of Munich",asg.ed.tum.de,Germany,software_house,https://github.com/tum-gis
-TagSpaces,tagspaces.org,Germany,software_house,https://github.com/tagspaces
-Knauf Group,knauf.com,Germany,software_house,https://github.com/Knauf-Group
-Chaos Computer Club München,muc.ccc.de,Germany,software_house,https://github.com/muccc
-Accenture-Industry X / ESR Labs,accenture.com,Germany,software_house,https://github.com/esrlabs
-SoSy-Lab,sosy-lab.org,Germany,software_house,https://github.com/sosy-lab
-Dynamic Vision and Learning Group,dvl.in.tum.de,Germany,software_house,https://github.com/dvl-tum
-Deep NLP @ CIS - LMU,cisnlp.github.io,Germany,software_house,https://github.com/cisnlp
-BMW Group Cloud Data Hub,data.bmwgroup.com,Germany,software_house,https://github.com/bmw-cdh
-Cloudreach,cloudreach.com,Germany,software_house,https://github.com/cloudreach
-HiveDB,hivedb.dev,Germany,software_house,https://github.com/hivedb
-Open Source at the Bayerische Staatsbibliothek,digitale-sammlungen.de,Germany,software_house,https://github.com/dbmdz
-useblocks,useblocks.com,Germany,software_house,https://github.com/useblocks
-Clyso GmbH,clyso.com,Germany,software_house,https://github.com/clyso
-XING Developers,tech.xing.com,Germany,software_house,https://github.com/xing
-Mytheresa.com GmbH,mytheresa.com,Germany,software_house,https://github.com/mytheresa
-LMU Media Informatics Group,medien.ifi.lmu.de,Germany,software_house,https://github.com/mimuc
-tado GmbH,tado.com,Germany,software_house,https://github.com/tadodotcom
-Associate Professorship of Embedded Systems and Internet of Things,ce.cit.tum.de,Germany,software_house,https://github.com/tum-esi
-Multiscale Modeling of Fluid Materials,epc.ed.tum.de,Germany,software_house,https://github.com/tummfm
-Alyne,alyne.com,Germany,software_house,https://github.com/alyne
-Honeypot,honeypot.io,Germany,software_house,https://github.com/honeypotio
-TUM Chair of Computing in Civil and Building Engineering / Georg Nemetschek Institute,cee.ed.tum.de,Germany,software_house,https://github.com/tumcms
-Kuster Lab,kusterlab.org,Germany,software_house,https://github.com/kusterlab
-Chair of Renewable and Sustainable Energy Systems,ens.ei.tum.de,Germany,software_house,https://github.com/tum-ens
-HelmholtzAI-consultants-Munich,helmholtz.ai,Germany,software_house,https://github.com/HelmholtzAI-Consultants-Munich
-EGYM Playground,code.egym.de,Germany,software_house,https://github.com/egym-playground
-Personio,personio.com,Germany,software_house,https://github.com/personio
-TUM Chair of Traffic Engineering and Control,mos.ed.tum.de,Germany,software_house,https://github.com/TUM-VT
-FRAMOS,framos.com,Germany,software_house,https://github.com/framosimaging
-Development - Zeppelin GmbH,zeppelin.com,Germany,software_house,https://github.com/zepdev
-folivora.AI GmbH,folivora.ai,Germany,software_house,https://github.com/folivoraAI
-IDnow GmbH,idnow.io,Germany,software_house,https://github.com/idnowgmbh
-Ignitus,ignitus.org,Germany,software_house,https://github.com/Ignitus
-Freeletics,freeletics.com,Germany,software_house,https://github.com/freeletics
-Chair of  Network Architectures and Services,net.in.tum.de,Germany,software_house,https://github.com/tumi8
-WeDance Foundation,wedance.vip,Germany,software_house,https://github.com/we-dance
-MultiSafepay,multisafepay.com,Germany,software_house,https://github.com/MultiSafepay
-msg systems ag,msg.group,Germany,software_house,https://github.com/msg-systems
-Liquid Reply,liquidreply.com,Germany,software_house,https://github.com/Liquid-Reply
-Phoenix Robotics,phoenix.tum.de,Germany,software_house,https://github.com/tum-phoenix
-LaTeX4EI,latex4ei.de,Germany,software_house,https://github.com/latex4ei
-Comsysto Reply,comsystoreply.de,Germany,software_house,https://github.com/comsysto
-SimScale GmbH,simscale.com,Germany,software_house,https://github.com/SimScaleGmbH
-ConSol Software GmbH,labs.consol.de,Germany,software_house,https://github.com/ConSol
-Biomedical Statistics and Data Science @ LMU/HMGU Munich,bio-datascience.github.io,Germany,software_house,https://github.com/bio-datascience
-jambit GmbH,jambit.com,Germany,software_house,https://github.com/jambit
-Actyx AG,actyx.com,Germany,software_house,https://github.com/Actyx
-1001.digital,1001.digital,Germany,software_house,https://github.com/1001-digital
-Alexander Thamm GmbH,alexanderthamm.com,Germany,software_house,https://github.com/at-gmbh
-otto-ec,dev.otto.de,Germany,software_house,https://github.com/otto-ec
-Steinberg Media Technologies GmbH,steinberg.net,Germany,software_house,https://github.com/steinbergmedia
-Libre Solar Project,libre.solar,Germany,software_house,https://github.com/LibreSolar
-Kubermatic,kubermatic.com,Germany,software_house,https://github.com/kubermatic
-"Signal Processing (SP), Universität Hamburg",uhh.de,Germany,software_house,https://github.com/sp-uhh
-Voided Org,deepkit.io,Germany,software_house,https://github.com/voided-org
-Hamburg Bit-Bots,bit-bots.de,Germany,software_house,https://github.com/bit-bots
-LimeSurvey GmbH,limesurvey.org,Germany,software_house,https://github.com/LimeSurvey
-Institute of Control Systems - TUHH,tuhh.de,Germany,software_house,https://github.com/TUHH-ICS
-Fielmann Group,fielmann-group.com,Germany,software_house,https://github.com/fielmann-ag
-Tenzir,tenzir.com,Germany,software_house,https://github.com/tenzir
-Tricktresor,tricktresor.de,Germany,software_house,https://github.com/tricktresor
-InnoGames,innogames.com,Germany,software_house,https://github.com/innogames
-"Language Technology Group, Universität Hamburg (UHH)",inf.uni-hamburg.de,Germany,software_house,https://github.com/uhh-lt
-"TAMS, Dep. Informatics, Univ. Hamburg",tams.informatik.uni-hamburg.de,Germany,software_house,https://github.com/TAMS-Group
-ADI Trinamic,trinamic.com,Germany,software_house,https://github.com/trinamic
-HULKs,hulks.de,Germany,software_house,https://github.com/HULKs
-Bytro Labs GmbH,bytro.com,Germany,software_house,https://github.com/bytro
-FREENOWTech,free-now.com,Germany,software_house,https://github.com/freenowtech
-adjoe.io,adjoe.io,Germany,software_house,https://github.com/adjoeio
-freiheit.com technologies,freiheit.com,Germany,software_house,https://github.com/freiheit-com
-BIK test development c/o DIAS ,bitvtest.de,Germany,software_house,https://github.com/BIK-BITV
-HippoCampus Underwater Robotics,hippocampusrobotics.github.io,Germany,software_house,https://github.com/HippoCampusRobotics
-eBlocker,eblocker.org,Germany,software_house,https://github.com/eblocker
-globaldatanet,globaldatanet.com,Germany,software_house,https://github.com/globaldatanet
-Helmut-Schmidt-University - Institute of Automation,hsu-hh.de,Germany,software_house,https://github.com/hsu-aut
-Lobaro,lobaro.com,Germany,software_house,https://github.com/lobaro
-diva-e,diva-e.com,Germany,software_house,https://github.com/diva-e
-egnition-Hamburg e.V.,egnition.hamburg,Germany,software_house,https://github.com/egnitionHamburg
-AlchemyCMS - A Rails CMS Framework,alchemy-cms.com,Germany,software_house,https://github.com/AlchemyCMS
-AY Holding (public access),corporate.aboutyou.de,Germany,software_house,https://github.com/aboutyou
-Otto Group,ottogroup.com,Germany,software_house,https://github.com/ottogroup
-Leibniz-Institut für Medienforschung | Hans-Bredow-Institut,leibniz-hbi.de,Germany,software_house,https://github.com/Leibniz-HBI
-Die Techniker,tk.de,Germany,software_house,https://github.com/DieTechniker
-Jung von Matt TECH,jvm.tech,Germany,software_house,https://github.com/jungvonmatt
-Holunda,holunda.io,Germany,software_house,https://github.com/holunda-io
-Factorial,factorial.io,Germany,software_house,https://github.com/factorial-io
-Aclue GmbH,aclue.de,Germany,software_house,https://github.com/aclue-de
-FINANZCHECK.de,finanzcheck.de,Germany,software_house,https://github.com/finanzcheck
-Hapag-Lloyd AG,hapag-lloyd.com,Germany,software_house,https://github.com/Hapag-Lloyd
-Baqend GmbH,speedkit.com,Germany,software_house,https://github.com/Baqend
-Storm Reply GmbH,reply.com,Germany,software_house,https://github.com/stormreply
-4Players GmbH,4players.io,Germany,software_house,https://github.com/4Players
-Qubit,qubit.com,Germany,software_house,https://github.com/qubitdigital
-Staats- und Universitätsbibliothek Carl von Ossietzky,sub.uni-hamburg.de,Germany,software_house,https://github.com/subhh
-Crytek,crytek.com,Germany,software_house,https://github.com/CRYTEK
-DVAG,dvag.de,Germany,software_house,https://github.com/dvag
-European Central Bank,ecb.europa.eu,Germany,software_house,https://github.com/european-central-bank
-BIAN,bian.org,Germany,software_house,https://github.com/bian-official
-KfW Bankengruppe,kfw.de,Germany,software_house,https://github.com/openkfw
-Elemica,elemica.com,Germany,software_house,https://github.com/elemica
-Text Technology Lab,texttechnologylab.org,Germany,software_house,https://github.com/texttechnologylab
-ioki,ioki.engineering,Germany,software_house,https://github.com/ioki-mobility
-Frankfurt University Library,ub.uni-frankfurt.de,Germany,software_house,https://github.com/ubffm
-DAENET GmbH,daenet.de,Germany,software_house,https://github.com/daenetCorporation
-DE-CIX,de-cix.net,Germany,software_house,https://github.com/DE-CIX
-Scaletech,scaletech.xyz,Germany,software_house,https://github.com/team-scaletech
-"Institute of Medical Informatics (IMI), Goethe-University / University Hospital Frankfurt",imi-frankfurt.de,Germany,software_house,https://github.com/imi-frankfurt
-MESO,meso.design,Germany,software_house,https://github.com/meso-unimpressed
-FRESNA,fias.uni-frankfurt.de,Germany,software_house,https://github.com/FRESNA
-Hackerspace Ffm e.V.,hackerspace-ffm.de,Germany,software_house,https://github.com/hackffm
-Specialised Information Service Biodiversity,biofid.de,Germany,software_house,https://github.com/FID-Biodiversity
-HydrologyFrankfurt,uni-frankfurt.de,Germany,software_house,https://github.com/HydrologyFrankfurt
-DoWell True Moments UX Living Lab,dowellresearch.se,Germany,software_house,https://github.com/DowellLivingLab
-TrustSource,trustsource.io,Germany,software_house,https://github.com/TrustSource
-COBI.Bike,bosch-ebike.com,Germany,software_house,https://github.com/cobi-bike
-Comwrap Reply,comwrap.com,Germany,software_house,https://github.com/comwrap
-creditshelf Aktiengesellschaft,creditshelf.com,Germany,software_house,https://github.com/creditshelf
-LIVA Cloud & EMS,livapms.com,Germany,software_house,https://github.com/LIVA-PMS
-Wobbly.me,wobbly.me,Germany,software_house,https://github.com/wbbly
-Seven Ducks,elysian-eclipse.com,Germany,software_house,https://github.com/SevenDucks
-portagon GmbH,portagon.com,Germany,software_house,https://github.com/portagon
-Sitewards,sitewards.com,Germany,software_house,https://github.com/sitewards
-1xINTERNET,1xinternet.de,Germany,software_house,https://github.com/1xINTERNET
-neurocode I/O GmbH,neurocode.ai,Germany,software_house,https://github.com/neurocode-io
-Digitale Faust-Edition,faustedition.net,Germany,software_house,https://github.com/faustedition
-Axitera GmbH,axitera.de,Germany,software_house,https://github.com/axitera
-INFOMOTION GmbH,infomotion.de,Germany,software_house,https://github.com/INFOMOTION
-Nuclicore,nuclicore.com,Germany,software_house,https://github.com/nuclicore
-Commerzbank AG,commerzbank.com,Germany,software_house,https://github.com/commerzbank
-Shopgate,developer.shopgate.com,Germany,software_house,https://github.com/shopgate
-HeBIS-Verbundzentrale,hebis.de,Germany,software_house,https://github.com/HeBIS-VZ
-LOGS SDMS TEAM,logs.sciy.com,Germany,software_house,https://github.com/magic-angle
-Lufthansa Group Flight Operations,lufthansa.com,Germany,software_house,https://github.com/lufthansa-group-flight-operations
-chaanz,chaanz.com,Germany,software_house,https://github.com/chaanzapp
-Dreimannzelt GmbH,dreimannzelt.de,Germany,software_house,https://github.com/dreimannzelt
-GESIS – Leibniz Institute for the Social Sciences,gesis.org,Germany,software_house,https://github.com/gesiscss
-Bareos GmbH & Co. KG,bareos.com,Germany,software_house,https://github.com/bareos
-empira Software,empira.de,Germany,software_house,https://github.com/empira
-AMBOSS,amboss.com,Germany,software_house,https://github.com/amboss-mededu
-ILIAS e-Learning,ilias.de,Germany,software_house,https://github.com/ILIAS-eLearning
-lise GmbH,lise.de,Germany,software_house,https://github.com/lisegmbh
-grandcentrix GmbH,grandcentrix.net,Germany,software_house,https://github.com/grandcentrix
-Trusted Shops SE,trustedshops.com,Germany,software_house,https://github.com/trustedshops
-WDR data,data.wdr.de,Germany,software_house,https://github.com/wdr-data
-aim42 - architecture improvement,aim42.org,Germany,software_house,https://github.com/aim42
-Railslove,railslove.com,Germany,software_house,https://github.com/railslove
-1NCE,1nce.com,Germany,software_house,https://github.com/1NCE-GmbH
-Westdeutscher Rundfunk,www1.wdr.de,Germany,software_house,https://github.com/WestdeutscherRundfunkKoeln
-iosphere GmbH,iosphere.de,Germany,software_house,https://github.com/iosphere
-Alkacon Software,alkacon.com,Germany,software_house,https://github.com/alkacon
-"Institut für Digital Humanities, Universität zu Köln",idh.uni-koeln.de,Germany,software_house,https://github.com/DH-Cologne
-CIRE TH Köln,th-koeln.de,Germany,software_house,https://github.com/cire-thk
-inmation,inmation.com,Germany,software_house,https://github.com/inmation
-Köln API,wiki.koelnapi.de,Germany,software_house,https://github.com/KoelnAPI
-VedaWeb Project,vedaweb.uni-koeln.de,Germany,software_house,https://github.com/VedaWebProject
-Placetel,placetel.de,Germany,software_house,https://github.com/Placetel
-IR Group at Technische Hochschule Köln,ir.web.th-koeln.de,Germany,software_house,https://github.com/irgroup
-RE:GmbH,re-digital.io,Germany,software_house,https://github.com/re-gmbh
-SigiDoc,sigidoc.huma-num.fr,Germany,software_house,https://github.com/SigiDoc
-ebf GmbH,ebf.com,Germany,software_house,https://github.com/ebf
-ArangoGraph Insights Platform,cloud.arangodb.com,Germany,software_house,https://github.com/arangodb-managed
-ZB MED - Information Center for Life Sciences,zbmed.de,Germany,software_house,https://github.com/zbmed
-CompetenceCenter E-Learning - University of Cologne,elearning.uni-koeln.de,Germany,software_house,https://github.com/cce-uzk
-IS3UniCologne,is3.uni-koeln.de,Germany,software_house,https://github.com/IS3UniCologne
-Dembach Goo Informatik GmbH & Co. KG,dg-i.net,Germany,software_house,https://github.com/dg-i
-NeuraByte Labs,neurabytelabs.com,Germany,software_house,https://github.com/neurabytelabs
-"Department for Research Methods and Experimental Psychology, University of Cologne",methexp.uni-koeln.de,Germany,software_house,https://github.com/methexp
-Knowsbest,knowsbest.com,Germany,software_house,https://github.com/knowsbest
-ESL Gaming GmbH,about.eslgaming.com,Germany,software_house,https://github.com/ESLGaming
-Automatic indexing of the prometheus image archive,prometheus-bildarchiv.de,Germany,software_house,https://github.com/perseus-a
-Galaxy Cats,galaxycats.com,Germany,software_house,https://github.com/galaxycats
-CLOUDPILOTS Software & Consulting GmbH,cloudpilots.com,Germany,software_house,https://github.com/cloudpilots
-Dushan Wegner,mehreinfach.de,Germany,software_house,https://github.com/mehreinfach
-NOVUM-RGI,novum-rgi.com,Germany,software_house,https://github.com/novumrgi
-BotTalk,bottalk.de,Germany,software_house,https://github.com/bottalk
-n8n - Workflow Automation,n8n.io,Germany,software_house,https://github.com/n8n-io
-Academind,academind.com,Germany,software_house,https://github.com/academind
-SAP,opensource.sap.com,Germany,software_house,https://github.com/SAP
-CompVis - Computer Vision and Learning LMU Munich,ommer-lab.com,Germany,software_house,https://github.com/CompVis
-SAP Samples,developers.sap.com,Germany,software_house,https://github.com/SAP-samples
-OpenCloud,opencloud.eu,Germany,software_house,https://github.com/opencloud-eu
-Ory,ory.com,Germany,software_house,https://github.com/ory
-LocalSend,localsend.org,Germany,software_house,https://github.com/localsend
-Cryptomator,cryptomator.org,Germany,software_house,https://github.com/cryptomator
-DeepL,deepl.com,Germany,software_house,https://github.com/DeepL
-deepset,deepset.ai,Germany,software_house,https://github.com/deepset-ai
-Safe Labs GmbH,safe.global,Germany,software_house,https://github.com/safe-global
-libimobiledevice,libimobiledevice.org,Germany,software_house,https://github.com/libimobiledevice
-openHAB,openhab.org,Germany,software_house,https://github.com/openhab
-Bundesstelle für Open Data,bund.dev,Germany,software_house,https://github.com/bundesAPI
-Aternos,aternos.org,Germany,software_house,https://github.com/aternosorg
-AutoML-Freiburg-Hannover,automl.org,Germany,software_house,https://github.com/automl
-Vaadin,vaadin.com,Germany,software_house,https://github.com/vaadin
-Hetzner Cloud,console.hetzner.com,Germany,software_house,https://github.com/hetznercloud
-PyG,pyg.org,Germany,software_house,https://github.com/pyg-team
-Slint,slint.dev,Germany,software_house,https://github.com/slint-ui
-Ubiquitous Knowledge Processing Lab,ukp.tu-darmstadt.de,Germany,software_house,https://github.com/UKPLab
-Beyond Code,beyondco.de,Germany,software_house,https://github.com/beyondcode
-Composer,getcomposer.org,Germany,software_house,https://github.com/composer
-prefix.dev,prefix.dev,Germany,software_house,https://github.com/prefix-dev
-mailcow,mailcow.email,Germany,software_house,https://github.com/mailcow
-Deta,deta.surf,Germany,software_house,https://github.com/deta
-Manjaro Linux,manjaro.org,Germany,software_house,https://github.com/manjaro
-Nord,nordtheme.com,Germany,software_house,https://github.com/nordtheme
-Deutsche Telekom Security GmbH,security.telekom.com,Germany,software_house,https://github.com/telekom-security
-Needle,needle.tools,Germany,software_house,https://github.com/needle-tools
-GitButler,gitbutler.com,Germany,software_house,https://github.com/gitbutlerapp
-GIScience Research Group and HeiGIT,uni-heidelberg.de,Germany,software_house,https://github.com/GIScience
-Tuist,tuist.dev,Germany,software_house,https://github.com/tuist
-Graylog,graylog.com,Germany,software_house,https://github.com/Graylog2
-dltHub,dlthub.com,Germany,software_house,https://github.com/dlt-hub
-DerpFest AOSP,derpfest.org,Germany,software_house,https://github.com/DerpFest-AOSP
-Bootstrap Academy,bootstrap.academy,Germany,software_house,https://github.com/Bootstrap-Academy
-openmediavault,openmediavault.org,Germany,software_house,https://github.com/openmediavault
-OpenScan,openscan.eu,Germany,software_house,https://github.com/OpenScan-org
-Tutorials By Kaupenjoe,kaupenjoe.net,Germany,software_house,https://github.com/Tutorials-By-Kaupenjoe
-Macro Deck,macro-deck.app,Germany,software_house,https://github.com/Macro-Deck-App
-Magisk Module Repo Loader,repo.mmrl.dev,Germany,software_house,https://github.com/MMRLApp
-Gardener,gardener.cloud,Germany,software_house,https://github.com/gardener
-SumUp,sumup.com,Germany,software_house,https://github.com/sumup
-Hanko,hanko.io,Germany,software_house,https://github.com/teamhanko
-AWS Fundamentals,awsfundamentals.com,Germany,software_house,https://github.com/awsfundamentals-hq
-Merck KGaA,merckgroup.com,Germany,software_house,https://github.com/merckgroup
-PreMiD,premid.app,Germany,software_house,https://github.com/PreMiD
-Universitätsbibliothek Mannheim,bib.uni-mannheim.de,Germany,software_house,https://github.com/UB-Mannheim
-Oraios AI,oraios-ai.de,Germany,software_house,https://github.com/oraios
-bitsCrunch,bitscrunch.com,Germany,software_house,https://github.com/bitscrunch-protocol
-Zettlr,zettlr.com,Germany,software_house,https://github.com/Zettlr
-CCBlueX,ccbluex.net,Germany,software_house,https://github.com/CCBlueX
-Angular Architects,angulararchitects.io,Germany,software_house,https://github.com/angular-architects
-ioBroker,iobroker.com,Germany,software_house,https://github.com/ioBroker
-RedGIFs,redgifs.com,Germany,software_house,https://github.com/Redgifs
-Zauberzeug GmbH,zauberzeug.com,Germany,software_house,https://github.com/zauberzeug
-Ververica,ververica.com,Germany,software_house,https://github.com/ververica
-Porsche AG and Subsidiaries,opensource.porsche.com,Germany,software_house,https://github.com/porscheofficial
-UFR Robot Learning,rl.uni-freiburg.de,Germany,software_house,https://github.com/robot-learning-freiburg
-Edgeless Systems,edgeless.systems,Germany,software_house,https://github.com/edgelesssys
-preCICE,precice.org,Germany,software_house,https://github.com/precice
-Travis CI,travis-ci.com,Germany,software_house,https://github.com/travis-ci
-codecentric AG,blog.codecentric.de,Germany,software_house,https://github.com/codecentric
-gematik GmbH,gematik.de,Germany,software_house,https://github.com/gematik
-Volla,volla.online,Germany,software_house,https://github.com/HelloVolla
-Söding Lab,mpinat.mpg.de,Germany,software_house,https://github.com/soedinglab
-Formbricks,formbricks.com,Germany,software_house,https://github.com/formbricks
-Open Source Economics,open-econ.org,Germany,software_house,https://github.com/OpenSourceEconomics
-The Hermit Operating System,hermit-os.org,Germany,software_house,https://github.com/hermit-os
-Hyperion Project,hyperion-project.org,Germany,software_house,https://github.com/hyperion-project
-TypeWhisper,typewhisper.com,Germany,software_house,https://github.com/TypeWhisper
-Stocknear,stocknear.com,Germany,software_house,https://github.com/stocknear
-the native web,thenativeweb.io,Germany,software_house,https://github.com/thenativeweb
-OpenAstroTech,openastrotech.com,Germany,software_house,https://github.com/OpenAstroTech
-Websites Au,websitesau.au,Germany,agency,https://digitalagencynetwork.com/agency/websites-au/
-Major Tom,hubs.ly,Germany,agency,https://digitalagencynetwork.com/agency/major-tom/
-Creative Navy,interface-design.co.uk,Germany,agency,https://digitalagencynetwork.com/agency/creative-navy/
-Metabrand,metabrand.digital,Germany,agency,https://digitalagencynetwork.com/agency/metabrand/
-PANORAMA3000,p3000.net,Germany,agency,https://digitalagencynetwork.com/agency/panorama3000/
-Uhura Digital,uhura.de,Germany,agency,https://digitalagencynetwork.com/agency/uhura-digital/
-LOOP,agentur-loop.com,Germany,agency,https://digitalagencynetwork.com/agency/loop/
-LODE,likelode.com,Germany,agency,https://digitalagencynetwork.com/agency/lode/
-Elespacio,elespacio.net,Germany,agency,https://digitalagencynetwork.com/agency/elespacio/
-Bleech,bleech.de,Germany,agency,https://digitalagencynetwork.com/agency/bleech/
-Muhlert Digital,muhlertdigital.com,Germany,agency,https://digitalagencynetwork.com/agency/muhlert-digital/
-mimosa,mimosaagency.com,Germany,agency,https://digitalagencynetwork.com/agency/mimosa-agency/
-MONSOON Digital Marketing,monsoon.agency,Germany,agency,https://digitalagencynetwork.com/agency/monsoon-digital-marketing/
-LAUDO Designagentur,lau.do,Germany,agency,https://digitalagencynetwork.com/agency/laudo-designagentur/
-Ingold Solutions,ingoldsolutions.com,Germany,agency,https://digitalagencynetwork.com/agency/ingold-solutions/
-Mission Viral,missionviral.de,Germany,agency,https://digitalagencynetwork.com/agency/mission-viral/
-Alex Media,alexmedia.net,Germany,agency,https://digitalagencynetwork.com/agency/alex-media/
-Netgenerator,netgenerator.de,Germany,agency,https://digitalagencynetwork.com/agency/netgenerator/
-gnarles media,gnarlesmedia.com,Germany,agency,https://digitalagencynetwork.com/agency/gnarles-media/
-ENKIME,enkime.de,Germany,agency,https://digitalagencynetwork.com/agency/enkime/
-CRU Brand Consultancy,madebycru.com,Germany,agency,https://digitalagencynetwork.com/agency/cru-brand-consultancy/
-Abracadabra,abracadabra.work,Germany,agency,https://digitalagencynetwork.com/agency/abracadabra/
-House of Friends Studio,hof-studio.com,Germany,agency,https://digitalagencynetwork.com/agency/house-of-friends-studio/
-Impltech,impltech.de,Germany,agency,https://digitalagencynetwork.com/agency/impltech/
-studio~humm,studiohumm.com,Germany,agency,https://digitalagencynetwork.com/agency/studiohumm/
-Mirage,thisismirage.com,Germany,agency,https://digitalagencynetwork.com/agency/mirage/
-Studio MAWA,studiomawa.com,Germany,agency,https://digitalagencynetwork.com/agency/studio-mawa/
-eobiont GmbH,eobiont.de,Germany,agency,https://digitalagencynetwork.com/agency/eobiont-gmbh/
-Qlaunch,qlaunch.de,Germany,agency,https://digitalagencynetwork.com/agency/qlaunch/
-solutions.io,solutions.io,Germany,agency,https://digitalagencynetwork.com/agency/solutions-io/
-SlowLettuce,slowlettuce.io,Germany,agency,https://digitalagencynetwork.com/agency/slowlettuce/
-Altitude,the-altitude.de,Germany,agency,https://digitalagencynetwork.com/agency/altitude/
-Baubauwerk,baubauwerk.com,Germany,agency,https://digitalagencynetwork.com/agency/baubauwerk/
-achso! Creative,achso.media,Germany,agency,https://digitalagencynetwork.com/agency/achso-creative/
-Mobiteam,mobiteam.de,Germany,agency,https://digitalagencynetwork.com/agency/mobiteam/
-IT Monks,itmonks.com,Germany,agency,https://digitalagencynetwork.com/agency/it-monks/
-apriori pr und marketing,aprioripr.com,Germany,agency,https://digitalagencynetwork.com/agency/apriori-pr-und-marketing/
-revision6,revision6.com,Germany,agency,https://digitalagencynetwork.com/agency/revision6/
-valantic,valantic.com,Germany,agency,https://digitalagencynetwork.com/agency/valantic/
-8reasons Digital,8-reasons.com,Germany,agency,https://digitalagencynetwork.com/agency/8reasons-digital/
-MVST,mvst.co,Germany,agency,https://digitalagencynetwork.com/agency/mvst/
-SnipClip die digitale Fabrik,snipclip.com,Germany,agency,https://digitalagencynetwork.com/agency/snipclip-die-digitale-fabrik/
-Mochatouch,mochatouch.de,Germany,agency,https://digitalagencynetwork.com/agency/mochatouch/
-COCO Content Marketing,coco-content-marketing.de,Germany,agency,https://digitalagencynetwork.com/agency/coco-content-marketing/
-RedStreetMedia,redstreetmedia.com,Germany,agency,https://digitalagencynetwork.com/agency/redstreetmedia/
-Zengrowth,zengrowth.de,Germany,agency,https://digitalagencynetwork.com/agency/zengrowth/
-WeThink Nordic,wethinknordic.com,Germany,agency,https://digitalagencynetwork.com/agency/wethink-nordic/
-L+R,levinriegner.com,Germany,agency,https://digitalagencynetwork.com/agency/lr/
-Not selling liquid,notsellingliquid.com,Germany,agency,https://digitalagencynetwork.com/agency/not-selling-liquid/
-WeThink Social,wethinksocial.dk,Germany,agency,https://digitalagencynetwork.com/agency/wethink-social/
-inBeat Agency,inbeat.agency,Germany,agency,https://digitalagencynetwork.com/agency/inbeat-agency/
-Simple Web Solutions,simplewebsolutions.com,Germany,agency,https://digitalagencynetwork.com/agency/simple-web-solutions/
-Xfive,xfive.co,Germany,agency,https://digitalagencynetwork.com/agency/xfive/
-VALMAX,valmax.agency,Germany,agency,https://digitalagencynetwork.com/agency/valmax-digital/
-Clockwork Agency,clockwork.com.tr,Germany,agency,https://digitalagencynetwork.com/agency/clockwork-agency/
-The Influencer Marketing Factory,theinfluencermarketingfactory.com,Germany,agency,https://digitalagencynetwork.com/agency/the-influencer-marketing-factory/
-Smartkid,smartkid.agency,Germany,agency,https://digitalagencynetwork.com/agency/smartkid/
-ddip,ddip.co,Germany,agency,https://digitalagencynetwork.com/agency/ddip/
-SEOART,seoart.com,Germany,agency,https://digitalagencynetwork.com/agency/seoart/
-Marketing Deck,marketingdeck.com,Germany,agency,https://digitalagencynetwork.com/agency/marketing-deck/
-Clicks&#039;us Digital,clicksus.com,Germany,agency,https://digitalagencynetwork.com/agency/clicksus-digital/
-Osom Studio,osomstudio.com,Germany,agency,https://digitalagencynetwork.com/agency/osom-studio/
-Evolut,evolutagency.com,Germany,agency,https://digitalagencynetwork.com/agency/evolut-agency/
-Brights,brights.io,Germany,agency,https://digitalagencynetwork.com/agency/brights/
-Twistag,twistag.com,Germany,agency,https://digitalagencynetwork.com/agency/twistag/
-TEAM99,team99.it,Germany,agency,https://digitalagencynetwork.com/agency/team99/
-Zedrox Technologies,zedrox.nl,Germany,agency,https://digitalagencynetwork.com/agency/zedrox-technologies/
-Glimpse,theglimpseproject.com,Germany,agency,https://digitalagencynetwork.com/agency/glimpse/
-Creatives Data,creativesdata.com,Germany,agency,https://digitalagencynetwork.com/agency/creatives-data/
-FLUID,fluid.tv,Germany,agency,https://digitalagencynetwork.com/agency/fluid/
-Holini,holini.com,Germany,agency,https://digitalagencynetwork.com/agency/holini/
-The Growth Syndicate,thegrowthsyndicate.com,Germany,agency,https://digitalagencynetwork.com/agency/the-growth-syndicate/
-Grumspot,grumspot.com,Germany,agency,https://digitalagencynetwork.com/agency/grumspot/
-digitall,digitall.gr,Germany,agency,https://digitalagencynetwork.com/agency/digitall/
-Kollective,kollective.agency,Germany,agency,https://digitalagencynetwork.com/agency/kollective/
-Whello,whello.com,Germany,agency,https://digitalagencynetwork.com/agency/whello/
-FinancialMarkets.media,financialmarkets.media,Germany,agency,https://digitalagencynetwork.com/agency/financialmarkets-media/
-Vivian Agency,vivianagency.com,Germany,agency,https://digitalagencynetwork.com/agency/vivian-agency/
-eDesign Interactive,edesigninteractive.com,Germany,agency,https://digitalagencynetwork.com/agency/edesign-interactive/
+name,website,country,city,type,source_url
+"Expensify, Inc",use.expensify.com,Germany,,software_house,https://github.com/Expensify
+Zalando SE,tech.zalando.com,Germany,,software_house,https://github.com/zalando
+Wix.com,wix.engineering,Germany,,software_house,https://github.com/wix
+MTDV,mtdv.io,Germany,,software_house,https://github.com/mtdvio
+IOTA,iota.org,Germany,,software_house,https://github.com/iotaledger
+HelloFresh,hellofresh.com,Germany,,software_house,https://github.com/hellofresh
+Fritzing,fritzing.org,Germany,,software_house,https://github.com/fritzing
+SoundCloud,developers.soundcloud.com,Germany,,software_house,https://github.com/soundcloud
+Doctolib,careers.doctolib.com,Germany,,software_house,https://github.com/doctolib
+Yjs,yjs.dev,Germany,,software_house,https://github.com/yjs
+ObjectBox,objectbox.io,Germany,,software_house,https://github.com/objectbox
+Weaveworks,weaveworks.org,Germany,,software_house,https://github.com/weaveworks
+Official Osmocom mirror,osmocom.org,Germany,,software_house,https://github.com/osmocom
+Trade Republic,traderepublic.com,Germany,,software_house,https://github.com/traderepublic
+N26,n26.com,Germany,,software_house,https://github.com/n26
+Ecosia,ecosia.org,Germany,,software_house,https://github.com/ecosia
+Papermerge DMS,papermerge.com,Germany,,software_house,https://github.com/papermerge
+deSEC,desec.io,Germany,,software_house,https://github.com/desec-io
+DLR Institute for Software Technology,dlr.de,Germany,,software_house,https://github.com/DLR-SC
+GIS • OPS,gis-ops.com,Germany,,software_house,https://github.com/gis-ops
+Technologiestiftung Berlin,technologiestiftung-berlin.de,Germany,,software_house,https://github.com/technologiestiftung
+adjust,adjust.com,Germany,,software_house,https://github.com/adjust
+LvB,quantlet.com,Germany,,software_house,https://github.com/QuantLet
+Scalable Capital,scalable.capital,Germany,,software_house,https://github.com/ScaCap
+Theatre.js,theatrejs.com,Germany,,software_house,https://github.com/theatre-js
+GetYourGuide,getyourguide.com,Germany,,software_house,https://github.com/getyourguide
+On,culture.on.com,Germany,,software_house,https://github.com/onrunning
+PsychonautWiki,psychonautwiki.org,Germany,,software_house,https://github.com/psychonautwiki
+c-base,c-base.org,Germany,,software_house,https://github.com/c-base
+Gerrit Code Review,gerritcodereview.com,Germany,,software_house,https://github.com/GerritCodeReview
+Mineiros.io,mineiros.io,Germany,,software_house,https://github.com/mineiros-io
+ResearchGate,researchgate.net,Germany,,software_house,https://github.com/researchgate
+Prototype Fund,prototypefund.de,Germany,,software_house,https://github.com/prototypefund
+Bundesanstalt für Materialforschung und -prüfung,bam.de,Germany,,software_house,https://github.com/BAMresearch
+Memex.Garden,memex.garden,Germany,,software_house,https://github.com/memexgarden
+Kinvolk,kinvolk.io,Germany,,software_house,https://github.com/kinvolk
+renoise,renoise.com,Germany,,software_house,https://github.com/renoise
+BigchainDB,bigchaindb.com,Germany,,software_house,https://github.com/bigchaindb
+Data Science for Social Good Berlin - DSSG Berlin,dssg-berlin.github.io,Germany,,software_house,https://github.com/dssg-berlin
+Litentry,litentry.com,Germany,,software_house,https://github.com/litentry
+Wikidata,wikidata.org,Germany,,software_house,https://github.com/Wikidata
+Taxfix,taxfix.de,Germany,,software_house,https://github.com/taxfix
+Görli Testnet,goerli.net,Germany,,software_house,https://github.com/goerli
+Vanilo E-commerce,vanilo.io,Germany,,software_house,https://github.com/vanilophp
+Creative Code Berlin,creativecode.berlin,Germany,,software_house,https://github.com/CreativeCodeBerlin
+Security in Telecommunications,tu.berlin,Germany,,software_house,https://github.com/fgsect
+DFKI-NLP,dfki.de,Germany,,software_house,https://github.com/DFKI-NLP
+brocode,projects.brocode.sh,Germany,,software_house,https://github.com/brocode
+SolidityLabs,soliditydeveloper.com,Germany,,software_house,https://github.com/soliditylabs
+Greenkeeper,greenkeeper.io,Germany,,software_house,https://github.com/greenkeeperio
+Hertie School Data Science Lab,hertie-school.org,Germany,,software_house,https://github.com/hertie-data-science-lab
+UP42,up42.com,Germany,,software_house,https://github.com/up42
+Theis Lab,helmholtz-munich.de,Germany,,software_house,https://github.com/theislab
+Zhu Lab,lrg.tum.de,Germany,,software_house,https://github.com/zhu-xlab
+TUM Developers,tum.app,Germany,,software_house,https://github.com/TUM-Dev
+Celonis,celonis.com,Germany,,software_house,https://github.com/celonis
+Sixt,sixt.com,Germany,,software_house,https://github.com/Sixt
+mlr-org,mlr-org.com,Germany,,software_house,https://github.com/mlr-org
+BMW Car IT GmbH,bmw-carit.de,Germany,,software_house,https://github.com/bmwcarit
+TUM Applied Education Technologies,aet.cit.tum.de,Germany,,software_house,https://github.com/ls1intum
+Technical University of Munich (TUM),tum.de,Germany,,software_house,https://github.com/tum
+Nordcloud Engineering,nordcloud.com,Germany,,software_house,https://github.com/nordcloud
+metal-stack,metal-stack.io,Germany,,software_house,https://github.com/metal-stack
+"Chair of Geoinformatics, Technical University of Munich",asg.ed.tum.de,Germany,,software_house,https://github.com/tum-gis
+TagSpaces,tagspaces.org,Germany,,software_house,https://github.com/tagspaces
+Knauf Group,knauf.com,Germany,,software_house,https://github.com/Knauf-Group
+Chaos Computer Club München,muc.ccc.de,Germany,,software_house,https://github.com/muccc
+Accenture-Industry X / ESR Labs,accenture.com,Germany,,software_house,https://github.com/esrlabs
+SoSy-Lab,sosy-lab.org,Germany,,software_house,https://github.com/sosy-lab
+Dynamic Vision and Learning Group,dvl.in.tum.de,Germany,,software_house,https://github.com/dvl-tum
+Deep NLP @ CIS - LMU,cisnlp.github.io,Germany,,software_house,https://github.com/cisnlp
+BMW Group Cloud Data Hub,data.bmwgroup.com,Germany,,software_house,https://github.com/bmw-cdh
+Cloudreach,cloudreach.com,Germany,,software_house,https://github.com/cloudreach
+HiveDB,hivedb.dev,Germany,,software_house,https://github.com/hivedb
+Open Source at the Bayerische Staatsbibliothek,digitale-sammlungen.de,Germany,,software_house,https://github.com/dbmdz
+useblocks,useblocks.com,Germany,,software_house,https://github.com/useblocks
+Clyso GmbH,clyso.com,Germany,,software_house,https://github.com/clyso
+XING Developers,tech.xing.com,Germany,,software_house,https://github.com/xing
+Mytheresa.com GmbH,mytheresa.com,Germany,,software_house,https://github.com/mytheresa
+LMU Media Informatics Group,medien.ifi.lmu.de,Germany,,software_house,https://github.com/mimuc
+tado GmbH,tado.com,Germany,,software_house,https://github.com/tadodotcom
+Associate Professorship of Embedded Systems and Internet of Things,ce.cit.tum.de,Germany,,software_house,https://github.com/tum-esi
+Multiscale Modeling of Fluid Materials,epc.ed.tum.de,Germany,,software_house,https://github.com/tummfm
+Alyne,alyne.com,Germany,,software_house,https://github.com/alyne
+Honeypot,honeypot.io,Germany,,software_house,https://github.com/honeypotio
+TUM Chair of Computing in Civil and Building Engineering / Georg Nemetschek Institute,cee.ed.tum.de,Germany,,software_house,https://github.com/tumcms
+Kuster Lab,kusterlab.org,Germany,,software_house,https://github.com/kusterlab
+Chair of Renewable and Sustainable Energy Systems,ens.ei.tum.de,Germany,,software_house,https://github.com/tum-ens
+HelmholtzAI-consultants-Munich,helmholtz.ai,Germany,,software_house,https://github.com/HelmholtzAI-Consultants-Munich
+EGYM Playground,code.egym.de,Germany,,software_house,https://github.com/egym-playground
+Personio,personio.com,Germany,,software_house,https://github.com/personio
+TUM Chair of Traffic Engineering and Control,mos.ed.tum.de,Germany,,software_house,https://github.com/TUM-VT
+FRAMOS,framos.com,Germany,,software_house,https://github.com/framosimaging
+Development - Zeppelin GmbH,zeppelin.com,Germany,,software_house,https://github.com/zepdev
+folivora.AI GmbH,folivora.ai,Germany,,software_house,https://github.com/folivoraAI
+IDnow GmbH,idnow.io,Germany,,software_house,https://github.com/idnowgmbh
+Ignitus,ignitus.org,Germany,,software_house,https://github.com/Ignitus
+Freeletics,freeletics.com,Germany,,software_house,https://github.com/freeletics
+Chair of  Network Architectures and Services,net.in.tum.de,Germany,,software_house,https://github.com/tumi8
+WeDance Foundation,wedance.vip,Germany,,software_house,https://github.com/we-dance
+MultiSafepay,multisafepay.com,Germany,,software_house,https://github.com/MultiSafepay
+msg systems ag,msg.group,Germany,,software_house,https://github.com/msg-systems
+Liquid Reply,liquidreply.com,Germany,,software_house,https://github.com/Liquid-Reply
+Phoenix Robotics,phoenix.tum.de,Germany,,software_house,https://github.com/tum-phoenix
+LaTeX4EI,latex4ei.de,Germany,,software_house,https://github.com/latex4ei
+Comsysto Reply,comsystoreply.de,Germany,,software_house,https://github.com/comsysto
+SimScale GmbH,simscale.com,Germany,,software_house,https://github.com/SimScaleGmbH
+ConSol Software GmbH,labs.consol.de,Germany,,software_house,https://github.com/ConSol
+Biomedical Statistics and Data Science @ LMU/HMGU Munich,bio-datascience.github.io,Germany,,software_house,https://github.com/bio-datascience
+jambit GmbH,jambit.com,Germany,,software_house,https://github.com/jambit
+Actyx AG,actyx.com,Germany,,software_house,https://github.com/Actyx
+1001.digital,1001.digital,Germany,,software_house,https://github.com/1001-digital
+Alexander Thamm GmbH,alexanderthamm.com,Germany,,software_house,https://github.com/at-gmbh
+otto-ec,dev.otto.de,Germany,,software_house,https://github.com/otto-ec
+Steinberg Media Technologies GmbH,steinberg.net,Germany,,software_house,https://github.com/steinbergmedia
+Libre Solar Project,libre.solar,Germany,,software_house,https://github.com/LibreSolar
+Kubermatic,kubermatic.com,Germany,,software_house,https://github.com/kubermatic
+"Signal Processing (SP), Universität Hamburg",uhh.de,Germany,,software_house,https://github.com/sp-uhh
+Voided Org,deepkit.io,Germany,,software_house,https://github.com/voided-org
+Hamburg Bit-Bots,bit-bots.de,Germany,,software_house,https://github.com/bit-bots
+LimeSurvey GmbH,limesurvey.org,Germany,,software_house,https://github.com/LimeSurvey
+Institute of Control Systems - TUHH,tuhh.de,Germany,,software_house,https://github.com/TUHH-ICS
+Fielmann Group,fielmann-group.com,Germany,,software_house,https://github.com/fielmann-ag
+Tenzir,tenzir.com,Germany,,software_house,https://github.com/tenzir
+Tricktresor,tricktresor.de,Germany,,software_house,https://github.com/tricktresor
+InnoGames,innogames.com,Germany,,software_house,https://github.com/innogames
+"Language Technology Group, Universität Hamburg (UHH)",inf.uni-hamburg.de,Germany,,software_house,https://github.com/uhh-lt
+"TAMS, Dep. Informatics, Univ. Hamburg",tams.informatik.uni-hamburg.de,Germany,,software_house,https://github.com/TAMS-Group
+ADI Trinamic,trinamic.com,Germany,,software_house,https://github.com/trinamic
+HULKs,hulks.de,Germany,,software_house,https://github.com/HULKs
+Bytro Labs GmbH,bytro.com,Germany,,software_house,https://github.com/bytro
+FREENOWTech,free-now.com,Germany,,software_house,https://github.com/freenowtech
+adjoe.io,adjoe.io,Germany,,software_house,https://github.com/adjoeio
+freiheit.com technologies,freiheit.com,Germany,,software_house,https://github.com/freiheit-com
+BIK test development c/o DIAS ,bitvtest.de,Germany,,software_house,https://github.com/BIK-BITV
+HippoCampus Underwater Robotics,hippocampusrobotics.github.io,Germany,,software_house,https://github.com/HippoCampusRobotics
+eBlocker,eblocker.org,Germany,,software_house,https://github.com/eblocker
+globaldatanet,globaldatanet.com,Germany,,software_house,https://github.com/globaldatanet
+Helmut-Schmidt-University - Institute of Automation,hsu-hh.de,Germany,,software_house,https://github.com/hsu-aut
+Lobaro,lobaro.com,Germany,,software_house,https://github.com/lobaro
+diva-e,diva-e.com,Germany,,software_house,https://github.com/diva-e
+egnition-Hamburg e.V.,egnition.hamburg,Germany,,software_house,https://github.com/egnitionHamburg
+AlchemyCMS - A Rails CMS Framework,alchemy-cms.com,Germany,,software_house,https://github.com/AlchemyCMS
+AY Holding (public access),corporate.aboutyou.de,Germany,,software_house,https://github.com/aboutyou
+Otto Group,ottogroup.com,Germany,,software_house,https://github.com/ottogroup
+Leibniz-Institut für Medienforschung | Hans-Bredow-Institut,leibniz-hbi.de,Germany,,software_house,https://github.com/Leibniz-HBI
+Die Techniker,tk.de,Germany,,software_house,https://github.com/DieTechniker
+Jung von Matt TECH,jvm.tech,Germany,,software_house,https://github.com/jungvonmatt
+Holunda,holunda.io,Germany,,software_house,https://github.com/holunda-io
+Factorial,factorial.io,Germany,,software_house,https://github.com/factorial-io
+Aclue GmbH,aclue.de,Germany,,software_house,https://github.com/aclue-de
+FINANZCHECK.de,finanzcheck.de,Germany,,software_house,https://github.com/finanzcheck
+Hapag-Lloyd AG,hapag-lloyd.com,Germany,,software_house,https://github.com/Hapag-Lloyd
+Baqend GmbH,speedkit.com,Germany,,software_house,https://github.com/Baqend
+Storm Reply GmbH,reply.com,Germany,,software_house,https://github.com/stormreply
+4Players GmbH,4players.io,Germany,,software_house,https://github.com/4Players
+Qubit,qubit.com,Germany,,software_house,https://github.com/qubitdigital
+Staats- und Universitätsbibliothek Carl von Ossietzky,sub.uni-hamburg.de,Germany,,software_house,https://github.com/subhh
+Crytek,crytek.com,Germany,,software_house,https://github.com/CRYTEK
+DVAG,dvag.de,Germany,,software_house,https://github.com/dvag
+European Central Bank,ecb.europa.eu,Germany,,software_house,https://github.com/european-central-bank
+BIAN,bian.org,Germany,,software_house,https://github.com/bian-official
+KfW Bankengruppe,kfw.de,Germany,,software_house,https://github.com/openkfw
+Elemica,elemica.com,Germany,,software_house,https://github.com/elemica
+Text Technology Lab,texttechnologylab.org,Germany,,software_house,https://github.com/texttechnologylab
+ioki,ioki.engineering,Germany,,software_house,https://github.com/ioki-mobility
+Frankfurt University Library,ub.uni-frankfurt.de,Germany,,software_house,https://github.com/ubffm
+DAENET GmbH,daenet.de,Germany,,software_house,https://github.com/daenetCorporation
+DE-CIX,de-cix.net,Germany,,software_house,https://github.com/DE-CIX
+Scaletech,scaletech.xyz,Germany,,software_house,https://github.com/team-scaletech
+"Institute of Medical Informatics (IMI), Goethe-University / University Hospital Frankfurt",imi-frankfurt.de,Germany,,software_house,https://github.com/imi-frankfurt
+MESO,meso.design,Germany,,software_house,https://github.com/meso-unimpressed
+FRESNA,fias.uni-frankfurt.de,Germany,,software_house,https://github.com/FRESNA
+Hackerspace Ffm e.V.,hackerspace-ffm.de,Germany,,software_house,https://github.com/hackffm
+Specialised Information Service Biodiversity,biofid.de,Germany,,software_house,https://github.com/FID-Biodiversity
+HydrologyFrankfurt,uni-frankfurt.de,Germany,,software_house,https://github.com/HydrologyFrankfurt
+DoWell True Moments UX Living Lab,dowellresearch.se,Germany,,software_house,https://github.com/DowellLivingLab
+TrustSource,trustsource.io,Germany,,software_house,https://github.com/TrustSource
+COBI.Bike,bosch-ebike.com,Germany,,software_house,https://github.com/cobi-bike
+Comwrap Reply,comwrap.com,Germany,,software_house,https://github.com/comwrap
+creditshelf Aktiengesellschaft,creditshelf.com,Germany,,software_house,https://github.com/creditshelf
+LIVA Cloud & EMS,livapms.com,Germany,,software_house,https://github.com/LIVA-PMS
+Wobbly.me,wobbly.me,Germany,,software_house,https://github.com/wbbly
+Seven Ducks,elysian-eclipse.com,Germany,,software_house,https://github.com/SevenDucks
+portagon GmbH,portagon.com,Germany,,software_house,https://github.com/portagon
+Sitewards,sitewards.com,Germany,,software_house,https://github.com/sitewards
+1xINTERNET,1xinternet.de,Germany,,software_house,https://github.com/1xINTERNET
+neurocode I/O GmbH,neurocode.ai,Germany,,software_house,https://github.com/neurocode-io
+Digitale Faust-Edition,faustedition.net,Germany,,software_house,https://github.com/faustedition
+Axitera GmbH,axitera.de,Germany,,software_house,https://github.com/axitera
+INFOMOTION GmbH,infomotion.de,Germany,,software_house,https://github.com/INFOMOTION
+Nuclicore,nuclicore.com,Germany,,software_house,https://github.com/nuclicore
+Commerzbank AG,commerzbank.com,Germany,,software_house,https://github.com/commerzbank
+Shopgate,developer.shopgate.com,Germany,,software_house,https://github.com/shopgate
+HeBIS-Verbundzentrale,hebis.de,Germany,,software_house,https://github.com/HeBIS-VZ
+LOGS SDMS TEAM,logs.sciy.com,Germany,,software_house,https://github.com/magic-angle
+Lufthansa Group Flight Operations,lufthansa.com,Germany,,software_house,https://github.com/lufthansa-group-flight-operations
+chaanz,chaanz.com,Germany,,software_house,https://github.com/chaanzapp
+Dreimannzelt GmbH,dreimannzelt.de,Germany,,software_house,https://github.com/dreimannzelt
+GESIS – Leibniz Institute for the Social Sciences,gesis.org,Germany,,software_house,https://github.com/gesiscss
+Bareos GmbH & Co. KG,bareos.com,Germany,,software_house,https://github.com/bareos
+empira Software,empira.de,Germany,,software_house,https://github.com/empira
+AMBOSS,amboss.com,Germany,,software_house,https://github.com/amboss-mededu
+ILIAS e-Learning,ilias.de,Germany,,software_house,https://github.com/ILIAS-eLearning
+lise GmbH,lise.de,Germany,,software_house,https://github.com/lisegmbh
+grandcentrix GmbH,grandcentrix.net,Germany,,software_house,https://github.com/grandcentrix
+Trusted Shops SE,trustedshops.com,Germany,,software_house,https://github.com/trustedshops
+WDR data,data.wdr.de,Germany,,software_house,https://github.com/wdr-data
+aim42 - architecture improvement,aim42.org,Germany,,software_house,https://github.com/aim42
+Railslove,railslove.com,Germany,,software_house,https://github.com/railslove
+1NCE,1nce.com,Germany,,software_house,https://github.com/1NCE-GmbH
+Westdeutscher Rundfunk,www1.wdr.de,Germany,,software_house,https://github.com/WestdeutscherRundfunkKoeln
+iosphere GmbH,iosphere.de,Germany,,software_house,https://github.com/iosphere
+Alkacon Software,alkacon.com,Germany,,software_house,https://github.com/alkacon
+"Institut für Digital Humanities, Universität zu Köln",idh.uni-koeln.de,Germany,,software_house,https://github.com/DH-Cologne
+CIRE TH Köln,th-koeln.de,Germany,,software_house,https://github.com/cire-thk
+inmation,inmation.com,Germany,,software_house,https://github.com/inmation
+Köln API,wiki.koelnapi.de,Germany,,software_house,https://github.com/KoelnAPI
+VedaWeb Project,vedaweb.uni-koeln.de,Germany,,software_house,https://github.com/VedaWebProject
+Placetel,placetel.de,Germany,,software_house,https://github.com/Placetel
+IR Group at Technische Hochschule Köln,ir.web.th-koeln.de,Germany,,software_house,https://github.com/irgroup
+RE:GmbH,re-digital.io,Germany,,software_house,https://github.com/re-gmbh
+SigiDoc,sigidoc.huma-num.fr,Germany,,software_house,https://github.com/SigiDoc
+ebf GmbH,ebf.com,Germany,,software_house,https://github.com/ebf
+ArangoGraph Insights Platform,cloud.arangodb.com,Germany,,software_house,https://github.com/arangodb-managed
+ZB MED - Information Center for Life Sciences,zbmed.de,Germany,,software_house,https://github.com/zbmed
+CompetenceCenter E-Learning - University of Cologne,elearning.uni-koeln.de,Germany,,software_house,https://github.com/cce-uzk
+IS3UniCologne,is3.uni-koeln.de,Germany,,software_house,https://github.com/IS3UniCologne
+Dembach Goo Informatik GmbH & Co. KG,dg-i.net,Germany,,software_house,https://github.com/dg-i
+NeuraByte Labs,neurabytelabs.com,Germany,,software_house,https://github.com/neurabytelabs
+"Department for Research Methods and Experimental Psychology, University of Cologne",methexp.uni-koeln.de,Germany,,software_house,https://github.com/methexp
+Knowsbest,knowsbest.com,Germany,,software_house,https://github.com/knowsbest
+ESL Gaming GmbH,about.eslgaming.com,Germany,,software_house,https://github.com/ESLGaming
+Automatic indexing of the prometheus image archive,prometheus-bildarchiv.de,Germany,,software_house,https://github.com/perseus-a
+Galaxy Cats,galaxycats.com,Germany,,software_house,https://github.com/galaxycats
+CLOUDPILOTS Software & Consulting GmbH,cloudpilots.com,Germany,,software_house,https://github.com/cloudpilots
+Dushan Wegner,mehreinfach.de,Germany,,software_house,https://github.com/mehreinfach
+NOVUM-RGI,novum-rgi.com,Germany,,software_house,https://github.com/novumrgi
+BotTalk,bottalk.de,Germany,,software_house,https://github.com/bottalk
+n8n - Workflow Automation,n8n.io,Germany,,software_house,https://github.com/n8n-io
+Academind,academind.com,Germany,,software_house,https://github.com/academind
+SAP,opensource.sap.com,Germany,,software_house,https://github.com/SAP
+CompVis - Computer Vision and Learning LMU Munich,ommer-lab.com,Germany,,software_house,https://github.com/CompVis
+SAP Samples,developers.sap.com,Germany,,software_house,https://github.com/SAP-samples
+OpenCloud,opencloud.eu,Germany,,software_house,https://github.com/opencloud-eu
+Ory,ory.com,Germany,,software_house,https://github.com/ory
+LocalSend,localsend.org,Germany,,software_house,https://github.com/localsend
+Cryptomator,cryptomator.org,Germany,,software_house,https://github.com/cryptomator
+DeepL,deepl.com,Germany,,software_house,https://github.com/DeepL
+deepset,deepset.ai,Germany,,software_house,https://github.com/deepset-ai
+Safe Labs GmbH,safe.global,Germany,,software_house,https://github.com/safe-global
+libimobiledevice,libimobiledevice.org,Germany,,software_house,https://github.com/libimobiledevice
+openHAB,openhab.org,Germany,,software_house,https://github.com/openhab
+Bundesstelle für Open Data,bund.dev,Germany,,software_house,https://github.com/bundesAPI
+Aternos,aternos.org,Germany,,software_house,https://github.com/aternosorg
+AutoML-Freiburg-Hannover,automl.org,Germany,,software_house,https://github.com/automl
+Vaadin,vaadin.com,Germany,,software_house,https://github.com/vaadin
+Hetzner Cloud,console.hetzner.com,Germany,,software_house,https://github.com/hetznercloud
+PyG,pyg.org,Germany,,software_house,https://github.com/pyg-team
+Slint,slint.dev,Germany,,software_house,https://github.com/slint-ui
+Ubiquitous Knowledge Processing Lab,ukp.tu-darmstadt.de,Germany,,software_house,https://github.com/UKPLab
+Beyond Code,beyondco.de,Germany,,software_house,https://github.com/beyondcode
+Composer,getcomposer.org,Germany,,software_house,https://github.com/composer
+prefix.dev,prefix.dev,Germany,,software_house,https://github.com/prefix-dev
+mailcow,mailcow.email,Germany,,software_house,https://github.com/mailcow
+Deta,deta.surf,Germany,,software_house,https://github.com/deta
+Manjaro Linux,manjaro.org,Germany,,software_house,https://github.com/manjaro
+Nord,nordtheme.com,Germany,,software_house,https://github.com/nordtheme
+Deutsche Telekom Security GmbH,security.telekom.com,Germany,,software_house,https://github.com/telekom-security
+Needle,needle.tools,Germany,,software_house,https://github.com/needle-tools
+GitButler,gitbutler.com,Germany,,software_house,https://github.com/gitbutlerapp
+GIScience Research Group and HeiGIT,uni-heidelberg.de,Germany,,software_house,https://github.com/GIScience
+Tuist,tuist.dev,Germany,,software_house,https://github.com/tuist
+Graylog,graylog.com,Germany,,software_house,https://github.com/Graylog2
+dltHub,dlthub.com,Germany,,software_house,https://github.com/dlt-hub
+DerpFest AOSP,derpfest.org,Germany,,software_house,https://github.com/DerpFest-AOSP
+Bootstrap Academy,bootstrap.academy,Germany,,software_house,https://github.com/Bootstrap-Academy
+openmediavault,openmediavault.org,Germany,,software_house,https://github.com/openmediavault
+OpenScan,openscan.eu,Germany,,software_house,https://github.com/OpenScan-org
+Tutorials By Kaupenjoe,kaupenjoe.net,Germany,,software_house,https://github.com/Tutorials-By-Kaupenjoe
+Macro Deck,macro-deck.app,Germany,,software_house,https://github.com/Macro-Deck-App
+Magisk Module Repo Loader,repo.mmrl.dev,Germany,,software_house,https://github.com/MMRLApp
+Gardener,gardener.cloud,Germany,,software_house,https://github.com/gardener
+SumUp,sumup.com,Germany,,software_house,https://github.com/sumup
+Hanko,hanko.io,Germany,,software_house,https://github.com/teamhanko
+AWS Fundamentals,awsfundamentals.com,Germany,,software_house,https://github.com/awsfundamentals-hq
+Merck KGaA,merckgroup.com,Germany,,software_house,https://github.com/merckgroup
+PreMiD,premid.app,Germany,,software_house,https://github.com/PreMiD
+Universitätsbibliothek Mannheim,bib.uni-mannheim.de,Germany,,software_house,https://github.com/UB-Mannheim
+Oraios AI,oraios-ai.de,Germany,,software_house,https://github.com/oraios
+bitsCrunch,bitscrunch.com,Germany,,software_house,https://github.com/bitscrunch-protocol
+Zettlr,zettlr.com,Germany,,software_house,https://github.com/Zettlr
+CCBlueX,ccbluex.net,Germany,,software_house,https://github.com/CCBlueX
+Angular Architects,angulararchitects.io,Germany,,software_house,https://github.com/angular-architects
+ioBroker,iobroker.com,Germany,,software_house,https://github.com/ioBroker
+RedGIFs,redgifs.com,Germany,,software_house,https://github.com/Redgifs
+Zauberzeug GmbH,zauberzeug.com,Germany,,software_house,https://github.com/zauberzeug
+Ververica,ververica.com,Germany,,software_house,https://github.com/ververica
+Porsche AG and Subsidiaries,opensource.porsche.com,Germany,,software_house,https://github.com/porscheofficial
+UFR Robot Learning,rl.uni-freiburg.de,Germany,,software_house,https://github.com/robot-learning-freiburg
+Edgeless Systems,edgeless.systems,Germany,,software_house,https://github.com/edgelesssys
+preCICE,precice.org,Germany,,software_house,https://github.com/precice
+Travis CI,travis-ci.com,Germany,,software_house,https://github.com/travis-ci
+codecentric AG,blog.codecentric.de,Germany,,software_house,https://github.com/codecentric
+gematik GmbH,gematik.de,Germany,,software_house,https://github.com/gematik
+Volla,volla.online,Germany,,software_house,https://github.com/HelloVolla
+Söding Lab,mpinat.mpg.de,Germany,,software_house,https://github.com/soedinglab
+Formbricks,formbricks.com,Germany,,software_house,https://github.com/formbricks
+Open Source Economics,open-econ.org,Germany,,software_house,https://github.com/OpenSourceEconomics
+The Hermit Operating System,hermit-os.org,Germany,,software_house,https://github.com/hermit-os
+Hyperion Project,hyperion-project.org,Germany,,software_house,https://github.com/hyperion-project
+TypeWhisper,typewhisper.com,Germany,,software_house,https://github.com/TypeWhisper
+Stocknear,stocknear.com,Germany,,software_house,https://github.com/stocknear
+the native web,thenativeweb.io,Germany,,software_house,https://github.com/thenativeweb
+OpenAstroTech,openastrotech.com,Germany,,software_house,https://github.com/OpenAstroTech
+Open Data Stuttgart,codefor.de,Germany,,software_house,https://github.com/opendata-stuttgart
+Speech and Language Technology (SaLT) at the University of Stuttgart,ims.uni-stuttgart.de,Germany,,software_house,https://github.com/DigitalPhonetics
+struktur AG,struktur.de,Germany,,software_house,https://github.com/strukturag
+Fraunhofer IPA,care-o-bot.de,Germany,,software_house,https://github.com/ipa320
+Vector Informatik,vector.com,Germany,,software_house,https://github.com/VectorInformatik
+slowtec GmbH,slowtec.de,Germany,,software_house,https://github.com/slowtec
+Synapticon,synapticon.com,Germany,,software_house,https://github.com/synapticon
+Helsinki Systems,helsinki-systems.de,Germany,,software_house,https://github.com/helsinki-systems
+Zoi TechCon GmbH,zoi.tech,Germany,,software_house,https://github.com/zoitech
+Bosch Connected Industry,bosch-connected-industry.com,Germany,,software_house,https://github.com/bci-oss
+Cultured Code,culturedcode.com,Germany,,software_house,https://github.com/culturedcode
+Robert Bosch Smart Home GmbH,bosch-smarthome.com,Germany,,software_house,https://github.com/BoschSmartHome
+Relution,relution.io,Germany,,software_house,https://github.com/relution-io
+Sereact,sereact.ai,Germany,,software_house,https://github.com/sereact
+E. Breuninger GmbH & Co.,breuninger.com,Germany,,software_house,https://github.com/e-breuninger
+MobiData BW,mobidata-bw.de,Germany,,software_house,https://github.com/mobidata-bw
+Institute for Control Engineering of Machine Tools and Manufacturing Units at the University of Stuttgart,isw.uni-stuttgart.de,Germany,,software_house,https://github.com/iswunistuttgart
+Fachgruppe Informatik Universität Stuttgart,fius.informatik.uni-stuttgart.de,Germany,,software_house,https://github.com/FIUS
+AEB,aeb.com,Germany,,software_house,https://github.com/AEB-labs
+Chaos Computer Club Stuttgart,cccs.de,Germany,,software_house,https://github.com/cccs
+Selfnet,selfnet.de,Germany,,software_house,https://github.com/Selfnet
+MITFAHR|DE|ZENTRALE,mfdz.de,Germany,,software_house,https://github.com/mfdz
+Universität Stuttgart · TIK-Dienste · NFL,tik.uni-stuttgart.de,Germany,,software_house,https://github.com/TIK-NFL
+Institute of Flight Mechanics and Controls,ifr.uni-stuttgart.de,Germany,,software_house,https://github.com/ifrunistuttgart
+PHOENIX MEDIA GmbH,phoenix-media.eu,Germany,,software_house,https://github.com/PHOENIX-MEDIA
+stuttgart hackerspace,shackspace.de,Germany,,software_house,https://github.com/shackspace
+openthinclient,openthinclient.com,Germany,,software_house,https://github.com/openthinclient
+Swabian Instruments ,swabianinstruments.com,Germany,,software_house,https://github.com/swabianinstruments
+HLRS Vis,hlrs.de,Germany,,software_house,https://github.com/hlrs-vis
+stuvus,stuvus.uni-stuttgart.de,Germany,,software_house,https://github.com/stuvusIT
+MWAY,mway.io,Germany,,software_house,https://github.com/mway-io
+Meondi GmbH,meondi.com,Germany,,software_house,https://github.com/Meondi
+OLI Systems GmbH,my-oli.com,Germany,,software_house,https://github.com/olisystems
+devterm IT Solutions,devterm.de,Germany,,software_house,https://github.com/devterm-its
+21TORR,21torr.com,Germany,,software_house,https://github.com/21TORR
+RegioHelden GmbH,regiohelden.de,Germany,,software_house,https://github.com/RegioHelden
+MADE,made-apps.com,Germany,,software_house,https://github.com/MADEAPPS
+benchkram,benchkram.de,Germany,,software_house,https://github.com/benchkram
+dmstr.io,diemeisterei.de,Germany,,software_house,https://github.com/dmstr
+ISG Industrielle Steuerungstechnik GmbH,isg-stuttgart.de,Germany,,software_house,https://github.com/isg-stuttgart
+freifunk-stuttgart,freifunk-stuttgart.de,Germany,,software_house,https://github.com/freifunk-stuttgart
+VEGAS - Research Facility for Subsurface Remediation,vegas.uni-stuttgart.de,Germany,,software_house,https://github.com/VEGASIWS
+SPARETECH,sparetech.io,Germany,,software_house,https://github.com/SPARETECH
+jweiland.net,jweiland.net,Germany,,software_house,https://github.com/jweiland-net
+Quantum Sensing Research Group,fkf.mpg.de,Germany,,software_house,https://github.com/projecthira
+Intervall Beratung GmbH,intervall.io,Germany,,software_house,https://github.com/intervall-io
+Humans to Robots Motion,ipvs.informatik.uni-stuttgart.de,Germany,,software_house,https://github.com/humans-to-robots-motion
+LiHAS - LinuxHaus Stuttgart,lihas.de,Germany,,software_house,https://github.com/LinuxHaus
+Adam Riese GmbH,adam-riese.de,Germany,,software_house,https://github.com/2GeMo
+CIP Pool Physik - Universität Stuttgart,physcip.uni-stuttgart.de,Germany,,software_house,https://github.com/physcip
+WongDoody code (former oddity),wongdoody.com,Germany,,software_house,https://github.com/oddity-agency
+kapsiki Digital Solutions,kapsiki.net,Germany,,software_house,https://github.com/kapsiki
+Steuerbot,steuerbot.com,Germany,,software_house,https://github.com/steuerbot
+Intuity Media Lab GmbH,intuity.de,Germany,,software_house,https://github.com/intuitymedialab
+Fanny-Leicht-Gymnasium,fanny-leicht.de,Germany,,software_house,https://github.com/Fanny-Leicht-Gymnasium
+JaJuMa GmbH,jajuma.de,Germany,,software_house,https://github.com/JaJuMa-GmbH
+Bulktrade GmbH,bulktrade.de,Germany,,software_house,https://github.com/bulktrade
+AX Semantics GmbH,axite.io,Germany,,software_house,https://github.com/aexeagmbh
+Digital Frontiers,digitalfrontiers.de,Germany,,software_house,https://github.com/dxfrontiers
+BlueRange,bluerange.io,Germany,,software_house,https://github.com/bluerange-io
+instagrid,instagrid.co,Germany,,software_house,https://github.com/instagrid
+Dispendix GmbH,dispendix.com,Germany,,software_house,https://github.com/Dispendix
+develop4edu GmbH,develop4edu.de,Germany,,software_house,https://github.com/develop4edu
+Nantis GmbH,nantis.de,Germany,,software_house,https://github.com/Nantis-GmbH
+EDMM,iaas.uni-stuttgart.de,Germany,,software_house,https://github.com/UST-EDMM
+WMT-GmbH,wmt.team,Germany,,software_house,https://github.com/WMT-GmbH
+TEQneers GmbH & Co. KG,opensource.teqneers.com,Germany,,software_house,https://github.com/teqneers
+LASSO,lasso.de,Germany,,software_house,https://github.com/lasso-gmbh
+Universität Hohenheim Nutrigenomics ,uni-hohenheim.de,Germany,,software_house,https://github.com/hohenheim-nutrigenomics
+blacklusion,blacklusion.io,Germany,,software_house,https://github.com/Blacklusion
+Bitfactory Solutions GmbH,bitfactory.io,Germany,,software_house,https://github.com/bitfactoryio
+emroc GmbH,emroc.gmbh,Germany,,software_house,https://github.com/emroc-GmbH
+Jung von Matt NECKAR,jvm.com,Germany,,software_house,https://github.com/jvmn
+redhotmagma GmbH,redhotmagma.de,Germany,,software_house,https://github.com/redhotmagma
+Virtual Fort Knox Research,research.virtualfortknox.de,Germany,,software_house,https://github.com/research-virtualfortknox
+23 Technologies GmbH,23technologies.cloud,Germany,,software_house,https://github.com/23technologies
+Peakboard,peakboard.com,Germany,,software_house,https://github.com/Peakboard
+K15t GmbH,k15t.com,Germany,,software_house,https://github.com/K15t
+Universität Stuttgart,uni-stuttgart.de,Germany,,software_house,https://github.com/Universitaet-Stuttgart
+TransnetBW GmbH,transnetbw.de,Germany,,software_house,https://github.com/TransnetBW
+Chasing Carrots,chasing-carrots.com,Germany,,software_house,https://github.com/ChasingCarrots
+MOSAIQ GmbH,mosaiq.com,Germany,,software_house,https://github.com/MOSAIQ-GMBH
+Mojin Robotics,mojin-robotics.de,Germany,,software_house,https://github.com/mojin-robotics
+SUPREMATIC,suprematic.net,Germany,,software_house,https://github.com/suprematic
+Strichpunkt Design,sp.design,Germany,,software_house,https://github.com/strichpunkt-design
+Fraunhofer Institute for Industrial Engineering IAO,iao.fraunhofer.de,Germany,,software_house,https://github.com/FraunhoferIAO
+Institute for Functional Matter and Quantum Technologies,fastatoms.de,Germany,,software_house,https://github.com/fastatoms
+VOTO,voto.vote,Germany,,software_house,https://github.com/voto-vote
+Taktflow Systems,taktflow-systems.com,Germany,,software_house,https://github.com/Taktflow-Systems
+Ribonets,ribonets.bioinf.uni-leipzig.de,Germany,,software_house,https://github.com/ribonets
+Treehaus Labs,thetreehaus.net,Germany,,software_house,https://github.com/Treehaus-Labs
+Dusseldorfer Toastmasters,duesseldorfer-toastmasters.de,Germany,,software_house,https://github.com/DusseldorferToastmasters
+jeff,jeff.services,Germany,,software_house,https://github.com/jeff-services
+docport Services GmbH,docport.de,Germany,,software_house,https://github.com/dcprt
+Martin Braun,martin-braun.net,Germany,,software_house,https://github.com/martin-braun-net
+aconno,aconno.de,Germany,,software_house,https://github.com/aconno
+GeoStat Framework,geostat-framework.org,Germany,,software_house,https://github.com/GeoStat-Framework
+ALYF GmbH,alyf.de,Germany,,software_house,https://github.com/alyf-de
+Cross-Linguistic Linked Data,clld.org,Germany,,software_house,https://github.com/clld
+AKSW Research Group @ University of Leipzig,aksw.org,Germany,,software_house,https://github.com/AKSW
+ScaDS.AI,scads.ai,Germany,,software_house,https://github.com/ScaDS
+transpect.io,transpect.io,Germany,,software_house,https://github.com/transpect
+Helmholtz Centre for Environmental Research – UFZ,ufz.de,Germany,,software_house,https://github.com/Helmholtz-UFZ
+Keycapsss,keycapsss.com,Germany,,software_house,https://github.com/Keycapsss
+SunoikisisDC,sunoikisisdc.github.io,Germany,,software_house,https://github.com/SunoikisisDC
+Ulysses,ulysses.app,Germany,,software_house,https://github.com/ulyssesapp
+German Centre for Integrative Biodiversity Research (iDiv),idiv.de,Germany,,software_house,https://github.com/idiv-biodiversity
+MPI EVA Bioinformatics,bioinf.eva.mpg.de,Germany,,software_house,https://github.com/mpieva
+HTWK Robots,htwk-robots.de,Germany,,software_house,https://github.com/NaoHTWK
+chargebyte GmbH,chargebyte.com,Germany,,software_house,https://github.com/chargebyte
+mHM,mhm-ufz.org,Germany,,software_house,https://github.com/mhm-ufz
+Department of Linguistic and Cultural Evolution,eva.mpg.de,Germany,,software_house,https://github.com/dlce-eva
+Leipzig University Library,ub.uni-leipzig.de,Germany,,software_house,https://github.com/ubleipzig
+Targomo,targomo.com,Germany,,software_house,https://github.com/targomo
+TROPOS,polly.tropos.de,Germany,,software_house,https://github.com/PollyNET
+University of Leipzig - Database Research Group ,dbs.uni-leipzig.de,Germany,,software_house,https://github.com/dbs-leipzig
+Tastenkunst GmbH,tastenkunst.com,Germany,,software_house,https://github.com/Tastenkunst
+about source GmbH,aboutsource.net,Germany,,software_house,https://github.com/aboutsource
+Open Tech Meetup Leipzig,nullaufeins.org,Germany,,software_house,https://github.com/OpenTechMeetup-Leipzig
+Lipsia Digital GmbH,lipsia.digital,Germany,,software_house,https://github.com/lipsia
+le-tex publishing services GmbH,le-tex.de,Germany,,software_house,https://github.com/le-tex
+WALLET.FAIL,wallet.fail,Germany,,software_house,https://github.com/walletfail
+CodeCraft GmbH,codecraft.de,Germany,,software_house,https://github.com/codecrafters
+paulgo.io,paulgo.dev,Germany,,software_house,https://github.com/paulgoio
+PRISMA European Capacity Platform GmbH,prisma-capacity.eu,Germany,,software_house,https://github.com/prisma-capacity
+Brandschutz Consult Leipzig,bcl-leipzig.de,Germany,,software_house,https://github.com/openbcl
+leanera,leanera.net,Germany,,software_house,https://github.com/leanera
+myhotelshop,myhotelshop.de,Germany,,software_house,https://github.com/myhotelshop
+eCube GmbH,ecube.de,Germany,,software_house,https://github.com/eCubeGmbH
+Mogic GmbH,mogic.com,Germany,,software_house,https://github.com/mogic-le
+lpug,lpug.github.io,Germany,,software_house,https://github.com/LPUG
+AMPEL,ampel-cdss.com,Germany,,software_house,https://github.com/ampel-leipzig
+"Institut für Medizinische Informatik, Statistik und Epidemiologie (IMISE)",imise.uni-leipzig.de,Germany,,software_house,https://github.com/IMISE
+Onto-Med Research Group,onto-med.de,Germany,,software_house,https://github.com/Onto-Med
+WTL,wtl.de,Germany,,software_house,https://github.com/webteam-leipzig
+tutory,tutory.de,Germany,,software_house,https://github.com/tutory
+nextbike GmbH,nextbike.net,Germany,,software_house,https://github.com/nextbike
+ab in den urlaub GmbH,invia.com,Germany,,software_house,https://github.com/invia-de
+Spreadshirt,developer.spreadshirt.net,Germany,,software_house,https://github.com/spreadshirt
+source.kitchen GmbH,source.kitchen,Germany,,software_house,https://github.com/source-kitchen
+DigiFors GmbH,digifors.de,Germany,,software_house,https://github.com/DigiFors
+AI 4 SE Leipzig,sws.informatik.uni-leipzig.de,Germany,,software_house,https://github.com/AI-4-SE
+Vizzlo,vizzlo.com,Germany,,software_house,https://github.com/vizzlo
+Leipzig eSports e.V.,leipzigesports.de,Germany,,software_house,https://github.com/LeipzigeSports
+EWERK,ewerk.com,Germany,,software_house,https://github.com/ewerk
+Visual Software Analytics,home.uni-leipzig.de,Germany,,software_house,https://github.com/softvis-research
+Institut für Angewandte Informatik,infai.org,Germany,,software_house,https://github.com/InfAI
+German Central Library for the Blind (DZB),dzb.de,Germany,,software_house,https://github.com/GermanCentralLibraryForTheBlind
+HTWK Smart Driving,smart-driving.htwk-leipzig.de,Germany,,software_house,https://github.com/HTWKSmartDriving
+Fraunhofer IZI,izi.fraunhofer.de,Germany,,software_house,https://github.com/fraunhofer-izi
+Digital Rosetta Stone,digital-rosetta-stone.org,Germany,,software_house,https://github.com/digitalRosettaStoneProject
+Leipziger Forschungszentrum für Zivilisationserkrankungen (LIFE),life.uni-leipzig.de,Germany,,software_house,https://github.com/life-research
+hydrocomputing,hydrocomputing.com,Germany,,software_house,https://github.com/hydrocomputing
+ecSeq Bioinformatics GmbH,ecseq.com,Germany,,software_house,https://github.com/ecSeq
+Digital Fragmenta Historicorum Graecorum (DFHG),dfhg-project.org,Germany,,software_house,https://github.com/DFHG-project
+N4,n4.de,Germany,,software_house,https://github.com/n4group
+kenhub.com,kenhub.com,Germany,,software_house,https://github.com/kenhub
+clickstorm,clickstorm.de,Germany,,software_house,https://github.com/clickstorm
+bitaggregat GmbH,bitaggregat.de,Germany,,software_house,https://github.com/bitaggregat
+DigitalAthenaeus,digitalathenaeus.org,Germany,,software_house,https://github.com/DigitalAthenaeus
+Kreativ&Söhne,kreativundsoehne.de,Germany,,software_house,https://github.com/kreativsoehne
+T-0.co,t-0.co,Germany,,software_house,https://github.com/T-0-co
+Lecturio GmbH,lecturio.de,Germany,,software_house,https://github.com/lecturio
+Deutsches Buch- und Schriftmuseum // German Museum of Books and Writing,dnb.de,Germany,,software_house,https://github.com/buchmuseum
+Geovisualisation,ifl-leipzig.de,Germany,,software_house,https://github.com/ifl-geovis
+VR Bits,httt:,Germany,,software_house,https://github.com/vr-bits
+Bierinformatik,bierinformatik.de,Germany,,software_house,https://github.com/Bierinformatik
+BlackPanda Media,blackpanda.media,Germany,,software_house,https://github.com/blackpanda-media
+finc,blog.finc.info,Germany,,software_house,https://github.com/finc
+ida,ida.me,Germany,,software_house,https://github.com/ida-space
+streamABC,streamabc.com,Germany,,software_house,https://github.com/streamABC
+Derico,derico.de,Germany,,software_house,https://github.com/derico-de
+"IN AUDITO Media, Recruiting & Service GmbH",inaudito.de,Germany,,software_house,https://github.com/inaudito
+SmartSoftDev,smartsoftdev.eu,Germany,,software_house,https://github.com/SmartSoftDev
+farbsucht,farbsucht.de,Germany,,software_house,https://github.com/farbsucht
+Freifunk Leipzig,leipzig.freifunk.net,Germany,,software_house,https://github.com/freifunk-leipzig
+Cyberus Technology,cyberus-technology.de,Germany,,software_house,https://github.com/cyberus-technology
+Kernkonzept,kernkonzept.com,Germany,,software_house,https://github.com/kernkonzept
+"Bio-image Analysis group at the DFG Cluster of Excellence ""Physics of Life"" at TU Dresden",physics-of-life.tu-dresden.de,Germany,,software_house,https://github.com/BiAPoL
+Genode Labs,genode-labs.com,Germany,,software_house,https://github.com/genodelabs
+Smart Data Analytics,sda.tech,Germany,,software_house,https://github.com/SmartDataAnalytics
+"Professur für VLSI-Entwurfssysteme, Diagnostik und Architektur",vlsi-eda.inf.tu-dresden.de,Germany,,software_house,https://github.com/VLSI-EDA
+Helmholtz-Zentrum Dresden - Rossendorf,hzdr.de,Germany,,software_house,https://github.com/ComputationalRadiationPhysics
+Fachschaftsrat Informatik,ifsr.de,Germany,,software_house,https://github.com/fsr
+SLUB,slub-dresden.de,Germany,,software_house,https://github.com/slub
+T-Systems Multimedia Solutions GmbH,t-systems-mms.com,Germany,,software_house,https://github.com/T-Systems-MMS
+MacPass,macpass.app,Germany,,software_house,https://github.com/MacPass
+tracetronic GmbH,tracetronic.com,Germany,,software_house,https://github.com/tracetronic
+Knowledge-Based Systems,kbs.inf.tu-dresden.de,Germany,,software_house,https://github.com/knowsys
+Offenes Dresden,offenesdresden.de,Germany,,software_house,https://github.com/offenesdresden
+Software Technology Group @ TU Dresden,tu-dresden.de,Germany,,software_house,https://github.com/st-tu-dresden
+PharmAI GmbH,pharm.ai,Germany,,software_house,https://github.com/pharmai
+Barkhausen Institut gGmbH,barkhauseninstitut.org,Germany,,software_house,https://github.com/Barkhausen-Institut
+Chaos Computer Club Dresden,c3d2.de,Germany,,software_house,https://github.com/c3d2
+TU Dresden Operating Systems Group,os.inf.tu-dresden.de,Germany,,software_house,https://github.com/TUD-OS
+DD BIM,htw-dresden.de,Germany,,software_house,https://github.com/dd-bim
+OncoRay – National Center for Radiation Research in Oncology,oncoray.de,Germany,,software_house,https://github.com/oncoray
+ZEISS PiWeb,zeiss.com,Germany,,software_house,https://github.com/ZEISS-PiWeb
+sandstorm,sandstorm.de,Germany,,software_house,https://github.com/sandstorm
+AG DSN,agdsn.de,Germany,,software_house,https://github.com/agdsn
+Landrix Software,landrix.de,Germany,,software_house,https://github.com/LandrixSoftware
+Chair for Compiler Construction TU Dresden,cfaed.tu-dresden.de,Germany,,software_house,https://github.com/tud-ccc
+MPI SENTIO® Probe Station Resources,mpi-corporation.com,Germany,,software_house,https://github.com/SentioProberDev
+queo,queo.de,Germany,,software_house,https://github.com/queoGmbH
+PIKOBYTES,pikobytes.de,Germany,,software_house,https://github.com/pikobytes
+XIMA MEDIA GmbH,xima.de,Germany,,software_house,https://github.com/xima-media
+ujamii GmbH,ujamii.com,Germany,,software_house,https://github.com/ujamii
+sciota GmbH,sciota.io,Germany,,software_house,https://github.com/sciotaio
+CSBDeep,csbdeep.bioimagecomputing.com,Germany,,software_house,https://github.com/CSBDeep
+causalgraph,kognitive-produktion.de,Germany,,software_house,https://github.com/causalgraph
+Racemap,racemap.com,Germany,,software_house,https://github.com/racemap
+GEPADO Software GmbH,gepado.de,Germany,,software_house,https://github.com/BSCgepado
+HicknHack Software GmbH,hicknhack-software.com,Germany,,software_house,https://github.com/hicknhack-software
+Neoliberal,neoliberalproject.org,Germany,,software_house,https://github.com/neoliberal
+AIS Automation GmbH,kontron-ais.com,Germany,,software_house,https://github.com/AISAutomation
+Fraunhofer IVI,ivi.fraunhofer.de,Germany,,software_house,https://github.com/FraunhoferIVI
+manaTec,manatec.de,Germany,,software_house,https://github.com/manaTec-GmbH
+Avantgarde Labs GmbH,avantgarde-labs.com,Germany,,software_house,https://github.com/avantgarde-labs
+DevBoost GmbH,devboost.com,Germany,,software_house,https://github.com/DevBoost
+Hanashi Development,hanashi.dev,Germany,,software_house,https://github.com/HanashiDev
+IBH connect GmbH,ibh.de,Germany,,software_house,https://github.com/DE-IBH
+"Technische Universität Dresden, Fakultät Informatik, Lehrstuhl für Automatentheorie",lat.inf.tu-dresden.de,Germany,,software_house,https://github.com/de-tu-dresden-inf-lat
+Hannah-Arendt-Institute for Totalitarianism Studies,hait.tu-dresden.de,Germany,,software_house,https://github.com/HAIT-TUDD
+Freifunk-Dresden e.V.,freifunk-dresden.de,Germany,,software_house,https://github.com/Freifunk-Dresden
+Robotron Datenbank-Software GmbH,robotron.de,Germany,,software_house,https://github.com/Robotron-GmbH
+3m5. Media GmbH,3m5.de,Germany,,software_house,https://github.com/3m5
+TAG24 NEWS Deutschland GmbH,tag24.de,Germany,,software_house,https://github.com/TAG24
+krawall & wunder,krawallundwunder.de,Germany,,software_house,https://github.com/krawallundwunder
+Workgroup for Electronic Design Automation,ifte.de,Germany,,software_house,https://github.com/IFTE-EDA
+Zalari GmbH,zalari.de,Germany,,software_house,https://github.com/zalari
+TURAG e.V.,turag.de,Germany,,software_house,https://github.com/turag-ev
+Afeefa Kollektiv,kollektiv.afeefa.de,Germany,,software_house,https://github.com/afeefacode
+ZELLMECHANIK DRESDEN,zellmechanik.com,Germany,,software_house,https://github.com/ZELLMECHANIK-DRESDEN
+Interactive Media Lab Dresden,imld.de,Germany,,software_house,https://github.com/imldresden
+Dev Day Dresden,devday.de,Germany,,software_house,https://github.com/devdaydresden
+TUD Systems Engineering,se.inf.tu-dresden.de,Germany,,software_house,https://github.com/tudinfse
+Matestack,matestack.io,Germany,,software_house,https://github.com/matestack
+Develappers GmbH,develappers.de,Germany,,software_house,https://github.com/DevelappersGmbH
+PHP USERGROUP DRESDEN,phpug-dresden.org,Germany,,software_house,https://github.com/php-usergroup-dresden
+Otto Group Solution Provider (OSP) GmbH,osp.de,Germany,,software_house,https://github.com/OttoGroupSolutionProvider
+NodePit,nodepit.com,Germany,,software_house,https://github.com/NodePit
+ClearVolume,clearvolume.github.io,Germany,,software_house,https://github.com/ClearVolume
+Konglomerat e.V.,konglomerat.org,Germany,,software_house,https://github.com/konglomerat
+EntwicklerHeld,entwicklerheld.de,Germany,,software_house,https://github.com/polylith
+webit! Gesellschaft für neue Medien mbH,webit.de,Germany,,software_house,https://github.com/webit-de
+Startnext,startnext.com,Germany,,software_house,https://github.com/startnext
+BaehrBots,baehrbots.de,Germany,,software_house,https://github.com/BaehrBots
+move:elevator,move-elevator.de,Germany,,software_house,https://github.com/move-elevator
+edeX,edex-ug.de,Germany,,software_house,https://github.com/edeX-UG
+e-Paper Innovation,e-pi.com,Germany,,software_house,https://github.com/ePaperInnovation
+TUfast TU Dresden,tu-fast.de,Germany,,software_house,https://github.com/TUfast-TUD
+Freie Software & Freies Wissen Dresden,fsfw-dresden.de,Germany,,software_house,https://github.com/fsfw-dresden
+Tyclipso GmbH,tyclipso.net,Germany,,software_house,https://github.com/tyclipso
+IST GmbH Dresden,ist-software.com,Germany,,software_house,https://github.com/ist-dresden
+Grünes Brett,gruenesbrett.net,Germany,,software_house,https://github.com/gruenes-brett
+Kontext-e,kontext-e.de,Germany,,software_house,https://github.com/kontext-e
+WAKU Robotics,waku-robotics.com,Germany,,software_house,https://github.com/wakurobotics
+CSBD,csbdresden.de,Germany,,software_house,https://github.com/mpicbg-csbd
+browser to browser video,palava.tv,Germany,,software_house,https://github.com/palavatv
+nubix Software-Design GmbH,nubix.de,Germany,,software_house,https://github.com/nubix-de
+emimafia,emimafia.bplaced.net,Germany,,software_house,https://github.com/emimafia
+adorsys GmbH & Co. KG,adorsys.com,Germany,,software_house,https://github.com/adorsys
+NETWAYS,netways.de,Germany,,software_house,https://github.com/NETWAYS
+DATEV eG,datev.de,Germany,,software_house,https://github.com/datev
+Cogneon Academy,cogneon.de,Germany,,software_house,https://github.com/cogneon
+proMX AG,promx.net,Germany,,software_house,https://github.com/promxsolutions
+Fab Lab Region Nuernberg e. V.,fablab-nuernberg.de,Germany,,software_house,https://github.com/fablabnbg
+tollwerk GmbH,tollwerk.de,Germany,,software_house,https://github.com/tollwerk
+Institute for Factory Automation and Production Systems (FAPS),faps.fau.de,Germany,,software_house,https://github.com/FAU-FAPS
+noris network AG,noris.de,Germany,,software_house,https://github.com/noris-network
+TRWK | digital products,trwk.de,Germany,,software_house,https://github.com/trieb-work
+qupaya,qupaya.com,Germany,,software_house,https://github.com/qupaya
+Quanos Solutions GmbH,quanos.com,Germany,,software_house,https://github.com/QuanosSolutions
+Sellwerk.de,sellwerk.de,Germany,,software_house,https://github.com/sellwerk
+Bitspark,bitspark.com,Germany,,software_house,https://github.com/Bitspark
+"Chair of Technical Information Systems, Friedrich-Alexander-University",ti.rw.fau.de,Germany,,software_house,https://github.com/wintechis
+FRANCOR - Franconia Open Robotics e.V.,francor.de,Germany,,software_house,https://github.com/franc0r
+piparo.tech,piparo.tech,Germany,,software_house,https://github.com/piparotech
+Wavecon GmbH,wavecon.de,Germany,,software_house,https://github.com/wavecon
+Webmasters Europe e.V.,de.webmasters-europe.org,Germany,,software_house,https://github.com/Webmasters-Europe
+netlogix Web Solutions,websolutions.netlogix.de,Germany,,software_house,https://github.com/netlogix
+Professorship for Open-Source Software,oss.cs.fau.de,Germany,,software_house,https://github.com/riehlegroup
+adorsys-academic,adorsys.de,Germany,,software_house,https://github.com/adorsys-academic
+Surdic IT,surdic.com,Germany,,software_house,https://github.com/surdic-it
+Innovention Software,innovention.de,Germany,,software_house,https://github.com/innoventionsoftware
+Data Science @ SOZTAG,soziologie.phil.fau.de,Germany,,software_house,https://github.com/soztag
+Nuremberg Institute for Market Decisions,nim.org,Germany,,software_house,https://github.com/nim-artificial-intelligence
+zaflun Cloud,zaflun.com,Germany,,software_house,https://github.com/zaflunCloud
+Spielwarenmesse eG,spielwarenmesse-eg.de,Germany,,software_house,https://github.com/Spielwarenmesse
+soft.fact GmbH,softfact.works,Germany,,software_house,https://github.com/softfact-works
+tms.development,tms-development.de,Germany,,software_house,https://github.com/tmsdev
+Sellwerk GmbH & Co. KG,cleverdialer.app,Germany,,software_house,https://github.com/validio
+SPREE Interactive GmbH,jointhespree.com,Germany,,software_house,https://github.com/holodeckvrgmbh
+xitavis GmbH,xitavis.com,Germany,,software_house,https://github.com/dataahead
+Macma Werbeartikel oHG,macma.de,Germany,,software_house,https://github.com/macmagermany
+Agentur Triebwerk GmbH,agentur-triebwerk.de,Germany,,software_house,https://github.com/agenturtriebwerk
+RIODIGITAL GmbH & Co. KG,riodigital.de,Germany,,software_house,https://github.com/Riodigital-de
+Eco Novum GmbH,econovum.de,Germany,,software_house,https://github.com/econovum
+Jendela,jende.la,Germany,,software_house,https://github.com/jendela
+BOEHRINGER IT,boehringer-it.de,Germany,,software_house,https://github.com/BOEHRINGER-IT
+Nürnberg Web Week,nueww.de,Germany,,software_house,https://github.com/nueww
+TPK Consulting,tpkroke.de,Germany,,software_house,https://github.com/TPK-Consulting
+Hybrid Intelligence®,hybridintelligence.co,Germany,,software_house,https://github.com/hybridintelligence
+IG Klettern,ig-klettern.org,Germany,,software_house,https://github.com/ig-klettern
+FK Consulting,fk-consult.in,Germany,,software_house,https://github.com/Fkconsultin
+74h,74h.eu,Germany,,software_house,https://github.com/74h
+Bio-Hybrid GmbH,biohybrid.com,Germany,,software_house,https://github.com/Bio-Hybrid
+HOTEL DE,hotel.de,Germany,,software_house,https://github.com/hotelde
+k2xSoftware,k2x.services,Germany,,software_house,https://github.com/k2xSoftware
+ZOLLHOF Tech Incubator,zollhof.de,Germany,,software_house,https://github.com/ZOLLHOF
+Coworking Nürnberg,coworking-nuernberg.de,Germany,,software_house,https://github.com/coworking-nuernberg
+Ingentis Softwareentwicklung GmbH,ingentis.com,Germany,,software_house,https://github.com/Ingentis
+Project-Hive,projecthive.gg,Germany,,software_house,https://github.com/Project-Hive
+HSGE e. V.,hsge.de,Germany,,software_house,https://github.com/hsge-de
+Langwhich GmbH,langwhich.com,Germany,,software_house,https://github.com/langwhich
+lottaleben,lottaleben.de,Germany,,software_house,https://github.com/LottaLeben
+Amasani GmbH,amasani.de,Germany,,software_house,https://github.com/amasani
+WildSurf - Internet Manufaktur,wildsurf.com,Germany,,software_house,https://github.com/WildSurfCOM
+Knotenpunkt Nürnberg e.V.,knotenpunkt-nbg.de,Germany,,software_house,https://github.com/Knotenpunkt-NBG
+bemycall,bemycall.com,Germany,,software_house,https://github.com/bemycall
+apparat,apparat.tools,Germany,,software_house,https://github.com/apparat
+POF-AC Technische Hochschule Nürnberg,pofac.de,Germany,,software_house,https://github.com/POF-AC
+Zemantika GmbH,zemantika.de,Germany,,software_house,https://github.com/Zemantika
+ITSOCKS,itsocks.de,Germany,,software_house,https://github.com/ITSOCKS
+RocketBoard,rocketboard.io,Germany,,software_house,https://github.com/rocketboard
+Streetspotr,streetspotr.com,Germany,,software_house,https://github.com/streetspotr
+Vyze,vyze.org,Germany,,software_house,https://github.com/vyze-libs
+Bettag Systems UG,bett.ag,Germany,,software_house,https://github.com/bettag
+c't – magazin für computer technik,ct.de,Germany,,software_house,https://github.com/ct-Open-Source
+Technische Informationsbibliothek (TIB),tib.eu,Germany,,software_house,https://github.com/TIBHannover
+heise online,heise.de,Germany,,software_house,https://github.com/heiseonline
+LYNQTECH GmbH,lynq.tech,Germany,,software_house,https://github.com/enercity
+Leuchtfeuer Digital Marketing,leuchtfeuer.com,Germany,,software_house,https://github.com/Leuchtfeuer
+t3n – digital pioneers,t3n.de,Germany,,software_house,https://github.com/t3n
+enercity AG,enercity.de,Germany,,software_house,https://github.com/enercity-ag
+SEVENSTAX GmbH,sevenstax.de,Germany,,software_house,https://github.com/Sevenstax
+Wertarbyte,wertarbyte.com,Germany,,software_house,https://github.com/TeamWertarbyte
+Leibniz Universität Hannover - System- und Rechnerarchitektur,sra.uni-hannover.de,Germany,,software_house,https://github.com/luhsra
+HDI Systeme AG,hdi.de,Germany,,software_house,https://github.com/hdisysteme
+Delta Engine,deltaengine.net,Germany,,software_house,https://github.com/DeltaEngine
+Arduino Hannover,arduino-hannover.de,Germany,,software_house,https://github.com/ArduinoHannover
+ATMINA Solutions GmbH,atmina.de,Germany,,software_house,https://github.com/atmina
+RadioShuttle.de,radioshuttle.de,Germany,,software_house,https://github.com/RadioShuttle
+"Leibniz Universität Hannover, Institut für Windenergiesysteme",iwes.uni-hannover.de,Germany,,software_house,https://github.com/IWES-LUH
+Freifunk Hannover,hannover.freifunk.net,Germany,,software_house,https://github.com/freifunkh
+digitalmanufaktur,digitalmanufaktur.com,Germany,,software_house,https://github.com/digitalmanufaktur
+Research Core Unit Genomics at Hannover Medical School,mhh.de,Germany,,software_house,https://github.com/MHH-RCUG
+comNET,comnet-solutions.de,Germany,,software_house,https://github.com/comnetgmbh
+DZHW GmbH,dzhw.eu,Germany,,software_house,https://github.com/dzhw
+Neoskop GmbH,neoskop.de,Germany,,software_house,https://github.com/neoskop
+yeebase media GmbH,yeebase.com,Germany,,software_house,https://github.com/yeebase
+connox,connox.de,Germany,,software_house,https://github.com/Connox
+heise Academy,heise-academy.de,Germany,,software_house,https://github.com/heiseacademy
+xrow GmbH,xrow.de,Germany,,software_house,https://github.com/xrowgmbh
+Graphmasters,graphmasters.net,Germany,,software_house,https://github.com/Graphmasters
+NORD Holding,nordholding.de,Germany,,software_house,https://github.com/NORD-Holding
+Trust@HsH,trust.f4.hs-hannover.de,Germany,,software_house,https://github.com/trustathsh
+L3S Research Center,l3s.de,Germany,,software_house,https://github.com/L3S
+TIB Digital Preservation ,wiki.tib.eu,Germany,,software_house,https://github.com/TIB-Digital-Preservation
+PowerShell Usergroup Hannover,psugh.de,Germany,,software_house,https://github.com/PSUGH
+frobese GmbH,frobese.de,Germany,,software_house,https://github.com/frobese
+VIANNA,vianna.de,Germany,,software_house,https://github.com/vianna-research
+event it AG,eventit.ag,Germany,,software_house,https://github.com/eventit
+HIS eG,his.de,Germany,,software_house,https://github.com/his-eg
+HUisHU. Digitale Kreativagentur GmbH,huishu-agentur.de,Germany,,software_house,https://github.com/HUisHUAgentur
+Hornetsecurity,hornetsecurity.com,Germany,,software_house,https://github.com/hornetsecurity
+digital cuisine,cuisine.digital,Germany,,software_house,https://github.com/cuisines
+Eshop Guide,eshop-guide.de,Germany,,software_house,https://github.com/eshopguide
+FΞSTIVΛL,festival.tf,Germany,,software_house,https://github.com/festivaldev
+neuwaerts,neuwaerts.de,Germany,,software_house,https://github.com/neuwaerts
+Hochschule Hannover,hs-hannover.de,Germany,,software_house,https://github.com/hs-hannover
+TRUECARE GmbH,truecare.de,Germany,,software_house,https://github.com/TRUECARE-GmbH
+AV Frisia,avfrisia.de,Germany,,software_house,https://github.com/AVFrisia
+VRTX Labs,vrtxlabs.com,Germany,,software_house,https://github.com/vrtx-labs
+Etopa.de,etopa.de,Germany,,software_house,https://github.com/etopa
+julians work repos,4com.de,Germany,,software_house,https://github.com/4picht
+blanq GmbH,blanq.agency,Germany,,software_house,https://github.com/blanq-agency
+Ecovillage Hannover,ecovillage-hannover.de,Germany,,software_house,https://github.com/EcovillageHannover
+rebaze,rebaze.de,Germany,,software_house,https://github.com/rebaze
+Azubi Digital,azubi-digital.com,Germany,,software_house,https://github.com/Azubi-digital
+Wood-Walker,wood-walker.com,Germany,,software_house,https://github.com/wood-walker
+GOYAX,goyax.de,Germany,,software_house,https://github.com/GOYAX
+smapOne AG,smapone.com,Germany,,software_house,https://github.com/smapone-ag
+YAY! Digital GmbH,yay-digital.de,Germany,,software_house,https://github.com/yay-digital
+ElementSystems Software und Consulting,elementsystems.de,Germany,,software_house,https://github.com/ElementSystems
+QUEST Institute for Experimental Quantum Metrology,quantummetrology.de,Germany,,software_house,https://github.com/QUEST-EQM
+SYSCREST GmbH,syscrest.com,Germany,,software_house,https://github.com/syscrest
+HOMEINFO - Digitale Informationssysteme GmbH,homeinfo.de,Germany,,software_house,https://github.com/homeinfogmbh
+Arbeitssaal Gatrobe,gatrobe.de,Germany,,software_house,https://github.com/Gatrobe
+Incoqnito GmbH,incoqnito.io,Germany,,software_house,https://github.com/incoqnito
+inwendo,inwendo.de,Germany,,software_house,https://github.com/inwendo
+ecoservice,ecoservice.de,Germany,,software_house,https://github.com/ecoservice
+BitDEVil2K16 Club,bitdevil2k16.club,Germany,,software_house,https://github.com/BitDEVil2K16-Club
+newcubator,newcubator.com,Germany,,software_house,https://github.com/newcubator
+sunrises.dev,sunrises.dev,Germany,,software_house,https://github.com/sunrisesdev
+Cuckoo Coding GmbH,cuckoo-coding.com,Germany,,software_house,https://github.com/cuckoo-coding
+silbersaiten,silbersaiten.de,Germany,,software_house,https://github.com/silbersaiten
+SH-Tools GmbH,sh-tools.com,Germany,,software_house,https://github.com/shtools-gmbh
+makmad.org e.V.,makmad.org,Germany,,software_house,https://github.com/makmad
+netea GmbH,netea.de,Germany,,software_house,https://github.com/neteagmbh
+undpaul,undpaul.de,Germany,,software_house,https://github.com/undpaul
+CIPHRON GmbH,ciphron.de,Germany,,software_house,https://github.com/cphrn
+Frozen Donkey,frozendonkey.com,Germany,,software_house,https://github.com/FrozenDonkey
+Spick Inc.,spickz.com,Germany,,software_house,https://github.com/SpickInc
+GFZM GmbH,gfzm.de,Germany,,software_house,https://github.com/GFZM
+Hafven Developer Project,hafven.de,Germany,,software_house,https://github.com/hafven-developer-project
+joocom GmbH,joocom.de,Germany,,software_house,https://github.com/Joocom
+"Leibniz Universität Hannover, Institut für Statik und Dynamik",isd.uni-hannover.de,Germany,,software_house,https://github.com/isd-luh
+praemandatum GmbH,praemandatum.de,Germany,,software_house,https://github.com/praemandatum
+Corps Slesvico-Holsatia,slesvico-holsatia.org,Germany,,software_house,https://github.com/Corps-Slesvico-Holsatia
+Leibniz Universität Hannover - Computational Health Informatics,chi.uni-hannover.de,Germany,,software_house,https://github.com/LUH-CHI
+Coneers GmbH,coneers.com,Germany,,software_house,https://github.com/Coneers
+"IAL, Leibniz University Hannover",ial.uni-hannover.de,Germany,,software_house,https://github.com/Leibniz-University-Hannover-IAL
+Photogrammetry & Robotics Bonn,ipb.uni-bonn.de,Germany,,software_house,https://github.com/PRBonn
+Grimme lab,chemie.uni-bonn.de,Germany,,software_house,https://github.com/grimme-lab
+Bundesamt für Sicherheit in der Informationstechnik,bsi.bund.de,Germany,,software_house,https://github.com/BSI-Bund
+AIS Bonn,ais.uni-bonn.de,Germany,,software_house,https://github.com/AIS-Bonn
+LeanIX GmbH,leanix.net,Germany,,software_house,https://github.com/leanix
+Code Intelligence,code-intelligence.com,Germany,,software_house,https://github.com/CodeIntelligenceTesting
+"IAME, Universität Bonn",iame.uni-bonn.de,Germany,,software_house,https://github.com/iame-uni-bonn
+terrestris GmbH & Co. KG,terrestris.de,Germany,,software_house,https://github.com/terrestris
+mundialis,mundialis.de,Germany,,software_house,https://github.com/mundialis
+DevGuard by L3montree,devguard.org,Germany,,software_house,https://github.com/l3montree-dev
+QVEST digital,qvest-digital.com,Germany,,software_house,https://github.com/qvest-digital
+webfactory GmbH,webfactory.de,Germany,,software_house,https://github.com/webfactory
+SiLab,silab.physik.uni-bonn.de,Germany,,software_house,https://github.com/SiLab-Bonn
+UN-SPIDER,un-spider.org,Germany,,software_house,https://github.com/UN-SPIDER
+WhereGroup GmbH,wheregroup.com,Germany,,software_house,https://github.com/WhereGroup
+Max Planck Institute for Neurobiology of Behavior - caesar,mpinb.mpg.de,Germany,,software_house,https://github.com/mpinb
+KI macht Schule,ki-macht-schule.de,Germany,,software_house,https://github.com/ki-macht-schule
+predic8 GmbH,predic8.de,Germany,,software_house,https://github.com/membrane
+European IT Consultancy EITCO GmbH,eitco.de,Germany,,software_house,https://github.com/eitco
+platform X GmbH & Co. KG,pl-x.de,Germany,,software_house,https://github.com/vnrag
+SYSTOPIA GmbH,systopia.de,Germany,,software_house,https://github.com/systopia
+Rheinische Friedrich-Wilhelms-Universität Bonn,uni-bonn.de,Germany,,software_house,https://github.com/unibonn
+SektionEins GmbH,sektioneins.de,Germany,,software_house,https://github.com/sektioneins
+IZA - Institute of Labor Economics,iza.org,Germany,,software_house,https://github.com/iza-institute-of-labor-economics
+Volt Bonn,volt-bonn.de,Germany,,software_house,https://github.com/voltbonn
+University of Bonn Horticulture Institute,gartenbauwissenschaft.uni-bonn.de,Germany,,software_house,https://github.com/hortibonn
+"University of Bonn, Geophysics Section",geo.uni-bonn.de,Germany,,software_house,https://github.com/geophysics-ubonn
+mindtwo GmbH,mindtwo.com,Germany,,software_house,https://github.com/mindtwo
+UNCCD,unccd.int,Germany,,software_house,https://github.com/unccd
+Fruchtfolge,fruchtfolge.agp.uni-bonn.de,Germany,,software_house,https://github.com/fruchtfolge
+ ILR → Economic and Agricultural Policy,ilr.uni-bonn.de,Germany,,software_house,https://github.com/agpo-ilr-uni-bonn
+Recht logisch,rechtlogisch.de,Germany,,software_house,https://github.com/rechtlogisch
+AO Visionlab Bonn,ao.ukbonn.de,Germany,,software_house,https://github.com/ukb-aoslo
+i22 Digitalagentur,i22.de,Germany,,software_house,https://github.com/i22-digitalagentur
+Schwarz Lab,ieecr-bonn.de,Germany,,software_house,https://github.com/SchwarzNeuroconLab
+fivethree,fivethree.io,Germany,,software_house,https://github.com/fivethree-team
+interactive instruments,interactive-instruments.de,Germany,,software_house,https://github.com/interactive-instruments
+Holistic Video Understanding,holistic-video-understanding.github.io,Germany,,software_house,https://github.com/holistic-video-understanding
+Rheinwerk Verlag GmbH,rheinwerk-verlag.de,Germany,,software_house,https://github.com/rheinwerk-verlag
+ip.labs GmbH,iplabs.de,Germany,,software_house,https://github.com/iplabs
+Geoinformation group of IGG at University of Bonn,geoinfo.uni-bonn.de,Germany,,software_house,https://github.com/GeoinfoBonn
+lat/lon GmbH,lat-lon.de,Germany,,software_house,https://github.com/lat-lon
+MapTrip,maptrip.de,Germany,,software_house,https://github.com/MapTrip-Navigation
+Identeco,identeco.de,Germany,,software_house,https://github.com/Identeco
+United Nations Volunteers,unv.org,Germany,,software_house,https://github.com/United-Nations-Volunteers
+Qilin.Cloud,qilin.cloud,Germany,,software_house,https://github.com/QilinCloud
+Taktsoft GmbH,taktsoft.com,Germany,,software_house,https://github.com/taktsoft
+Brain Gourmets GmbH,braingourmets.com,Germany,,software_house,https://github.com/braingourmets
+dedica GmbH,dedica.team,Germany,,software_house,https://github.com/dedica-team
+Integrated Analytics GmbH,integrated-analytics.de,Germany,,software_house,https://github.com/integrated-analytics
+FASTGenomics,fastgenomics.org,Germany,,software_house,https://github.com/FASTGenomics
+B-IT Life Science Informatics,b-it-center.de,Germany,,software_house,https://github.com/bit-lsi
+NAT GmbH,nateurope.com,Germany,,software_house,https://github.com/NAT-GmbH
+Constructiva Solutions GmbH,constructiva.de,Germany,,software_house,https://github.com/constructiva
+PasswordVault,passwordvault.de,Germany,,software_house,https://github.com/PasswordVault
+MobX GmbH,mobx.games,Germany,,software_house,https://github.com/mobx-gmbh
+OK Lab Bonn,codeforbonn.de,Germany,,software_house,https://github.com/OKLabBonn
+Deutsches Komitee der AIESEC e.V.,aiesec.de,Germany,,software_house,https://github.com/AIESECGermany
+Phoenix Reisen,phoenixreisen.com,Germany,,software_house,https://github.com/phoenixreisen
+DevSecOps Team @ Deutsche Telekom IT GmbH ,telekom.de,Germany,,software_house,https://github.com/DTIT-DecSecOps-Team
+Tinkerthon,tinkerthon.de,Germany,,software_house,https://github.com/tinkerthon
+thesquareware,thesquareware.de,Germany,,software_house,https://github.com/The-Squareware-Design-Company-UG-haftb
+TI Bonn,ti.uni-bonn.de,Germany,,software_house,https://github.com/TI-Bonn
+TechRock,techrock.de,Germany,,software_house,https://github.com/techrockers
+"Max-Planck-Group ""In Silico Brain Sciences""",caesar.de,Germany,,software_house,https://github.com/InSilicoBrainSciences
+setoLabs,setolabs.com,Germany,,software_house,https://github.com/setoLabs
+BusinessCode GmbH,business-code.de,Germany,,software_house,https://github.com/businesscode
+BaldLab,baldlab.com,Germany,,software_house,https://github.com/BaldLab
+Argelander Institute for Astronomy - University Bonn,astro.uni-bonn.de,Germany,,software_house,https://github.com/AIfA-Uni-Bonn
+Bonn.digital eGbR,bonn.digital,Germany,,software_house,https://github.com/Bonndigital
+mixxt GmbH,mixxt.de,Germany,,software_house,https://github.com/mixxt
+Interstellar,inters.co,Germany,,software_house,https://github.com/inters
+Wordstobytes Business Solutions,wordstobytes.com,Germany,,software_house,https://github.com/wordstobytes
+MorphDBase,proto.morphdbase.de,Germany,,software_house,https://github.com/MorphDBase
+International Paralympic Committee,paralympics.github.io,Germany,,software_house,https://github.com/paralympics
+sweetbits,sweetbits.de,Germany,,software_house,https://github.com/sweetbits
+doctronic,doctronic.de,Germany,,software_house,https://github.com/doctronic
+knowfox,knowfox.com,Germany,,software_house,https://github.com/knowfox
+Mighty GmbH,mighty-office.com,Germany,,software_house,https://github.com/mighty-office
+Murmuras,murmuras.com,Germany,,software_house,https://github.com/murmuras-tech
+snoopmedia GmbH,snoopmedia.com,Germany,,software_house,https://github.com/snoopmedia
+ICEF GmbH,icef.com,Germany,,software_house,https://github.com/icef
+AMAI GmbH,am.ai,Germany,,software_house,https://github.com/AMAI-GmbH
+FZI Forschungszentrum Informatik,fzi.de,Germany,,software_house,https://github.com/fzi-forschungszentrum-informatik
+Communications Engineering Lab - KIT,cel.kit.edu,Germany,,software_house,https://github.com/kit-cel
+Nitrado,nitrado.net,Germany,,software_house,https://github.com/nitrado
+Autonomous Learning Robots Lab @ KIT,alr-kit.de,Germany,,software_house,https://github.com/ALRhub
+Intelligent Sensor-Actuator-Systems (ISAS) laboratory at Karlsruhe Institute of Technology ,isas.iar.kit.edu,Germany,,software_house,https://github.com/KIT-ISAS
+dmTECH open source,dmtech.tech,Germany,,software_house,https://github.com/dm-drogeriemarkt
+Blue Yonder GmbH,blueyonder.com,Germany,,software_house,https://github.com/blue-yonder
+info-beamer,info-beamer.com,Germany,,software_house,https://github.com/info-beamer
+ZKM | Center for Art and Media Karlsruhe,zkm.de,Germany,,software_house,https://github.com/zkmkarlsruhe
+AskUI,askui.com,Germany,,software_house,https://github.com/askui
+Institute of Measurement and Control Systems at the Karlsruhe Institute of Technology,mrt.kit.edu,Germany,,software_house,https://github.com/KIT-MRT
+Geofabrik,geofabrik.de,Germany,,software_house,https://github.com/geofabrik
+HKA App,h-ka.de,Germany,,software_house,https://github.com/hka-app
+Atruvia AG,atruvia.de,Germany,,software_house,https://github.com/atruvia
+ComPlat - Compound Platform @ Karlsruhe Institute of Technology (KIT),complat.kit.edu,Germany,,software_house,https://github.com/ComPlat
+KITCTF Team,kitctf.de,Germany,,software_house,https://github.com/kitctf
+netcup,netcup.de,Germany,,software_house,https://github.com/netcup-community
+Karlsruhe Hypergraph Partitioning,kahypar.org,Germany,,software_house,https://github.com/kahypar
+"Technology for Pervasive Computing, Karlsruhe Institute of Technology",teco.kit.edu,Germany,,software_house,https://github.com/teco-kit
+Karlsruhe Institute of Technology - Scientific Computing Center,scc.kit.edu,Germany,,software_house,https://github.com/KIT-SCC
+ChurchTools Innovations GmbH,church.tools,Germany,,software_house,https://github.com/churchtools
+KIT ITI Algorithmics Group,i11iti.kit.edu,Germany,,software_house,https://github.com/kit-algo
+bluehands.de,bluehands.de,Germany,,software_house,https://github.com/bluehands
+CONUTI GmbH,conuti.de,Germany,,software_house,https://github.com/conuti-gmbh
+Code Specialist,code-specialist.com,Germany,,software_house,https://github.com/code-specialist
+PTV Logistics,ptvlogistics.com,Germany,,software_house,https://github.com/ptv-logistics
+Deep Art AI GmbH,deepart.ai,Germany,,software_house,https://github.com/deeparteffects
+Fraunhofer ISI,isi.fraunhofer.de,Germany,,software_house,https://github.com/fraunhofer-isi
+flagbit,flagbit.de,Germany,,software_house,https://github.com/flagbit
+Fachschaft Informatik & Wirtschaftsinformatik,iwi-hka.de,Germany,,software_house,https://github.com/fsiwi-hka
+Renumics,renumics.com,Germany,,software_house,https://github.com/Renumics
+Objektkultur Software GmbH,objektkultur.de,Germany,,software_house,https://github.com/Objektkultur
+Klangio GmbH,klang.io,Germany,,software_house,https://github.com/Klangio
+KIT Hydrogeology,hydro.agw.kit.edu,Germany,,software_house,https://github.com/KITHydrogeology
+TRR 165: Waves to Weather,wavestoweather.de,Germany,,software_house,https://github.com/wavestoweather
+punkt.de,punkt.de,Germany,,software_house,https://github.com/punktDe
+understand.ai,understand.ai,Germany,,software_house,https://github.com/understand-ai
+Frachtwerk GmbH,frachtwerk.de,Germany,,software_house,https://github.com/Frachtwerk
+KITcar Team,kitcar-team.de,Germany,,software_house,https://github.com/KITcar-Team
+arconsis IT-Solutions GmbH,arconsis.com,Germany,,software_house,https://github.com/arconsis
+Stadt Karlsruhe,karlsruhe.de,Germany,,software_house,https://github.com/stadt-karlsruhe
+ufo-kit,ufo.kit.edu,Germany,,software_house,https://github.com/ufo-kit
+KIT DSN,dsn.kastel.kit.edu,Germany,,software_house,https://github.com/kit-dsn
+HaDiNet,hadiko.de,Germany,,software_house,https://github.com/HaDiNet
+leih.lokal,leihlokal-ka.de,Germany,,software_house,https://github.com/leih-lokal
+Fachschaft Mathematik/Informatik am KIT,fsmi.org,Germany,,software_house,https://github.com/fsmi
+synyx GmbH & Co. KG,synyx.de,Germany,,software_house,https://github.com/synyx
+Institute for Anthropomatics and Robotics (IAR) - Intelligent Process Automation and Robotics Lab (IPR),ipr.kit.edu,Germany,,software_house,https://github.com/KITrobotics
+audriga,audriga.com,Germany,,software_house,https://github.com/audriga
+hydrocode,hydrocode.de,Germany,,software_house,https://github.com/hydrocode-de
+FAST Lightweight Engineering @ KIT,fast.kit.edu,Germany,,software_house,https://github.com/FAST-LB
+cluetec GmbH,cluetec.de,Germany,,software_house,https://github.com/cluetec
+Adonia Deutschland,adonia.de,Germany,,software_house,https://github.com/adoniadeutschland
+AUNOVIS GmbH,aunovis.de,Germany,,software_house,https://github.com/aunovis
+netzstrategen,netzstrategen.com,Germany,,software_house,https://github.com/netzstrategen
+Knuddels,knuddels.de,Germany,,software_house,https://github.com/knuddelsgmbh
+raumobil GmbH,raumobil.com,Germany,,software_house,https://github.com/raumobil
+PionierGarage,pioniergarage.de,Germany,,software_house,https://github.com/pioniergarage
+PDMLab,pdmlab.com,Germany,,software_house,https://github.com/PDMLab
+IO-Link Community,io-link.com,Germany,,software_house,https://github.com/iolinkcommunity
+apic.ai,apic.ai,Germany,,software_house,https://github.com/apic-ai
+Institute of Photogrammetry and Remote Sensing at the Karlsruhe Institute of Technology,ipf.kit.edu,Germany,,software_house,https://github.com/KIT-IPF
+Physik Instrumente (PI) GmbH & Co. KG,pi.ws,Germany,,software_house,https://github.com/PI-PhysikInstrumente
+ITIV KIT,itiv.kit.edu,Germany,,software_house,https://github.com/itiv-kit
+linkit e.V.,linkit.tech,Germany,,software_house,https://github.com/linkit-tech
+EduRef,eduref.eu,Germany,,software_house,https://github.com/eduref
+Kenbun IT AG,kenbun.de,Germany,,software_house,https://github.com/kenbunitag
+Rommelag Digital,rommelag.com,Germany,,software_house,https://github.com/Rommelag
+Badische Neueste Nachrichten Badendruck GmbH,bnn.de,Germany,,software_house,https://github.com/baneuna
+Badisches-Landesmuseum,landesmuseum.de,Germany,,software_house,https://github.com/Badisches-Landesmuseum
+BrandMaker GmbH,brandmaker.com,Germany,,software_house,https://github.com/brandmaker
+codelayer GmbH,codelayer.de,Germany,,software_house,https://github.com/codelayerhq
+plusmeta GmbH,plusmeta.de,Germany,,software_house,https://github.com/plusmeta
+KTC-Karlsruhe Technology Consulting GmbH,ktc.de,Germany,,software_house,https://github.com/KTC-GmbH
+PACE Mobility GmbH,pace.car,Germany,,software_house,https://github.com/pace
+Dorfjungs.,dorfjungs.com,Germany,,software_house,https://github.com/dorfjungs
+Microchip Technology,microchip.com,Germany,,software_house,https://github.com/microchip-ais
+SenseING GmbH,senseing.de,Germany,,software_house,https://github.com/senseing-gmbh
+inlyse,inlyse.com,Germany,,software_house,https://github.com/inlyse
+intarsys,intarsys.de,Germany,,software_house,https://github.com/intarsys
+JamitLabs,jamitlabs.com,Germany,,software_house,https://github.com/JamitLabs
+The Robot and Human Motion Lab at the DHBW Karlsruhe,karlsruhe.dhbw.de,Germany,,software_house,https://github.com/MobMonRob
+Institute for Data Processing and Electronics (IPE),ipe.kit.edu,Germany,,software_house,https://github.com/kit-ipe
+smart-football-table,smart-football-table.github.io,Germany,,software_house,https://github.com/smart-football-table
+Akademische Segelgruppe Karlsruhe e.V.,ask-ev.de,Germany,,software_house,https://github.com/askev
+Intelligent Industrial Robotics Group (IIROB) at Karlsruhe Institute of Technology,rob.ipr.kit.edu,Germany,,software_house,https://github.com/iirob
+Social Science Data Lab,socialsciencedatalab.mzes.uni-mannheim.de,Germany,,software_house,https://github.com/SocialScienceDataLab
+TIGERs Mannheim,tigers-mannheim.de,Germany,,software_house,https://github.com/TIGERs-Mannheim
+Web-based Systems Group @ University of Mannheim,uni-mannheim.de,Germany,,software_house,https://github.com/wbsg-uni-mannheim
+Computer Science - Mannheim,informatik.hs-mannheim.de,Germany,,software_house,https://github.com/informatik-mannheim
+RaumZeitLabor,raumzeitlabor.de,Germany,,software_house,https://github.com/raumzeitlabor
+JobRouter,jobrouter.com,Germany,,software_house,https://github.com/jobrouter
+bitExpert AG,bitexpert.de,Germany,,software_house,https://github.com/bitExpert
+KorAP,korap.ids-mannheim.de,Germany,,software_house,https://github.com/KorAP
+VersionEye,versioneye.com,Germany,,software_house,https://github.com/versioneye
+Wertschöpfer IT GmbH,wertschoepfer.it,Germany,,software_house,https://github.com/wertschoepfer
+vitagroup AG,vitagroup.ag,Germany,,software_house,https://github.com/vitagroupag
+Center for Mass Spectrometry and Optical Spectroscopy,cemos.hs-mannheim.de,Germany,,software_house,https://github.com/CeMOS-Mannheim
+UEBERBIT GmbH,ueberbit.de,Germany,,software_house,https://github.com/ueberbit
+Competency Center for Chemometrics Mannheim,charisma.hs-mannheim.de,Germany,,software_house,https://github.com/Charisma-Mannheim
+istari.ai,istari.ai,Germany,,software_house,https://github.com/istariAI
+CCC Mannheim e.V.,mannheim.ccc.de,Germany,,software_house,https://github.com/C3MA
+Hackerstolz e.V.,hackerstolz.de,Germany,,software_house,https://github.com/hackerstolz
+unKonf,unkonf.de,Germany,,software_house,https://github.com/unkonf
+NLP & IR Group @ University of Mannheim,dws.informatik.uni-mannheim.de,Germany,,software_house,https://github.com/umanlp
+ZEIT.IO,zeit.io,Germany,,software_house,https://github.com/zeit-io
+aioneers,aioneers.com,Germany,,software_house,https://github.com/aioneers
+CloudRail,cloudrail.com,Germany,,software_house,https://github.com/CloudRail
+KLQClabs,klqc.de,Germany,,software_house,https://github.com/KLQC
+Dots United,dotsunited.de,Germany,,software_house,https://github.com/dotsunited
+Rhein-Neckar-Verkehr GmbH,opendata.rnv-online.de,Germany,,software_house,https://github.com/Rhein-Neckar-Verkehr
+Leibniz-Institut für Deutsche Sprache,ids-mannheim.de,Germany,,software_house,https://github.com/IDS-Mannheim
+UI5Experts,ui5experts.com,Germany,,software_house,https://github.com/ui5experts
+LUCA Office,luca-office.de,Germany,,software_house,https://github.com/luca-office
+leafsystems,leaf-systems.de,Germany,,software_house,https://github.com/leaf-systems
+Mannheim Java User Group,majug.de,Germany,,software_house,https://github.com/majug
+Neoception,neoception.com,Germany,,software_house,https://github.com/neoception
+Reizwerk GmbH,reizwerk.com,Germany,,software_house,https://github.com/Reizwerk
+October Labs,october-labs.de,Germany,,software_house,https://github.com/octlabs
+Metropolregion Rhein-Neckar,m-r-n.com,Germany,,software_house,https://github.com/metropolregion-rhein-neckar
+Brain Appeal GmbH,brain-appeal.com,Germany,,software_house,https://github.com/BrainAppeal
+millenium lab,millenium.de,Germany,,software_house,https://github.com/milleniumlabgmbh
+branchbob GmbH,branchbob.com,Germany,,software_house,https://github.com/wundery
+Spotted,spotted.de,Germany,,software_house,https://github.com/spottedapp
+sogedes GmbH,sogedes.com,Germany,,software_house,https://github.com/sogedes-dev
+contagt GmbH,contagt.com,Germany,,software_house,https://github.com/contagt
+FiMM's IT Crowd,fimm-online.de,Germany,,software_house,https://github.com/fimm-online
+ApiDigit,apidigit.com,Germany,,software_house,https://github.com/apidigit
+Webmontag MRN,wmmrn.de,Germany,,software_house,https://github.com/wmmrn
+ZEW GmbH Mannheim,zew.de,Germany,,software_house,https://github.com/zew
+SI Code GmbH,si-code.com,Germany,,software_house,https://github.com/triggercode
+ZENNER Hessware GmbH,hessware.de,Germany,,software_house,https://github.com/HesswareGmbH
+oqlt,oqlt.de,Germany,,software_house,https://github.com/oqlt
+Movilizer - Reinvent Your Mobile Enterprise,movilizer.com,Germany,,software_house,https://github.com/Movilizer
+performio.,performio.de,Germany,,software_house,https://github.com/performio-GmbH
+Trecious GbR,trecious.com,Germany,,software_house,https://github.com/Trecious
+Groovecat,groovecat.de,Germany,,software_house,https://github.com/groovecat
+LequidPlay,lequidplay.com,Germany,,software_house,https://github.com/LequidPlay
+ghostcoding,ghostcoding.de,Germany,,software_house,https://github.com/ghostcoding
+syvora,syvora.eu,Germany,,software_house,https://github.com/syvora-eu
+unlooped.com,unlooped.com,Germany,,software_house,https://github.com/unlooped
+fnordserver.eu,fnordserver.eu,Germany,,software_house,https://github.com/fnordcordia
+radioaktiv - Campusradio Rhein-Neckar,radioaktiv.org,Germany,,software_house,https://github.com/radioaktiv
+Feldfix,feldfix.com,Germany,,software_house,https://github.com/feldfix
+Pendeloque Lichtkunst,pendeloque.de,Germany,,software_house,https://github.com/Pendeloque
+Mannheim Business School gGmbH,mannheim-business-school.com,Germany,,software_house,https://github.com/MannheimBusinessSchool
+trio-interactive it services GmbH,trio-interactive.de,Germany,,software_house,https://github.com/trio-interactive
+Programmieren 2 - HSMA SoSe19,moodle.hs-mannheim.de,Germany,,software_house,https://github.com/hsma-pr2-ss2018
+SOBIS Software GmbH,sobis.com,Germany,,software_house,https://github.com/SOBISSoftwareGmbH
+Onwerk GmbH,onwerk.de,Germany,,software_house,https://github.com/OnwerkGmbH
+interTrend,intertrend.net,Germany,,software_house,https://github.com/intertrendSoftware
+Interfrog Produktion GmbH,interfrog.de,Germany,,software_house,https://github.com/interfrog
+comvos online medien GmbH,comvos.de,Germany,,software_house,https://github.com/comvos
+Institut für Enterprise Systeme,institute-for-enterprise-systems.de,Germany,,software_house,https://github.com/InES-Mannheim
+Bonubase GmbH,bonubase.com,Germany,,software_house,https://github.com/Bonubase
+Mein Haushalt,meinhaushalt.com,Germany,,software_house,https://github.com/http-meinhaushalt-com
+bitspeicher,bitspeicher.blog,Germany,,software_house,https://github.com/bitspeicher
+LociML,loci.ml,Germany,,software_house,https://github.com/LociML
+Rhein-Neckar rocks!,rheinneckarrocks.de,Germany,,software_house,https://github.com/rheinneckarrocks
+libreja,libreja.de,Germany,,software_house,https://github.com/libreja
+softecture AG,softecture.net,Germany,,software_house,https://github.com/softecture
+Hochschule Mannheim - User Experience ,msi.hs-mannheim.de,Germany,,software_house,https://github.com/ux-hs-mannheim
+Fachschaft Informatik der Hochschule Mannheim,fachschaft-i.de,Germany,,software_house,https://github.com/fsi-hsma
+PulseShift,pulseshift.com,Germany,,software_house,https://github.com/pulseshift
+Schaller Digital GmbH,schaller-digital.de,Germany,,software_house,https://github.com/schaller-digital-gmbh
+bermuda.funk,bermudafunk.org,Germany,,software_house,https://github.com/bermudafunk
+Business Briefing,businessbriefing.de,Germany,,software_house,https://github.com/businessbriefing
+All.In Data GmbH,all-in-data.de,Germany,,software_house,https://github.com/allin-data
+Creative Navy,interface-design.co.uk,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/creative-navy/
+PANORAMA3000,p3000.net,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/panorama3000/
+Muhlert Digital,muhlertdigital.com,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/muhlert-digital/
+MONSOON Digital Marketing,monsoon.agency,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/monsoon-digital-marketing/
+Alex Media,alexmedia.net,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/alex-media/
+Abracadabra,abracadabra.work,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/abracadabra/
+studio~humm,studiohumm.com,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/studiohumm/
+Mirage,thisismirage.com,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/mirage/
+Studio MAWA,studiomawa.com,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/studio-mawa/
+eobiont GmbH,eobiont.de,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/eobiont-gmbh/
+SlowLettuce,slowlettuce.io,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/slowlettuce/
+achso! Creative,achso.media,Germany,Berlin,agency,https://digitalagencynetwork.com/agency/achso-creative/
+IT Monks,itmonks.com,Germany,Munich,agency,https://digitalagencynetwork.com/agency/it-monks/
+apriori pr und marketing,aprioripr.com,Germany,Munich,agency,https://digitalagencynetwork.com/agency/apriori-pr-und-marketing/
+valantic,valantic.com,Germany,Munich,agency,https://digitalagencynetwork.com/agency/valantic/
+SnipClip die digitale Fabrik,snipclip.com,Germany,Munich,agency,https://digitalagencynetwork.com/agency/snipclip-die-digitale-fabrik/
+COCO Content Marketing,coco-content-marketing.de,Germany,Munich,agency,https://digitalagencynetwork.com/agency/coco-content-marketing/
+WeThink Nordic,wethinknordic.com,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/wethink-nordic/
+L+R,levinriegner.com,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/lr/
+WeThink Social,wethinksocial.dk,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/wethink-social/
+The Influencer Marketing Factory,theinfluencermarketingfactory.com,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/the-influencer-marketing-factory/
+Brights,brights.io,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/brights/
+Glimpse,theglimpseproject.com,Germany,Hamburg,agency,https://digitalagencynetwork.com/agency/glimpse/
