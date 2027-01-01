@@ -13,7 +13,8 @@ jobs:
         cc: [DE, GB, FR, NL, ES, IT, SE, CH, AT, PL, PT, IE, DK, FI, NO, BE,
              CZ, RO, GR, HU, LT, EE, LV, SI, SK, HR, RS, BG, UA, US, CA, BR,
              MX, AR, CL, CO, PE, UY, CR, IN, SG, HK, AE, IL, PK, PH, VN, ID,
-             MY, TH, JP, KR, TW, BD, SA, QA, KW, LK, CN]
+             MY, TH, JP, KR, TW, BD, SA, QA, KW, LK, CN, ZA, NG, KE, EG, MA,
+             GH, TN, DZ, ET, TZ, UG, RW, SN, CI, CM, MU, BW, ZW]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

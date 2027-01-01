@@ -95,10 +95,29 @@ CITIES = {
     "QA": ["Doha"],
     "KW": ["Kuwait City"],
     "LK": ["Colombo"],
-    # --- HİNDİSTAN (son dalga) ---
+    # --- HİNDİSTAN (Asya'nın sonunda) ---
     "IN": ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai", "Pune",
            "Kolkata", "Ahmedabad", "Jaipur", "Lucknow", "Kochi", "Indore",
            "Coimbatore", "Chandigarh", "Gurgaon", "Noida", "Surat", "Nagpur"],
+    # --- AFRİKA (en son) ---
+    "ZA": ["Johannesburg", "Cape Town", "Durban", "Pretoria"],
+    "NG": ["Lagos", "Abuja", "Port Harcourt", "Ibadan"],
+    "KE": ["Nairobi", "Mombasa"],
+    "EG": ["Cairo", "Alexandria", "Giza"],
+    "MA": ["Casablanca", "Rabat", "Marrakech"],
+    "GH": ["Accra", "Kumasi"],
+    "TN": ["Tunis"],
+    "DZ": ["Algiers", "Oran"],
+    "ET": ["Addis Ababa"],
+    "TZ": ["Dar es Salaam"],
+    "UG": ["Kampala"],
+    "RW": ["Kigali"],
+    "SN": ["Dakar"],
+    "CI": ["Abidjan"],
+    "CM": ["Douala", "Yaounde"],
+    "MU": ["Port Louis"],
+    "BW": ["Gaborone"],
+    "ZW": ["Harare"],
 }
 
 COUNTRIES = {
@@ -118,6 +137,11 @@ COUNTRIES = {
     "MY": "Malaysia", "TH": "Thailand", "JP": "Japan", "KR": "South Korea",
     "TW": "Taiwan", "BD": "Bangladesh", "SA": "Saudi Arabia", "QA": "Qatar",
     "KW": "Kuwait", "LK": "Sri Lanka",
+    "ZA": "South Africa", "NG": "Nigeria", "KE": "Kenya", "EG": "Egypt",
+    "MA": "Morocco", "GH": "Ghana", "TN": "Tunisia", "DZ": "Algeria",
+    "ET": "Ethiopia", "TZ": "Tanzania", "UG": "Uganda", "RW": "Rwanda",
+    "SN": "Senegal", "CI": "Ivory Coast", "CM": "Cameroon", "MU": "Mauritius",
+    "BW": "Botswana", "ZW": "Zimbabwe",
 }
 
 # Dalga 3: ek şehirler (ilk listedeki şehirlere eklenir)

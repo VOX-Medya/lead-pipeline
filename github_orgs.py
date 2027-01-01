@@ -95,11 +95,30 @@ COUNTRIES = {
     "QA": ["Qatar", ["Doha"]],
     "KW": ["Kuwait", ["Kuwait City"]],
     "LK": ["Sri Lanka", ["Colombo"]],
-    # --- HİNDİSTAN (son dalga) ---
+    # --- HİNDİSTAN (Asya'nın sonunda) ---
     "IN": ["India", ["Bangalore", "Mumbai", "Delhi", "Hyderabad", "Chennai",
                      "Pune", "Kolkata", "Ahmedabad", "Jaipur", "Lucknow",
                      "Kochi", "Indore", "Coimbatore", "Chandigarh", "Gurgaon",
                      "Noida", "Surat", "Nagpur"]],
+    # --- AFRİKA (en son) ---
+    "ZA": ["South Africa", ["Johannesburg", "Cape Town", "Durban", "Pretoria"]],
+    "NG": ["Nigeria", ["Lagos", "Abuja", "Port Harcourt", "Ibadan"]],
+    "KE": ["Kenya", ["Nairobi", "Mombasa"]],
+    "EG": ["Egypt", ["Cairo", "Alexandria", "Giza"]],
+    "MA": ["Morocco", ["Casablanca", "Rabat", "Marrakech"]],
+    "GH": ["Ghana", ["Accra", "Kumasi"]],
+    "TN": ["Tunisia", ["Tunis"]],
+    "DZ": ["Algeria", ["Algiers", "Oran"]],
+    "ET": ["Ethiopia", ["Addis Ababa"]],
+    "TZ": ["Tanzania", ["Dar es Salaam"]],
+    "UG": ["Uganda", ["Kampala"]],
+    "RW": ["Rwanda", ["Kigali"]],
+    "SN": ["Senegal", ["Dakar"]],
+    "CI": ["Ivory Coast", ["Abidjan"]],
+    "CM": ["Cameroon", ["Douala", "Yaounde"]],
+    "MU": ["Mauritius", ["Port Louis"]],
+    "BW": ["Botswana", ["Gaborone"]],
+    "ZW": ["Zimbabwe", ["Harare"]],
 }
 
 # Dalga 3: ek şehirler
